@@ -8,7 +8,7 @@
 
    **示例** 用户指定 001–033，未拆分重组时，复核全部 33 篇。若拆分重组后为 001–038，则复核全部 38 篇。
 
-3. **建立本轮进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定四类配套文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:109)创建该文件。
+3. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定四类配套文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:109)创建该文件。
 
 4. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
 
@@ -42,7 +42,7 @@
 
 5. 如果仍有可在当前授权范围内、依据现有材料修正的问题，且未触发暂停条件，返回「[逐篇编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:19)」开始下一轮。
 
-6. 执行下一轮文档整理时，沿用本次已确认的考点和整理范围。
+6. 继续整理同一篇文档时，沿用本次工作流已确认的考点、整理范围和进度表。
 
 7. 判定为「暂停」或「已完成」时，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:49)写明暂停原因或完成依据。
 
@@ -54,7 +54,7 @@
 
 3. **写清剩余工作。** 如果只整理了一部分，记录当前阶段，并注明下次从哪一节、哪件事继续。缺少材料时，写明缺什么、影响哪部分内容。
 
-4. **按实际完成情况计数。** 每完成一轮该篇要求的整理和检查，整理次数加 `1`。一次整理中途暂停、随后继续，合计为同一轮。本轮要求的工作全部完成后，才将该篇标为「已完成」。
+4. **按实际完成情况计数。** 每完成一次针对该篇文档的整理和检查，该篇的整理次数加 `1`。中途暂停时保留当前次数，接着处理并完成这次整理后再加 `1`。是否标为「已完成」，按第 1.2.2 节判断。
 
 5. 两处各保留该篇最新的一条记录。实际整理时间使用 `YYYY-MM-DD HH:mm` 格式。
 

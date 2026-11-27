@@ -12,7 +12,7 @@
 
 4. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
 
-5. 开始处理文档后，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:49)更新记录。
+5. 开始处理文档后，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:47)更新记录。
 
 ## 1.2 逐篇编写正文并复核
 
@@ -34,17 +34,15 @@
 
    - **暂停。** 假设本题问“项目为什么把启动锁的租约设为 15 分钟”，材料只给出了配置值。选值依据直接决定这道题能否答完整，应暂停并记录缺少的依据。如果本题问的是“租约提前到期后怎样防止重复派发”，且材料已能解释数据库如何判定派发资格，那么标明“15 分钟的取值依据待确认”，仍可完成本题。
 
-2. 完整复核一轮后，如果同一问题仍然存在，且本轮未取得有效改进，暂停当前文档的整理，说明仍存在哪个问题以及暂停原因。
+2. **完成本篇整理。** 对照本题已确认的考点和答题范围，逐项检查正文是否已讲清。各项要求均已满足，且本篇要求的检查和修改均已完成时，记为「已完成」。仍有待核实事项时，写清哪项项目事实或运行结果有待核实。
 
-3. **完成本篇整理。** 对照本题已确认的考点和答题范围，逐项检查正文是否已讲清。各项要求均已满足，且本篇要求的检查和修改均已完成时，记为「已完成」。仍有待核实事项时，写清哪项项目事实或运行结果有待核实。
+3. **暂停本篇整理。** 先完成本篇中能够根据现有材料整理的内容。核对已有材料后，如果仍有已确认的考点或答题要求讲不清，而且必须由用户作出决定或补充材料才能继续，就将该篇记为「暂停」。写清哪项要求尚未完成、需要什么，以及取得答复或材料后从哪里继续。
 
-4. **暂停本篇整理。** 如果缺少项目材料或用户决定，导致某个已确认考点或某项答题要求无法讲清，记为「暂停」。写明哪一项还答不完整、缺少什么，以及取得材料或决定后从哪里继续。
+4. 如果仍有可在当前授权范围内、依据现有材料修正的问题，且未触发暂停条件，返回「[逐篇编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:19)」开始下一轮。
 
-5. 如果仍有可在当前授权范围内、依据现有材料修正的问题，且未触发暂停条件，返回「[逐篇编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:19)」开始下一轮。
+5. 继续整理同一篇文档时，沿用本次工作流已确认的考点、整理范围和进度表。
 
-6. 继续整理同一篇文档时，沿用本次工作流已确认的考点、整理范围和进度表。
-
-7. 判定为「暂停」或「已完成」时，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:49)写明暂停原因或完成依据。
+6. 判定为「暂停」或「已完成」时，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:47)写明暂停原因或完成依据。
 
 ## 1.3 记录单篇文档的整理进度
 

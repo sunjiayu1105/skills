@@ -4,7 +4,7 @@
 
 1. 从《问题导航》中列出本轮已确认问题对应的答题文档，作为逐篇复核清单。发生拆分、合并或改名时，以导航中更新后的答题链接为准。
 
-2. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定三类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)创建该文件。
+2. 确定本轮复核清单后，按[前置文档的命名和排列规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)新建进度表。同一轮分批处理或暂停后继续时，更新同一份进度表。
 
 3. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
 

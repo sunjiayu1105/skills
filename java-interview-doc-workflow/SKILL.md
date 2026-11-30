@@ -45,7 +45,13 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 
-2. 用户选择重新梳理考点时，先按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)中的规则，从本次材料中提取候选考点，再按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)中的规则，逐个拟定问题，确定主问题和追问、答题范围及候选理由，核对依据后直接写入《候选问题清单》。整份清单写完并核对后，提交用户确认。
+2. 重新梳理考点时，按以下三步执行。
+
+   1. 用户选择重新梳理考点时，按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)从本轮材料中提取考点。
+
+   2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟定一个问题，就将问题、考点和候选理由写入《候选问题清单》，按需补充答题范围，有依据时一并列出。
+
+   3. 整份清单写完并核对后，提交用户确认。
 
 3. 用户确认本轮问题后，将入选问题的完整条目按确认顺序写入导航，替换上轮问题清单。
 
@@ -57,7 +63,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 2. 每个问题对应的答题文档确定后，更新导航中该问题的答题链接。
 
-3. 无需拆分或重组，或已完成拆分检查并修正发现的问题时，进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，按最终文档清单逐篇检查全文。
+3. 无需拆分或重组，或已完成拆分检查并修正发现的问题时，进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:68)，按最终文档清单逐篇检查全文。
 
 ## 2.7 逐篇整理与复核
 

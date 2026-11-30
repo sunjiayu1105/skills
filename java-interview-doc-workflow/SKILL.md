@@ -11,7 +11,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 ## 2.1 独立判断与正确性核验
 
-整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
+确定整理目录后，先读取该目录中已有的《已确认规则》。执行本流程的每个步骤时，都要遵守其中适用于当前步骤的规则。整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
 
 ## 2.2 确定考点整理方式
 
@@ -27,7 +27,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 3. 用户确认本轮问题后，用本轮已确认的问题条目替换导航中的上轮清单。答题文档确定后，更新各条目的链接。
 
-4. 更新《面试考点_已确认规则》时，按[《面试考点_已确认规则》的记录内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:7)保留仍然有效的要求，并写入本轮新确认的要求。
+4. 更新《已确认规则》时，按[《已确认规则》的记录内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:7)保留仍然有效的要求，并写入本轮新确认的要求。
 
 5. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
 

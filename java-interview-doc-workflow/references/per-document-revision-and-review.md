@@ -8,7 +8,7 @@
 
    **示例** 用户指定 001–033，未拆分重组时，复核全部 33 篇。若拆分重组后为 001–038，则复核全部 38 篇。
 
-3. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定六类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:109)创建该文件。
+3. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定五类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:109)创建该文件。
 
 4. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
 

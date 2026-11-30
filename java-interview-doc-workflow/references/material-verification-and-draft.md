@@ -10,7 +10,7 @@
 
 3. 查阅对应版本的官方文档、源码或版本说明，作为核实技术内容的依据。
 
-4. 开始整理前，先核对当前文档中已有的用户要求，具体见 [1.7.1 阅读已确认规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:171)。
+4. 开始整理前，先核对所属功能总述和当前文档中已有的用户要求，具体见 [1.7.1 阅读已确认规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:171)。
 
 5. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:69)中的规则确定编号和文件名。无需拆分或重组时同样适用。
 

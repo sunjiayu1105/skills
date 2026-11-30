@@ -9,11 +9,17 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 # 2 Java 面试材料整理
 
-## 2.1 独立判断与正确性核验
+## 2.1 全流程遵守《已确认规则》
 
-确定整理目录后，先读取该目录中已有的《已确认规则》。执行本流程的每个步骤时，都要遵守其中适用于当前步骤的规则。整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
+1. 确定整理目录后，先读取该目录中已有的《已确认规则》。
 
-## 2.2 确定考点整理方式
+2. 执行本章每一步时，都要遵守其中适用于当前步骤的规则。
+
+## 2.2 独立判断与正确性核验
+
+整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
+
+## 2.3 确定考点整理方式
 
 开始整理时，先确认本次是沿用已确认的考点，还是重新梳理考点。用户已明确选择时，直接按该选择执行。
 
@@ -31,13 +37,13 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 5. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
 
-## 2.3 核实材料并形成初稿
+## 2.4 核实材料并形成初稿
 
 确认考点整理方式后，按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)的规则核实材料并形成初稿，再进入考点确认。
 
-## 2.4 确认考点
+## 2.5 确认考点
 
-初稿形成后，按用户在[2.2 确定考点整理方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)中确认的选择执行。
+初稿形成后，按用户在[2.3 确定考点整理方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)中确认的选择执行。
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 
@@ -45,14 +51,14 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 本次使用的考点和答题范围确定后，判断是否需要拆分或重组。
 
-## 2.5 文档拆分与重组
+## 2.6 文档拆分与重组
 
 1. 需要拆分或重组时，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)提交方案。用户确认后，按细则执行拆分、同步更新引用并检查拆分结果。
 
-2. 完成拆分检查并修正发现的问题后，进入[2.6 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)，按最终文档清单逐篇检查全文。
+2. 完成拆分检查并修正发现的问题后，进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，按最终文档清单逐篇检查全文。
 
-3. 无需拆分或重组时，直接进入[2.6 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)。
+3. 无需拆分或重组时，直接进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)。
 
-## 2.6 逐篇整理与复核
+## 2.7 逐篇整理与复核
 
 对最终文档清单中的每一篇文档，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)执行。

@@ -21,7 +21,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
 
-## 2.3 确定考点整理方式
+## 2.3 确定整理方式和文档范围
 
 开始整理时，先确认本次是沿用已确认的考点，还是重新梳理考点。用户已明确选择时，直接按该选择执行。
 
@@ -41,7 +41,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 ## 2.5 确认考点
 
-初稿形成后，按用户在[2.3 确定考点整理方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:24)中确认的选择执行。
+初稿形成后，按用户在[2.3 确定整理方式和文档范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:24)中确认的选择执行。
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 

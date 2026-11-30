@@ -72,3 +72,5 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 确定本轮文档清单后，按清单新建本轮进度表。同一轮分批处理或暂停后继续时，更新同一份进度表。
 
 对最终文档清单中的每一篇文档，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)执行。
+
+每完成一篇，继续整理清单中的下一篇。某篇需要用户确认时，记下待确认事项，先整理其余可处理的文档，收到答复后再回到该篇。

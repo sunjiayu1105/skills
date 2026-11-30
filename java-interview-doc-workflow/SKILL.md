@@ -67,4 +67,6 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 ## 2.7 逐篇整理与复核
 
+需要拆分或重组时，按重组后的最终文档清单逐篇整理。无需拆分或重组时，按用户指定的文档范围逐篇整理。
+
 对最终文档清单中的每一篇文档，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)执行。

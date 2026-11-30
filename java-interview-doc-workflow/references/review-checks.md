@@ -168,7 +168,7 @@
 
 12. 逐一检查本次改动影响的链接，确认每个链接都指向预期的文档或具体位置。
 
-13. 提交前，对照最终文档清单和[确定五类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:111)，核对本轮已有的前置文档是否按规定顺序排在其他文档之前，并核对文件名、连续编号及各类文档的保留要求。
+13. 提交前，对照最终文档清单和[确定四类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:111)，核对本轮已有的前置文档是否按规定顺序排在其他文档之前，并核对文件名、连续编号及各类文档的保留要求。
 
 ### 1.2.6 执行 AI 自检
 

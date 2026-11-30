@@ -19,7 +19,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 重新梳理考点时，以用户指定的文档为范围。用户尚未指定时，先确认本次要整理哪些文档。
 
-1. 确定整理范围后，按[确定五类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:111)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
+1. 确定整理范围后，按[确定四类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:111)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
 
 2. 遇到旧名称时，按内容判断文件用途，将仍需保留的内容归入对应的配套文档。
 

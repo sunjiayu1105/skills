@@ -41,7 +41,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
    1. 按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)从本轮《整理初稿》中提取考点。
 
-   2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟定一个问题，就将问题、考点和候选理由写入《问题导航》的待确认条目，按需补充答题范围，有依据时一并列出。
+   2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟好一道题，就在《问题导航》中记下问题、考点和候选理由，并标为“待确认”。需要限定答题范围时，在该条目中写明；有材料支持候选理由时，在理由后附上出处。
 
    3. 核对每道题的答题范围和入选理由。
 

@@ -1,6 +1,6 @@
 ---
 name: java-interview-doc-workflow
-description: 用于整理、复核或拆分高级 Java 面试材料。核实材料并形成初稿。重新梳理考点时，筛选问题并直接按需重组文档，提交整理结果供用户确认，再归档考点并逐篇复核。沿用已确认考点时，需要重组则先确认方案。
+description: 用于整理、复核或拆分高级 Java 面试材料。核实材料并形成初稿。重新梳理考点时，筛选问题并直接按需重组文档，提交整理结果供用户确认，再更新条目状态并逐篇复核。沿用已确认考点时，需要重组则先确认方案。
 ---
 
 # 1 Skill 编写规范
@@ -19,7 +19,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 重新梳理考点时，以用户指定的文档为范围。用户尚未指定时，先确认本次要整理哪些文档。
 
-1. 确定整理范围后，按[确定四类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
+1. 确定整理范围后，按[确定三类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
 
 2. 遇到旧名称时，按内容判断文件用途，将仍需保留的内容归入对应的配套文档。
 
@@ -41,21 +41,21 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
    1. 用户选择重新梳理考点时，按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)从本轮材料中提取考点。
 
-   2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟定一个问题，就将问题、考点和候选理由写入《候选问题清单》，按需补充答题范围，有依据时一并列出。
+   2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟定一个问题，就将问题、考点和候选理由写入《问题导航》的待确认条目，按需补充答题范围，有依据时一并列出。
 
-   3. 以核对后的《候选问题清单》安排本轮答题文档。
+   3. 核对每道题的答题范围和入选理由。
 
-3. 按筛选结果直接拆分或重组文档，更新目录、编号和引用，并核对每道题对应的答题文档。此步骤适用于重新梳理考点的场景。
+本轮问题和答题范围确定后，按第 2.5 节安排答题文档。
 
-沿用已确认考点时，按导航中的问题和答题范围判断是否需要重组。
 
-## 2.5 文档拆分与重组
 
-1. 按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。沿用已确认考点且需要重组时，先提交方案，用户确认后实施并核对结果。
+## 2.5 安排答题文档
 
-2. 重新梳理考点时，把整理后的文档清单提交用户确认，列明每篇对应的问题、主分关系和内容去向。无需调整文档结构时，直接提交问题与现有文档的对应关系。用户确认后，将入选条目归档到导航，替换上轮清单并链接对应的答题文档。
+1. 重新梳理考点时，在《问题导航》中整理本轮问题，标为“待确认”。追问放在直接引出它的问题下面。按需直接拆分或重组文档，更新目录、编号和引用，在原条目补上实际答题链接和内容去向，再请用户确认。用户确认后，将入选条目标为“已确认”。
 
-3. 完成本轮确认和导航核对后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
+2. 沿用已确认考点时，直接使用《问题导航》。现有文档合适时，核对答题链接。需要重组时，先确认方案，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)实施后，在原条目更新链接。
+
+3. 核对本轮答题链接后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
 
 ## 2.6 逐篇整理与复核
 

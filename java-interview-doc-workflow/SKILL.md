@@ -15,6 +15,8 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 2. 执行本章每一步时，都要遵守其中适用于当前步骤的规则。
 
+3. 用户在整理过程中确认新要求时，按[《已确认规则》的记录内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:7)更新该文档，保留仍然有效的要求。
+
 ## 2.2 独立判断与正确性核验
 
 整理材料的各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/independent-judgment.md:1)执行。
@@ -33,9 +35,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 3. 用户确认本轮问题后，用本轮已确认的问题条目替换导航中的上轮清单。答题文档确定后，更新各条目的链接。
 
-4. 更新《已确认规则》时，按[《已确认规则》的记录内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:7)保留仍然有效的要求，并写入本轮新确认的要求。
-
-5. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
+4. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
 
 ## 2.4 核实材料并形成初稿
 
@@ -43,7 +43,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 ## 2.5 确认考点
 
-初稿形成后，按用户在[2.3 确定考点整理方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)中确认的选择执行。
+初稿形成后，按用户在[2.3 确定考点整理方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:24)中确认的选择执行。
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 

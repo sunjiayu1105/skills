@@ -6,7 +6,7 @@
 
 2. 确定本轮复核清单后，按[前置文档的命名和排列规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)新建进度表。同一轮分批处理或暂停后继续时，更新同一份进度表。
 
-3. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
+3. 新建本轮进度表时，将每篇文档标为「未开始」，整理次数记为 `0`。首次实际整理该篇时填写整理时间。暂停后继续时，按表中已有的状态和记录接着处理。
 
 4. 开始处理文档后，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:39)更新记录。
 

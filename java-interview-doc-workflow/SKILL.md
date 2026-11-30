@@ -33,9 +33,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
    **示例** 目录中同时有《整理初稿_汇总》和《001–061整理初稿》时，以本轮初稿为主体，将正文仍在引用的依据迁入《整理初稿》。
 
-3. 用户确认本轮问题后，用本轮已确认的问题条目替换导航中的上轮清单。答题文档确定后，更新各条目的链接。
-
-4. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
+3. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
 
 ## 2.4 核实材料并形成初稿
 
@@ -49,15 +47,17 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 2. 用户选择重新梳理考点时，先按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)中的规则，从本次材料中提取候选考点，再按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)中的规则，逐个拟定问题，确定主问题和追问、答题范围及候选理由，核对依据后直接写入《候选问题清单》。整份清单写完并核对后，提交用户确认。
 
+3. 用户确认本轮问题后，将入选问题的完整条目按确认顺序写入导航，替换上轮问题清单。
+
 本次使用的考点和答题范围确定后，判断是否需要拆分或重组。
 
 ## 2.6 文档拆分与重组
 
 1. 需要拆分或重组时，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)提交方案。用户确认后，按细则执行拆分、同步更新引用并检查拆分结果。
 
-2. 完成拆分检查并修正发现的问题后，进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，按最终文档清单逐篇检查全文。
+2. 每个问题对应的答题文档确定后，更新导航中该问题的答题链接。
 
-3. 无需拆分或重组时，直接进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)。
+3. 无需拆分或重组，或已完成拆分检查并修正发现的问题时，进入[2.7 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，按最终文档清单逐篇检查全文。
 
 ## 2.7 逐篇整理与复核
 

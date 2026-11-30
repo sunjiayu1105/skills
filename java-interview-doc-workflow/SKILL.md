@@ -37,7 +37,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 
-2. 重新梳理考点时，根据初稿挖掘和筛选考点，拟定主问题与追问，核对每题的答题范围和入选理由。
+2. 重新梳理考点时，按以下三步筛选本轮问题。
 
    1. 用户选择重新梳理考点时，按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)从本轮材料中提取考点。
 

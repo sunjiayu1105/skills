@@ -14,7 +14,7 @@
 
 ### 1.2.1 编写正文并复核
 
-1. **编写正文。** 根据「问题」章节中的问题和考点，按[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:1)编写或修订正文。条目列有答题范围时，按其中限定的场景和深度展开。
+1. **编写正文。** 先对照《问题导航》中本篇对应的已确认条目，核对并更新「问题」章节。再按[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:1)编写或修订正文。条目限定了答题场景或深度时，按该范围展开。
 
 2. **复核本轮文档。** 正文编写完成后，按《[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md:1)》复核本篇文档及受影响的关联内容。
 

@@ -47,9 +47,9 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 本轮问题和答题范围确定后，按第 2.5 节安排答题文档。
 
-
-
 ## 2.5 安排答题文档
+
+涉及文档拆分或重组时，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。
 
 1. 重新梳理考点时，按《问题导航》中的待确认条目安排答题文档。
 
@@ -59,7 +59,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
    3. 请用户确认整理后的《问题导航》。确认后，将入选条目标为“已确认”。
 
-2. 沿用已确认考点时，直接使用《问题导航》。现有文档合适时，核对答题链接。需要重组时，先确认方案，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)实施后，在原条目更新链接。
+2. 沿用已确认考点时，直接使用《问题导航》。现有文档合适时，核对答题链接。需要重组时，先确认方案，实施后在原条目更新链接。
 
 3. 核对本轮答题链接后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)。
 

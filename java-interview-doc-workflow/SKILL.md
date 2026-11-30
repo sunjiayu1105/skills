@@ -25,7 +25,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 开始整理时，先确认本次是沿用已确认的考点，还是重新梳理考点。用户已明确选择时，直接按该选择执行。
 
-用户选择重新梳理考点时，以用户指定的文档为范围。用户尚未指定文档时，先确认本次要整理哪些文档，再核实材料并形成初稿。
+重新梳理考点时，以用户指定的文档为范围。用户尚未指定时，先确认本次要整理哪些文档。
 
 1. 确定整理范围后，按[确定四类配套文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:109)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
 
@@ -37,7 +37,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 ## 2.4 核实材料并形成初稿
 
-确认考点整理方式后，按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)的规则核实材料并形成初稿，再进入考点确认。
+无论沿用已确认的考点，还是重新梳理考点，都要先按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)整理本轮材料，再确定本轮问题。
 
 ## 2.5 确认考点
 

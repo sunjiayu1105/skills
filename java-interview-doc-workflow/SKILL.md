@@ -1,6 +1,6 @@
 ---
 name: java-interview-doc-workflow
-description: 用于整理、复核或拆分高级 Java 面试材料。开始时先询问用户是否重新梳理考点，再核实材料并形成初稿。需要重整时，基于初稿提炼候选考点，提交用户确认。按已确认的考点编写面试口述，按需补充详细方案并逐轮复核。涉及文档拆分或重组时，先提交方案供用户确认。
+description: 用于整理、复核或拆分高级 Java 面试材料。核实材料并形成初稿。重新梳理考点时，筛选问题并直接按需重组文档，提交整理结果供用户确认，再归档考点并逐篇复核。沿用已确认考点时，需要重组则先确认方案。
 ---
 
 # 1 Skill 编写规范
@@ -31,31 +31,31 @@ description: 用于整理、复核或拆分高级 Java 面试材料。开始时�
 
 无论沿用已确认的考点，还是重新梳理考点，都要先按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)整理本轮材料，再确定本轮问题。
 
-## 2.4 确认考点
+## 2.4 筛选本轮考点
 
 初稿形成后，按用户在[2.2 确定整理方式和文档范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)中确认的选择执行。
 
 1. 用户选择沿用已确认的考点时，按[沿用已确认的考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:9)中的规则确定本次使用的清单。
 
-2. 重新梳理考点时，按以下三步执行。
+2. 重新梳理考点时，根据初稿挖掘和筛选考点，拟定主问题与追问，核对每题的答题范围和入选理由。
 
    1. 用户选择重新梳理考点时，按[挖掘候选考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:13)从本轮材料中提取考点。
 
    2. 按[根据考点拟定问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:93)确定主问题和追问。每拟定一个问题，就将问题、考点和候选理由写入《候选问题清单》，按需补充答题范围，有依据时一并列出。
 
-   3. 整份清单写完并核对后，提交用户确认。
+   3. 以核对后的《候选问题清单》安排本轮答题文档。
 
-3. 用户确认本轮问题后，将入选问题的完整条目按确认顺序写入导航，替换上轮问题清单。
+3. 按筛选结果直接拆分或重组文档，更新目录、编号和引用，并核对每道题对应的答题文档。此步骤适用于重新梳理考点的场景。
 
-本次使用的考点和答题范围确定后，判断是否需要拆分或重组。
+沿用已确认考点时，按导航中的问题和答题范围判断是否需要重组。
 
 ## 2.5 文档拆分与重组
 
-1. 需要拆分或重组时，按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)提交方案。用户确认后，按细则执行拆分、同步更新引用并检查拆分结果。
+1. 按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。沿用已确认考点且需要重组时，先提交方案，用户确认后实施并核对结果。
 
-2. 每个问题对应的答题文档确定后，更新导航中该问题的答题链接。
+2. 重新梳理考点时，把整理后的文档清单提交用户确认，列明每篇对应的问题、主分关系和内容去向。无需调整文档结构时，直接提交问题与现有文档的对应关系。用户确认后，将入选条目归档到导航，替换上轮清单并链接对应的答题文档。
 
-3. 无需拆分或重组，或已完成拆分检查并修正发现的问题时，进入[2.6 逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)，按最终文档清单逐篇检查全文。
+3. 完成本轮确认和导航核对后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
 
 ## 2.6 逐篇整理与复核
 

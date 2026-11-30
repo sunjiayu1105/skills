@@ -2,17 +2,13 @@
 
 ## 1.1 确定文档清单
 
-1. 对清单中的全部文档逐篇执行本流程。未拆分或重组时，按用户指定的范围建立文档清单。
+1. 从《问题导航》中列出本轮已确认问题对应的答题文档，作为逐篇复核清单。发生拆分、合并或改名时，以导航中更新后的答题链接为准。
 
-2. 拆分或重组后，以最终交付范围建立文档清单。清单应包含范围内保留、改名、顺延和新增的文档，以及汇总文档和导航文档。
+2. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定三类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)创建该文件。
 
-   **示例** 用户指定 001–033，未拆分重组时，复核全部 33 篇。若拆分重组后为 001–038，则复核全部 38 篇。
+3. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
 
-3. **每次执行工作流时建立进度表。** 每次执行流程，按本轮最终文档清单重新建表。首次执行时，按[确定三类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)创建该文件。
-
-4. 每篇初始状态为「未开始」，整理次数为 `0`。首次实际整理该篇时，再填写本轮的整理时间。
-
-5. 开始处理文档后，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:43)更新记录。
+4. 开始处理文档后，按[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:39)更新记录。
 
 ## 1.2 逐篇编写正文并复核
 
@@ -26,7 +22,7 @@
 
 1. **先核对整理结果。** 复核时发现有依据且能当次修正的问题，及时修正并核对修改结果。完成 AI 自检后，对照本篇已确认的考点、答题范围和应完成的检查，判断还有哪些工作要做。
 
-2. **继续整理。** 还有要求未完成，并且能在当前授权范围内依据已有材料继续处理时，返回「[编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:19)」，接着处理具体问题。继续使用本次工作流已确认的考点、整理范围和进度表。
+2. **继续整理。** 还有要求未完成，并且能在当前授权范围内依据已有材料继续处理时，返回「[编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:15)」，接着处理具体问题。继续使用本次工作流已确认的考点、整理范围和进度表。
 
    **示例** 详细方案已经写清“先启用所有旧表写入口的双写，再固定历史扫描范围”，口述却把两步写反了。根据已有材料修正口述，再核对两处的顺序。
 
@@ -36,7 +32,7 @@
 
    **示例** 问题要求解释“项目为什么把启动锁租约设为 15 分钟”。现有材料只记载了取值，查不到选值依据时，暂停该篇。若问题问的是“租约提前到期后，怎样避免重复派发”，已有材料足以解释数据库如何判断启动资格，则可完成该篇，并注明租约取值依据待核实。
 
-5. **记录实际进展。** 按「[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:43)」同步更新单篇文档和总表。仍在整理时，写清已做什么、接下来做什么；已完成时，写明完成依据；暂停时，写清哪项要求尚未完成、缺少什么，以及取得材料或答复后从哪里继续。
+5. **记录实际进展。** 按「[记录单篇文档的整理进度](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:39)」同步更新单篇文档和总表。仍在整理时，写清已做什么、接下来做什么；已完成时，写明完成依据；暂停时，写清哪项要求尚未完成、缺少什么，以及取得材料或答复后从哪里继续。
 
    **示例** 这次只检查了标题、编号和链接，就记录“已核对标题、编号和链接，正文待复核”。正文已经写完但尚未复核全文时，记录“正文已完成，待全文复核”。
 
@@ -46,7 +42,7 @@
 
 2. **填写实际整理时间。** 两处填写同一个时间，格式为 `YYYY-MM-DD HH:mm`。事后补记时，按能够查证的时间填写；如果只能确认日期，就只写日期。
 
-3. **写清本次做了什么。** 写明处理了哪个章节、完成了什么修改或检查，并按[第 1.2.2 节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:25)记录当前状态。
+3. **写清本次做了什么。** 写明处理了哪个章节、完成了什么修改或检查，并按[第 1.2.2 节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:21)记录当前状态。
 
    **示例** 已在「面试口述版本」补充线程数估算公式，并核对示例中的计算结果。「详细方案」待逐节整理。
 

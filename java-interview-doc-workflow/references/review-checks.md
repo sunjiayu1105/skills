@@ -38,7 +38,7 @@
 
 1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。一级标题应与完整文件名去掉 `.md` 后一致，下级标题的归属、层级和同级编号应正确。适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:29) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:57) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:67)
 
-2. **核对链接的落点。** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。按[详细方案导航](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:187)检查口述中应提供的详细方案链接，核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
+2. **核对链接的落点。** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。按[详细方案导航](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:189)检查口述中应提供的详细方案链接，核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
 
 3. **检查改动影响。** 对照修改前后的内容，逐项核实本次要求和授权范围。检查本篇其他章节及关联文档，包括其他目录中受影响的文档和链接。授权范围内的内容同步修正，超出范围时说明具体影响并请用户确认。
 
@@ -58,6 +58,6 @@
 
 ## 1.6 记录复核结果
 
-每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:273)开头的整理时间。
+每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:275)开头的整理时间。
 
 在篇末「复核结果」中简要写明发现的问题、修正后的核对结果，以及仍待核实的事项。正文无需修改时，写明检查范围和结论。每篇保留最新一条复核结果。

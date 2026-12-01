@@ -40,3 +40,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 ## 2.6 逐篇整理与复核
 
 本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)处理对应的答题文档。
+
+# 3 面试材料日常修改
+
+收到具体的面试材料新增或修改任务时，按[面试材料修改与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-material-change-review.md:1)执行。

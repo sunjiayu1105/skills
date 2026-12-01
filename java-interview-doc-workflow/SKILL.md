@@ -15,17 +15,11 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 2.2 确定整理方式和文档范围
 
-开始整理时，先确认本次是沿用已确认的考点，还是重新梳理考点。用户已明确选择时，直接按该选择执行。
+1. 确定本轮是沿用已确认的考点，还是重新梳理考点。用户已明确选择时，直接按其选择执行。
 
-重新梳理考点时，以用户指定的文档为范围。用户尚未指定时，先确认本次要整理哪些文档。
+2. 以用户指定的文档为本轮整理范围。范围尚不明确时，先请用户指定要处理的文档。
 
-1. 确定整理范围后，按[确定三类前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)查找已有文件。查找时按三位编号和下划线之后的完整名称匹配。
-
-2. 遇到旧名称时，按内容判断文件用途，将仍需保留的内容归入对应的配套文档。
-
-   **示例** 目录中同时有《整理初稿_汇总》和《001–061整理初稿》时，以本轮初稿为主体，将正文仍在引用的依据迁入《整理初稿》。
-
-3. 移除旧文件前，核对仍需保留的内容是否已迁入最新文件，并确认原有引用已指向迁入后的对应位置。
+3. 范围确定后，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)查找并整理已有的前置文档，再进入第 2.3 节核实材料。
 
 ## 2.3 核实材料并形成初稿
 
@@ -61,7 +55,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 2. 沿用已确认考点时，直接使用《问题导航》。需要重组时，先请用户确认方案，实施后在原条目更新答题链接。
 
-3. 核对本轮答题链接后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)。
+3. 核对本轮答题链接后，进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
 
 ## 2.6 逐篇整理与复核
 

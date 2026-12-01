@@ -42,7 +42,7 @@
 
 2. **填写实际整理时间。** 两处填写同一个时间，格式为 `YYYY-MM-DD HH:mm`。事后补记时，按能够查证的时间填写；如果只能确认日期，就只写日期。
 
-3. **写清本次做了什么。** 写明处理了哪个章节、完成了什么修改或检查，并按[第 1.2.2 节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:21)记录当前状态。
+3. **写清本次做了什么。** 写明处理了哪个章节、完成了什么修改或检查，并按[判断本篇应继续整理、完成还是暂停](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:21)记录当前状态。
 
    **示例** 已在「面试口述版本」补充线程数估算公式，并核对示例中的计算结果。「详细方案」待逐节整理。
 

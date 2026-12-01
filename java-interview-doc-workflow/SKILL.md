@@ -29,15 +29,17 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 范围确定后，核实该范围内的材料，形成《整理初稿》。[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)
 
-## 2.3 确定本轮问题和答题范围
+## 2.3 确认是否重新梳理考点
 
-初稿形成后，按用户选择的方式确定本轮问题。用户已说明选题方式时，直接沿用；尚未说明时，再询问是沿用已确认的考点，还是重新梳理考点。
+初稿形成后，单独问用户：“本轮是重新梳理考点，还是沿用已确认的考点？”收到答复后，再进入第 2.4 节。用户已明确选择时，直接按其选择进入第 2.4 节。
+
+## 2.4 确定本轮问题和答题范围
 
 1. **沿用已确认的考点时**，从《问题导航》中读取本轮文档对应的已确认问题和答题范围。[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:5)
 
 2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。完成筛选后，将入选问题登记到《问题导航》，再确定每道题对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:11) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:30) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:50)
 
-## 2.4 确定每道题对应的答题文档
+## 2.5 确定每道题对应的答题文档
 
 1. **重新梳理考点时**，根据待确认的问题直接按需拆分或重组文档。每道题都有对应的答题文档后，请用户确认整理好的《问题导航》。
 
@@ -45,7 +47,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:79)更新《问题导航》。
 
-## 2.5 逐篇整理与复核
+## 2.6 逐篇整理与复核
 
 本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)处理对应的答题文档。
 

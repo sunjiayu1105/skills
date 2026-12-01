@@ -202,7 +202,7 @@
 
 ### 1.4.2 按已确认考点安排答题文档，核对每个问题的链接
 
-1. 重新梳理考点时，根据导航中的待确认条目直接按需调整文档，提交实际的问题与文档对应关系供确认。沿用已确认考点且需要重组时，先确认方案再实施。两种流程均按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)核对文档。
+1. 按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:32)安排答题文档。
 
 2. 答题文档确定后，逐个检查《问题导航》中已确认条目的链接，确保每个问题都指向回答它的文档。
 

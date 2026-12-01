@@ -58,6 +58,6 @@
 
 ## 1.6 记录复核结果
 
-每条「复核结果」以本篇本轮「整理结果」记录的整理时间开头，格式为 `yyyy-MM-dd hh:mm:ss`。
+每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:273)开头的整理时间。
 
 在篇末「复核结果」中简要写明发现的问题、修正后的核对结果，以及仍待核实的事项。正文无需修改时，写明检查范围和结论。每篇保留最新一条复核结果。

@@ -56,15 +56,19 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
    **4.3 修正后复查。** 发现顺序有误时，调整文件名中的编号，同步更新一级标题、《问题导航》和相关引用，再按实际文件名复查顺序。
 
-## 1.5 修正问题并自检
+## 1.5 复核并修正问题
 
-1. 对有依据且在授权范围内的问题，修正对应内容，复核所有受影响的位置。符合要求的原文予以保留。复核或 AI 自检发现技术疑点时，按实际情况判断是否已解决。仍需补充资料、由用户决定或通过检查验证的，将具体事项及其影响写入本篇的「待确认或待验证事项」章节。
+每轮先按顺序[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)、[复核面试口述与考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:17)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:33)、[检查结构、导航和关联文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:43)，覆盖全文及受影响的关联内容。发现有依据且在授权范围内的问题，逐项修正。完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:63)。
 
-2. 完成本轮检查和修正后，执行[AI自检](/C:/Users/Administrator/.codex/skills/java-interview-answer-self-check/SKILL.md:5)。复核或自检又发现能修正的问题时，继续修正并复核，直到一轮检查没有发现可继续修正的问题。
+## 1.6 执行 AI 自检
 
-3. 将复核或 AI 自检时发现的异议写入本篇的「异议与分析」章节，说明有异议的要求或结论、具体分歧及判断依据。
+1. 对本轮复核后的文档执行[AI自检](/C:/Users/Administrator/.codex/skills/java-interview-answer-self-check/SKILL.md:5)。发现有依据且在授权范围内的问题，逐项修正。
 
-## 1.6 记录复核结果
+2. 复核或 AI 自检中遇到仍需补充资料、由用户决定或通过验证才能确定的事项，在本篇的「待确认或待验证事项」中写明具体事项及其影响。对有异议的要求或结论，在「异议与分析」中写明具体分歧和判断依据。
+
+3. 本轮复核或 AI 自检只要有一处修正，就从[复核并修正问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:59)开始下一轮，重新复核并执行 AI 自检。只有同一轮的复核和 AI 自检都没有发现问题，才结束检查并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:71)。
+
+## 1.7 记录复核结果
 
 每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:243)开头的整理时间。
 

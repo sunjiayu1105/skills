@@ -6,7 +6,7 @@
 
 1. 从《问题导航》中列出本轮已确认问题对应的答题文档。发生拆分、合并或改名时，使用导航中更新后的答题链接。用户明确要求整理的其他文档，按指定用途处理。
 
-2. 根据清单建立《文档整理进度》。每篇文档占一行，依次设置「文档」「整理结果」「复核结果」三栏。「文档」栏链接到对应文档，其余两栏随实际进度填写。同一轮分批处理或暂停后继续时，使用同一份进度表。[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)
+2. 每轮整理开始时，根据本轮清单重新建立《文档整理进度》。每篇文档占一行，依次设置「文档」「整理结果」「复核结果」三栏。「文档」栏填写本篇链接，后两栏初始留空，随后只同步本轮产生的篇末记录。同一轮分批处理或暂停后继续时，更新同一份进度表。[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)
 
 ## 1.2 逐篇编写正文并复核
 

@@ -1,12 +1,14 @@
 # 1 逐篇整理与复核
 
+每次整理面试材料时，按本流程对本轮清单中的每篇答题文档先整理正文，再复核全文，并将两项结果分别记入《文档整理进度》。
+
 ## 1.1 确定文档清单并建立总表
 
 1. 从《问题导航》中列出本轮已确认问题对应的答题文档，作为逐篇复核清单。发生拆分、合并或改名时，以导航中更新后的答题链接为准。核对答题依据时，查阅该题引用的原始材料。用户明确要求整理的其他文档，按指定用途处理。
 
 2. 确定本轮复核清单后，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:115)新建进度表。同一轮分批处理或暂停后继续时，更新同一份进度表。
 
-3. 开始处理文档后，按[汇总整理结果和复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:17)更新总表。
+3. 开始处理文档后，按[汇总整理结果和复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:19)更新总表。
 
 ## 1.2 逐篇编写正文并复核
 
@@ -28,4 +30,4 @@
 
 清单中所有可处理的文档完成本轮要求的工作后，对照清单检查总表是否漏篇，再对照各篇末尾的最新记录核对总表中的对应结果。核对完成后，在对话中提供总表链接和整体处理结论。
 
-统计本轮完成篇数时，只计入本轮已按[逐篇编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:11)实际完成「编写正文」和「复核文档」两项工作的答题文档。
+统计本轮完成篇数时，只计入本轮已按[逐篇编写正文并复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:13)实际完成「编写正文」和「复核文档」两项工作的答题文档。

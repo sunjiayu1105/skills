@@ -10,7 +10,7 @@
 
 ### 1.1.2 维护《问题导航》
 
-1. 在《问题导航》中，每道追问放在直接引出它的问题下面。补上实际答题链接，按[在原条目标记确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:199)维护状态。
+1. 在《问题导航》中，每道追问放在直接引出它的问题下面。补上实际答题链接，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:75)维护状态。
 
    文档拆分或重组后，核对读者能否从导航打开本次整理后的每篇文档。汇总等其他文档在导航中列出名称和链接。
 

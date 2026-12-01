@@ -28,7 +28,7 @@
 
 ### 1.1.4 为每道问题确定答题文档和直接上级
 
-1. 每篇答题文档围绕本轮选定的一个问题展开。按[1.2.1 安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:27)，根据文档用途、当前问题和已有材料决定设置哪些章节。
+1. 每篇答题文档围绕本轮选定的一个问题展开。按[1.2.1 安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:23)，根据文档用途、当前问题和已有材料决定设置哪些章节。
 
 2. 为每道已确认的主问题或追问安排答题文档时，按以下步骤处理。
 
@@ -135,7 +135,7 @@
 
 ## 1.3 编制并执行拆分与重组方案
 
-1. 拟定拆分方案时，按[1.5.4 字符数统计](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:135)的字符数统计口径评估面试口述篇幅。预计超过 300 字符时，检查是否有符合独立成篇条件的追问。继续拆分会影响答案完整性时，可以保留较长的口述。
+1. 拟定拆分方案时，按[1.5.6 字符数统计](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:139)的字符数统计口径评估面试口述篇幅。预计超过 300 字符时，检查是否有符合独立成篇条件的追问。继续拆分会影响答案完整性时，可以保留较长的口述。
 
 2. 实施拆分或合并前，将原文中的内容逐项与本次整理后的其他文档对照，找出这些文档还没讲到的内容。确认方案的「内容去向」已逐项写明由哪篇文档承接。
 

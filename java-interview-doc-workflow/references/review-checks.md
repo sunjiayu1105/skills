@@ -12,7 +12,7 @@
 
 1. **把口述当作一次独立回答。** 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各个考点，并覆盖已确认的场景和深度。理解回答必须借助详细方案时，把缺少的关键前提或步骤补到口述中。
 
-2. **检查每段话是否有用。** 逐段试读。删去某段或某个细节后仍能完整回答本题，就删去这部分。核心考点涉及实现时，保留讲清它所需的关键代码、配置、注释或设置理由。前后段解释重复时，合并共同部分，保留各自的条件和限制。结论早于必要解释时，调整讲述顺序。[内容取舍](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:77)
+2. **检查每段话是否有用。** 逐段试读。删去某段或某个细节后仍能完整回答本题，就删去这部分。核心考点涉及实现时，保留讲清它所需的关键代码、配置、注释或设置理由。前后段解释重复时，合并共同部分，保留各自的条件和限制。结论早于必要解释时，调整讲述顺序。[内容取舍](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:67)
 
 3. **顺着流程走一遍。** 按题目要求的每个场景，从触发事件走到结束条件。逐步追问谁在什么条件下对什么对象做了什么，结果怎样影响下一步。遇到并发操作，讲清当前请求凭什么继续。涉及事务时，指出哪些写入一起提交。复核功能总述时，还要检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-writing-rules.md:51)
 
@@ -28,7 +28,7 @@
 
 1. **逐项对照依据。** 查阅正文实际引用的资料或验证结果，核对执行主体、动作、对象、组件关系及结论的成立条件。有疑点时重新核实。引用无法查阅或不能判断是否支持结论时，在对应语句旁标明「来源待确认」，说明影响哪项结论。
 
-2. **分清事实和状态。** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。口述中的来源和状态标识应紧邻对应语句。待确认、待验证和有异议的事项，要与篇末对应记录一致。[口述中的来源和状态标注](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:147) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-writing-rules.md:187)
+2. **分清事实和状态。** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。口述中的来源和状态标识应紧邻对应语句。待确认、待验证和有异议的事项，要与篇末对应记录一致。[口述中的来源和状态标注](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:115) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-writing-rules.md:187)
 
 3. **核验参数与算例。** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-writing-rules.md:173)核对参数用途、适用条件、单位和取值依据。题目问怎样设置时，逐个场景检查初值怎么定、何时调整。实际值未知时标注「实际取值待确认」，已知取值但缺少理由时标注「取值依据待确认」。示例值和建议压测值也要说明用途并标明性质。
 
@@ -36,9 +36,9 @@
 
 ## 1.4 检查结构、导航和关联文档
 
-1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。一级标题应与完整文件名去掉 `.md` 后一致，下级标题的归属、层级和同级编号应正确。适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:27) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:53) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:63)
+1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。一级标题应与完整文件名去掉 `.md` 后一致，下级标题的归属、层级和同级编号应正确。适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:23) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:43) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:51)
 
-2. **核对链接的落点。** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。按[详细方案导航](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:185)检查口述中应提供的详细方案链接，核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
+2. **核对链接的落点。** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。按[详细方案导航](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:167)检查口述中应提供的详细方案链接，核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
 
 3. **检查改动影响。** 对照修改前后的内容，逐项核实本次要求和授权范围。检查本篇其他章节及关联文档，包括其他目录中受影响的文档和链接。授权范围内的内容同步修正，超出范围时说明具体影响并请用户确认。
 
@@ -60,6 +60,6 @@
 
 ## 1.6 记录复核结果
 
-每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:271)开头的整理时间。
+每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:239)开头的整理时间。
 
 在篇末「复核结果」中简要写明发现的问题、修正后的核对结果，以及仍待核实的事项。正文无需修改时，写明检查范围和结论。每篇保留最新一条复核结果。

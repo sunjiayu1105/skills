@@ -1,8 +1,12 @@
+---
+name: java-interview-doc-edit
+description: 新增或修改 Java 面试答题文档时，编排题干、口述、详细方案与整理记录。
+---
 # 1 面试文档编写细则
 
 每轮文档整理按用户确认的考点和答题范围执行。
 
-编写或修订文档时，按[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-writing-rules.md:1)执行。
+编写或修订文档时，按[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:5)执行。
 
 ## 1.1 首轮文档整理前的准备
 

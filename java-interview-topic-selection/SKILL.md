@@ -1,3 +1,7 @@
+---
+name: java-interview-topic-selection
+description: 从材料筛选 Java 面试考点，拟定主问题和追问，并维护已入选问题的导航与确认状态。
+---
 # 1 筛选与确认面试考点
 
 “考点”是希望候选人讲清楚的内容。“问题”是面试官围绕考点提出的完整问句。一道题可以考查多个需要结合起来解释的要点。
@@ -10,7 +14,7 @@
 
 ## 1.2 从材料中挖掘考点
 
-1. **结合公开面试资料找考查角度。** 针对《整理初稿》涉及的技术，查阅公开的高级 Java 岗面经和面试资料，核实哪些考点经常出现。回到项目中，找出能用来考查这些知识的具体场景、设计选择或故障。岗位级别和出题频率的依据见[筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:50)。
+1. **结合公开面试资料找考查角度。** 针对《整理初稿》涉及的技术，查阅公开的高级 Java 岗面经和面试资料，核实哪些考点经常出现。回到项目中，找出能用来考查这些知识的具体场景、设计选择或故障。岗位级别和出题频率的依据见[筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:54)。
 
 2. **从项目本身提取考点。** 逐项查看项目要解决的问题、已知约束和采用的做法。项目材料足以说明考查价值时，即使没有公开相似题，也可以列为候选。可从下表中选择适合该项材料的角度。
 
@@ -78,7 +82,7 @@
 
 2. **关联答题文档。** 按主流程确定每道题对应的答题文档，在原条目中补上实际链接。核对链接是否指向回答该题的文档。拆分、重组及其确认时点遵循主文件中的流程。[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:50)
 
-3. **记录确认结果。** 用户确认的问题标为“已确认”，按用户确认的顺序排列。用户明确排除的问题从本轮清单中移出。尚未决定的问题保留为“待确认”。本轮已确认问题对应的答题文档进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)。
+3. **记录确认结果。** 用户确认的问题标为“已确认”，按用户确认的顺序排列。用户明确排除的问题从本轮清单中移出。尚未决定的问题保留为“待确认”。本轮已确认问题对应的答题文档进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:5)。
 
 4. **处理后续调整。** 需要调整已确认的考点或答题范围时，说明调整理由、受影响的条目和答题文档。用户确认后，更新对应内容。
 

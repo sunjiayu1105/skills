@@ -56,6 +56,8 @@
 
 2. 完成本轮检查和修正后，执行[AI自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/ai-self-check.md:1)。复核或自检又发现能修正的问题时，继续修正并复核，直到一轮检查没有发现可继续修正的问题。
 
+3. 将复核或 AI 自检时发现的异议写入本篇的「异议与分析」章节，说明有异议的要求或结论、具体分歧及判断依据。
+
 ## 1.6 记录复核结果
 
 每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:271)开头的整理时间。

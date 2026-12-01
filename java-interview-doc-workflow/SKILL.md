@@ -35,7 +35,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 2. **沿用已确认的考点时**，核对现有文档能否回答对应问题。需要拆分或重组时，先请用户确认方案，再实施。
 
-文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:75)更新《问题导航》。
+文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:79)更新《问题导航》。
 
 ## 2.6 逐篇整理与复核
 

@@ -20,8 +20,6 @@
 
 编写面试文档时，覆盖本篇文档结构所要求的全部内容。
 
-编写后，按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md:1)检查全文和关联内容，处理发现的问题。
-
 ## 1.2 确定文档结构和标题
 
 编写正文时，按本节要求设置文档结构和标题。

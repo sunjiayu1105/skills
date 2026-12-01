@@ -43,4 +43,4 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 # 3 面试材料日常修改
 
-收到具体的面试材料新增或修改任务时，按[面试材料修改与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-material-change-review.md:1)执行。
+每次新增或修改面试材料后，执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md:1)。

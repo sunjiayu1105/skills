@@ -4,7 +4,11 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 ---
 # 1 单篇面试文档复核步骤
 
-## 1.1 确定复核范围
+## 1.1 复核全文并修正问题
+
+每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:11)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:19)、[检查面试口述、考点和详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:23)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:39)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:49)，覆盖全文及受影响的关联内容。发现有依据且在授权范围内的问题，逐项修正。完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:65)。
+
+### 1.1.1 确定复核范围
 
 逐节检查本篇实际包含的内容，包括正文、附表、示例、代码、引用和待确认事项。先核对用户本次要求和本篇「已确认规则」，明确每项要求适用的场景。
 
@@ -12,9 +16,11 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 - **汇总文档。** 对照应汇总的文档清单检查有无遗漏，核对每项结论是否与对应文档的最新结论一致。
 - **导航文档。** 逐题核对答题范围、候选理由和答题链接，确认目标文档实际回答了这道题。
 
-**检查正文是否易于理解。** 从懂 Java、第一次接触本项目的读者角度逐段通读正文。遇到需要猜测术语含义、指代对象或前后因果关系才能读懂的地方，直接改写。改写后重读该段，核对技术含义和结论成立的条件。
+### 1.1.2 检查正文是否易于理解
 
-## 1.2 复核面试口述与考点
+从懂 Java、第一次接触本项目的读者角度逐段通读正文。遇到需要猜测术语含义、指代对象或前后因果关系才能读懂的地方，直接改写。改写后重读该段，核对技术含义和结论成立的条件。
+
+### 1.1.3 检查面试口述、考点和详细方案
 
 1. **把口述当作一次独立回答。** 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各个考点，并覆盖已确认的场景和深度。理解回答必须借助详细方案时，把缺少的关键前提或步骤补到口述中。
 
@@ -30,7 +36,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 6. **核对题目边界。** 题干应当能用面试官提问前已知的信息提出，并覆盖已确认的答题范围。同一机制涉及多道题时，从《问题导航》逐题打开答题文档，按各题范围核对。功能总述中某个细节仅回答独立追问时，检查其归属。题干措辞有误时给出准确问法；需要增删考点或调整范围时，说明依据、拟调整的问题和范围，待用户确认后再更新导航和受影响的答题文档。
 
-## 1.3 核实技术结论、参数和来源
+### 1.1.4 核实技术结论、参数和来源
 
 1. **逐项对照依据。** 查阅正文实际引用的资料或验证结果，核对执行主体、动作、对象、组件关系及结论的成立条件。有疑点时重新核实。引用无法查阅或不能判断是否支持结论时，在对应语句旁标明「来源待确认」，说明影响哪项结论。
 
@@ -40,7 +46,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **用材料中的数复算。** 检查完整公式是否出现在算例之前，再用文中给出的数值和单位重算。题目要求判断取值是否合理时，用项目数据算出可确定的工作量或任务数，结合运行条件解释结果。材料不足时，指出缺少哪项数据、影响哪个判断。
 
-## 1.4 检查结构、导航和关联文档
+### 1.1.5 核对文档结构、编号和关联引用
 
 1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。一级标题应与完整文件名去掉 `.md` 后一致，下级标题的归属、层级和同级编号应正确。适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:27) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:47) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:55)
 
@@ -50,25 +56,23 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **提交前核对文件清单。** 新建或改名的材料文件使用三位数字和下划线开头。按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:5)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:79)处理编号冲突。对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:119)核实前置文档的名称、顺序和保留要求。
 
-   **4.1 按文件编号排序。** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
+   1. **按文件编号排序。** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 
-   **4.2 逐组核对顺序。** 检查每篇主文档是否排在其直接分文档之前。总述文档与展开各阶段的分文档也按此核对。用户已指定其他顺序时，按指定顺序核对。
+   2. **逐组核对顺序。** 检查每篇主文档是否排在其直接分文档之前。总述文档与展开各阶段的分文档也按此核对。用户已指定其他顺序时，按指定顺序核对。
 
-   **4.3 修正后复查。** 发现顺序有误时，调整文件名中的编号，同步更新一级标题、《问题导航》和相关引用，再按实际文件名复查顺序。
+   3. **修正后复查。** 发现顺序有误时，调整文件名中的编号，同步更新一级标题、《问题导航》和相关引用，再按实际文件名复查顺序。
 
-## 1.5 复核并修正问题
-
-每轮先按顺序[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)、[复核面试口述与考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:17)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:33)、[检查结构、导航和关联文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:43)，覆盖全文及受影响的关联内容。发现有依据且在授权范围内的问题，逐项修正。完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:63)。
-
-## 1.6 执行 AI 自检
+## 1.2 执行 AI 自检
 
 1. 对本轮复核后的文档执行[AI自检](/C:/Users/Administrator/.codex/skills/java-interview-answer-self-check/SKILL.md:5)。发现有依据且在授权范围内的问题，逐项修正。
 
 2. 复核或 AI 自检中遇到仍需补充资料、由用户决定或通过验证才能确定的事项，在本篇的「待确认或待验证事项」中写明具体事项及其影响。对有异议的要求或结论，在「异议与分析」中写明具体分歧和判断依据。
 
-3. 本轮复核或 AI 自检只要有一处修正，就从[复核并修正问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:59)开始下一轮，重新复核并执行 AI 自检。只有同一轮的复核和 AI 自检都没有发现问题，才结束检查并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:71)。
+## 1.3 判断是否需要重新复核
 
-## 1.7 记录复核结果
+本轮复核或 AI 自检只要有一处修正，就从[复核全文并修正问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)开始下一轮，重新复核并执行 AI 自检。只有同一轮的复核和 AI 自检都没有发现问题，才结束检查并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:75)。
+
+## 1.4 记录复核结果
 
 每条「复核结果」开头原样复制本篇本轮[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:243)开头的整理时间。
 

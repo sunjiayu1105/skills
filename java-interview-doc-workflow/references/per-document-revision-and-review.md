@@ -12,7 +12,7 @@
 
 1. **编写正文。** 按[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-document-writing.md:1)编写或修订本篇答题文档。
 
-2. **复核本轮文档。** 正文编写完成后，按《[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md:1)》复核本篇文档及受影响的关联内容。
+2. **复核文档。** 按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/review-checks.md:1)复核本篇文档及受影响的关联内容。
 
 ## 1.3 汇总整理结果和复核结果
 

@@ -173,3 +173,7 @@
 ### 1.2.6 执行 AI 自检
 
 完成本篇文档的前五项检查并处理发现的问题后，按《[AI自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/ai-self-check.md:1)》复核本轮整理结果。
+
+### 1.2.7 记录复核结果
+
+本篇复核结束后，在篇末「复核结果」中简要写明发现了什么问题、修正后核对的结果，以及仍待核实的事项。复核后无需修改时，写明检查范围和结论。每篇保留最新一条复核结果。

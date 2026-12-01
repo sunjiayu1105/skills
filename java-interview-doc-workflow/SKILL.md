@@ -13,33 +13,37 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 整理专题材料或单独新增、修改答题文档时，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/cross-topic-rules.md:1)查阅适用规则，并在本次修改中同步更新受影响的公共规则条目。
 
-# 2 专题材料整理流程
+# 2 确定本轮整理范围
 
-## 2.1 确定本轮文档范围
+## 2.1 确认是否拆分专题
 
-1. **确认是否拆分专题。** 先问用户：“本轮需要先拆分专题吗？”用户回答需要时，按[专题划分与公共说明](references/topic-organization.md)处理指定的功能材料根目录。根目录尚未明确时，先请用户指定。专题整理完成后，按实际目录进入第 2 步。用户回答无需拆分时，直接进入第 2 步。
+先单独问用户“本轮需要先拆分专题吗？”用户选择拆分时，按[专题划分与公共说明](references/topic-organization.md)处理指定的功能材料根目录。根目录尚未明确时，先请用户指定。拆分完成后，根据实际目录确认本轮专题。用户选择跳过拆分时，直接确认本轮专题。
 
-2. **确认本轮专题目录。** 单独问用户：“本轮整理哪个专题目录？”用户已给出目录时，用实际目录名请其核对。
+## 2.2 确认本轮专题目录
 
-3. **确认本轮具体文档。** 专题确定后，列出目录内的文档编号和完整文件名。用户可以选择全部、编号范围或单篇。若用户已给出编号，列出对应文件名供其核对。确认后进入“核实材料并形成初稿”。
+单独问用户“本轮整理哪个专题目录？”用户已给出目录时，用实际目录名请其核对。在确认的专题目录内维护《整理初稿》《问题导航》和《文档整理进度》。
 
-用户指定专题目录时，以该目录作为本轮整理范围，在目录内维护《整理初稿》《问题导航》和《文档整理进度》。用户同时指定文档编号时，按该专题内的编号确定范围。
+## 2.3 确认本轮具体文档
 
-## 2.2 核实材料并形成初稿
+列出该专题目录内的文档编号和完整文件名，再问用户“本轮整理其中哪些文档？”用户可以选择全部、编号范围或单篇。用户已给出编号时，列出该专题内对应的文件名供其核对。范围确认后，进入“核实材料并形成初稿”。
+
+# 3 整理与复核专题材料
+
+## 3.1 核实材料并形成初稿
 
 范围确定后，核实该范围内的材料，形成《整理初稿》。[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/material-verification-and-draft.md:1)
 
-## 2.3 确认是否重新梳理考点
+## 3.2 确认是否重新梳理考点
 
-初稿形成后，单独问用户：“本轮是重新梳理考点，还是沿用已确认的考点？”收到答复后，再进入第 2.4 节。用户已明确选择时，直接按其选择进入第 2.4 节。
+初稿形成后，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”用户已明确选择时，按其选择进入“确定本轮问题和答题范围”。
 
-## 2.4 确定本轮问题和答题范围
+## 3.3 确定本轮问题和答题范围
 
 1. **沿用已确认的考点时**，从《问题导航》中读取本轮文档对应的已确认问题和答题范围。[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:5)
 
 2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。完成筛选后，将入选问题登记到《问题导航》，再确定每道题对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:11) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:30) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:50)
 
-## 2.5 确定每道题对应的答题文档
+## 3.4 确定每道题对应的答题文档
 
 1. **重新梳理考点时**，根据待确认的问题直接按需拆分或重组文档。每道题都有对应的答题文档后，请用户确认整理好的《问题导航》。
 
@@ -47,10 +51,10 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/document-restructure.md:1)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/interview-topics.md:79)更新《问题导航》。
 
-## 2.6 逐篇整理与复核
+## 3.5 逐篇整理与复核
 
 本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/per-document-revision-and-review.md:1)处理对应的答题文档。
 
-# 3 Skill 编写规范
+# 4 Skill 编写规范
 
 拟定、修订或写入 Skill 规则时，按[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/references/skill-writing-rules.md:1)执行。

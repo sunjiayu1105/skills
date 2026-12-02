@@ -42,7 +42,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 1. **逐项对照依据。** 查阅正文实际引用的资料或验证结果，核对执行主体、动作、对象、组件关系及结论的成立条件。有疑点时重新核实。引用无法查阅或不能判断是否支持结论时，在对应语句旁标明「来源待确认」，说明影响哪项结论。
 
-2. **分清事实和状态。** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。口述中的来源和状态标识应紧邻对应语句。待确认、待验证和有异议的事项，要与篇末对应记录一致。[口述中的来源和状态标注](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:119) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:191)
+2. **分清事实和状态。** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。口述中的来源和状态标识应紧邻对应语句。待确认、待验证和有异议的事项，要与篇末对应记录一致。[口述中的来源和状态标注](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:119) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:191) 逐条对照本轮取得的确认答复或验证结果，检查篇末事项是否仍待处理。事项已解决时，核对正文是否写明结论及必要依据，并更新各处状态。各处表述一致后，从篇末移除已解决的条目。只解决了一部分时，保留仍待确认或验证的具体事项。[更新事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:223)
 
 3. **核验参数与算例。** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:177)核对参数用途、适用条件、单位和取值依据。题目问怎样设置时，逐个场景检查初值怎么定、何时调整。实际值未知时标注「实际取值待确认」，已知取值但缺少理由时标注「取值依据待确认」。示例值和建议压测值也要说明用途并标明性质。
 

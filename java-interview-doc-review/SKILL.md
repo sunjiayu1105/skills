@@ -50,7 +50,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 ### 1.1.5 核对文档结构、编号和关联引用
 
-1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。一级标题应与完整文件名去掉 `.md` 后一致，下级标题的归属、层级和同级编号应正确。适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:27) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:47) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:55)
+1. **核对章节和标题。** 按文档用途检查章节取舍、顺序和标题编号。检查全文是否只有一个一级标题，标题文字是否与去掉 `.md` 后的完整文件名一致。核对各章是否从二级标题开始，子标题是否归在对应主题下、同级编号是否连续，并检查各级标题能否概括对应内容、标题与正文之间是否留有空行。[设置标题和编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:35) 适用于全文的版本和采用的材料集中在篇首「说明」中，并核对来源链接。答题文档的「问题」章节应保留导航条目的完整内容和顺序。[安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:27) · [整理说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:47) · [整理问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:55)
 
 2. **核对链接的落点。** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。按[详细方案导航](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:171)检查口述中应提供的详细方案链接，核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
 

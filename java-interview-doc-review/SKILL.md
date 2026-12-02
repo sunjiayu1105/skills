@@ -56,7 +56,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 3. **检查改动影响。** 对照修改前后的内容，逐项核实本次要求和授权范围。检查本篇其他章节及关联文档，包括其他目录中受影响的文档和链接。授权范围内的内容同步修正，超出范围时说明具体影响并请用户确认。
 
-4. **提交前核对文件清单。** 新建或改名的材料文件使用三位数字和下划线开头。按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:5)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:79)处理编号冲突。对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:119)核实前置文档的名称、顺序和保留要求。
+4. **提交前核对文件清单。** 新建或改名的材料文件使用三位数字和下划线开头。按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:5)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:81)处理编号冲突。对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:121)核实前置文档的名称、顺序和保留要求。
 
    1. **按文件编号排序。** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 

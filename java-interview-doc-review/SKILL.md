@@ -50,7 +50,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 1. **口述开头** 对照本题的「问题」「考点」和「答题范围」，单独读口述开头，检查它是否已经直接回答题目。[开头](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)
 
-2. **总述深度** 总述题涉及已有独立追问时，检查「答题范围」是否写清本篇讲到哪一步、哪个具体问题由追问承接，再核对口述是否按这个范围展开。[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:48)
+2. **总述深度** 对照《问题导航》中本题和相关追问的题目、考点与答题范围，判断本题是否需要串起多个环节，并由追问展开各环节的具体做法。属于总述题时，逐个环节核对追问中对上一级答案的范围说明，检查口述是否讲清衔接下一步所需的前提、动作和结果。发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:10) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:48)
 
 3. **考点覆盖** 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各个考点，并覆盖已确认的场景和深度。
 

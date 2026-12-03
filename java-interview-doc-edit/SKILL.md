@@ -2,11 +2,13 @@
 name: java-interview-doc-edit
 description: 新增或修改 Java 面试答题文档时，编排题干、口述、详细方案与整理记录。
 ---
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+
 # 1 面试文档编写细则
 
 每轮文档整理按用户确认的考点和答题范围执行。
 
-编写或修订文档时，按[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:5)执行。
+编写或修订文档时，按[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)执行。
 
 ## 1.1 首轮文档整理前的准备
 
@@ -30,7 +32,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    **示例** 题目问「为什么批次状态更新和任务初始化要放在同一个事务中？」如果「面试口述版本」已讲清分别提交的风险和同一事务的作用，且没有需要另行展开的内容，可以省略「详细方案」。正文按项目材料说明这是设计方案。
 
-2. 答题文档按以下顺序排列本篇实际使用的章节：说明 → 问题 → 面试口述版本 → 详细方案 → 已确认规则 → 待确认或待验证事项 → 异议与分析 → 整理结果 → 复核结果。
+2. 答题文档按以下顺序排列本篇实际使用的章节：说明 → 问题 → 面试口述版本 → 详细方案 → 已确认规则 → 待确认或待验证事项 → 异议与分析 → Skill 执行记录 → 整理结果 → 复核结果。
 
 ### 1.2.2 设置标题和编号
 
@@ -72,7 +74,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ### 1.5.1 内容取舍
 
-1. 围绕「问题」章节的题目和考点直接作答。已限定场景和深度时，在该范围内逐项讲清。总述按[划分总述与追问各自要讲的内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:53)确定答题范围。
+1. 围绕「问题」章节的题目和考点直接作答。已限定场景和深度时，在该范围内逐项讲清。总述按[划分总述与追问各自要讲的内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:55)确定答题范围。
 
 2. 在每个考点下交代理解答案所需的前提、理由、条件和示例，让读者只看口述就能理解。
 

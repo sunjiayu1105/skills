@@ -2,6 +2,8 @@
 name: java-interview-doc-organization
 description: 按已确定的考点拆分、移动或重组 Java 面试文档，维护主分关系、编号、导航和引用。
 ---
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+
 # 1 面试文档拆分与重组
 
 ## 1.1 确定各篇文档写什么
@@ -14,7 +16,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ### 1.1.2 维护《问题导航》
 
-1. 在《问题导航》中，每道追问放在直接引出它的问题下面。补上实际答题链接，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:85)维护状态。
+1. 在《问题导航》中，每道追问放在直接引出它的问题下面。补上实际答题链接，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:87)维护状态。
 
    文档拆分或重组后，核对读者能否从导航打开本次整理后的每篇文档。汇总等其他文档在导航中列出名称和链接。
 
@@ -32,7 +34,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ### 1.1.4 为每道问题确定答题文档和直接上级
 
-1. 每篇答题文档围绕本轮选定的一个问题展开。按[1.2.1 安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:27)，根据文档用途、当前问题和已有材料决定设置哪些章节。
+1. 每篇答题文档围绕本轮选定的一个问题展开。按[1.2.1 安排文档章节](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:29)，根据文档用途、当前问题和已有材料决定设置哪些章节。
 
 2. 为每道已确认的主问题或追问安排答题文档时，按以下步骤处理。
 
@@ -92,7 +94,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 2. 默认的主分顺序与内容依赖冲突时，在拆分方案中列明冲突和建议顺序，按用户确认的顺序编号。用户已指定顺序或起始编号时，按其要求执行。
 
-3. 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:5)确定参与编号的范围，将同一专题的已有和新增文档排在同一序列中，按确定的文档顺序分配连续的三位编号，不使用子编号。合并或移动文档后出现空号时，将后续文档按该顺序依次前移，补齐空号。需要调整本次授权范围外的文档时，先说明影响并请用户确认。
+3. 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)确定参与编号的范围，将同一专题的已有和新增文档排在同一序列中，按确定的文档顺序分配连续的三位编号，不使用子编号。合并或移动文档后出现空号时，将后续文档按该顺序依次前移，补齐空号。需要调整本次授权范围外的文档时，先说明影响并请用户确认。
 
    **示例** 原 `013` 的内容并入 `012`，原 `013` 文件经确认移除后，原 `014` 改为 `013`，原 `015` 改为 `014`，后续文档依次前移。
 
@@ -141,7 +143,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ## 1.3 编制并执行拆分与重组方案
 
-1. 拟定拆分方案时，按[1.5.6 字符数统计](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:145)的字符数统计口径评估面试口述篇幅。预计超过 300 字符时，检查是否有符合独立成篇条件的追问。继续拆分会影响答案完整性时，可以保留较长的口述。
+1. 拟定拆分方案时，按[1.5.6 字符数统计](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:147)的字符数统计口径评估面试口述篇幅。预计超过 300 字符时，检查是否有符合独立成篇条件的追问。继续拆分会影响答案完整性时，可以保留较长的口述。
 
 2. 实施拆分或合并前，将原文中的内容逐项与本次整理后的其他文档对照，找出这些文档还没讲到的内容。确认方案的「内容去向」已逐项写明由哪篇文档承接。
 
@@ -165,7 +167,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 拟将《批次处理流程》中的「暂停与恢复」拆到《批次暂停与恢复》时，在方案中注明《迁移总览》里原来指向该小节的链接将改为指向新文档。
 
-7. 按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:50)确定本轮重组的实施和确认顺序。
+7. 按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)确定本轮重组的实施和确认顺序。
 
 8. 需要调整已确认的拆分方案时，先向用户说明要改什么、为什么要改，以及会影响哪些文档和链接。等用户确认这些变更后，再按调整后的方案修改文件和链接。
 
@@ -205,6 +207,6 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 原 `013` 顺延为 `014` 后，将考点导航及相关文档中指向原 `013` 的链接改为指向 `014`。如果正文也有移动，再核对链接指向的行号。
 
-6. 完成拆分检查并修正发现的问题后，按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:50)完成本轮文档确认和链接核对，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)。
+6. 完成拆分检查并修正发现的问题后，按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)完成本轮文档确认和链接核对，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)。
 
 7. 本次整理结束或暂停后，在导航文档的「拆分记录」章节记录实际文件变更和已完成的检查结果。主分关系和尚待确认或验证的事项已有记录时，引用对应位置即可。

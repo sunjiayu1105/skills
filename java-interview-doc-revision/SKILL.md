@@ -2,6 +2,8 @@
 name: java-interview-doc-revision
 description: 按已确认的问题清单逐篇整理 Java 面试文档并复核全文，同步篇末结果和本轮进度表。
 ---
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+
 # 1 逐篇整理与复核
 
 每次整理面试材料时，按本流程对本轮清单中的每篇答题文档先整理正文，再复核全文，并将两项结果分别记入《文档整理进度》。
@@ -10,13 +12,13 @@ description: 按已确认的问题清单逐篇整理 Java 面试文档并复核�
 
 1. 从《问题导航》中列出本轮已确认问题对应的答题文档。发生拆分、合并或改名时，使用导航中更新后的答题链接。用户明确要求整理的其他文档，按指定用途处理。
 
-2. 每轮整理开始时，根据本轮清单重新建立《文档整理进度》。每篇文档占一行，依次设置「文档」「整理结果」「复核结果」三栏。「文档」栏填写本篇链接，后两栏初始留空，随后只同步本轮产生的篇末记录。同一轮分批处理或暂停后继续时，更新同一份进度表。[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:121)
+2. 每轮整理开始时，根据本轮清单重新建立《文档整理进度》。每篇文档占一行，依次设置「文档」「整理结果」「复核结果」三栏。「文档」栏填写本篇链接，后两栏初始留空，随后只同步本轮产生的篇末记录。同一轮分批处理或暂停后继续时，更新同一份进度表。[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:123)
 
 ## 1.2 逐篇编写正文并复核
 
-1. **整理正文。** 从《问题导航》打开当前答题文档，对照该题已确认的考点和答题范围，查阅该题引用的原始材料，编写或修订正文。已有内容符合要求时，保留原文。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:5)
+1. **整理正文。** 从《问题导航》打开当前答题文档，对照该题已确认的考点和答题范围，查阅该题引用的原始材料，编写或修订正文。已有内容符合要求时，保留原文。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:7)
 
-2. **复核全文。** 通读整理后的文档，按单篇复核步骤检查各节内容及受影响的关联文档。发现问题后修正，并复查改动涉及的位置。[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:5)
+2. **复核全文。** 通读整理后的文档，按单篇复核步骤检查各节内容及受影响的关联文档。发现问题后修正，并复查改动涉及的位置。[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)
 
 3. **记录本篇结果。** 在文档末尾写下本轮「整理结果」后，就把这段话原样填入《文档整理进度》的「整理结果」栏。「复核结果」也一样，写好后就原样填入「复核结果」栏。以后更新了哪一项，就同时更新表里的同一栏。
 

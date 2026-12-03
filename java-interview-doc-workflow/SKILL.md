@@ -7,11 +7,15 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 1.1 独立判断与正确性核验
 
-以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:5)执行。
+以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。
 
 ## 1.2 跨专题公共规则维护
 
-整理专题材料或单独新增、修改答题文档时，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:5)查阅适用规则，并在本次修改中同步更新受影响的公共规则条目。
+整理专题材料或单独新增、修改答题文档时，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用规则，并在本次修改中同步更新受影响的公共规则条目。
+
+## 1.3 记录 Skill 执行情况
+
+在文档的「整理结果」前设置「Skill 执行记录」。无论通过 `java-interview-doc-workflow` 处理文档，还是单独执行某个 Skill 处理文档，每次开始执行时，都记下实际开始时间和 Skill 名称。按执行先后逐行追加到对应文档，时间格式为 `yyyy-MM-dd HH:mm:ss`。同一 Skill 执行多次，每次各记一行，保留已有记录。
 
 # 2 确定本轮整理范围
 
@@ -21,7 +25,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 2. 用户选择拆分时，再单独问“本轮要对哪个文件夹下的文档进行专题拆分？”用户在本轮已给出路径时，展示完整路径，请用户核对。
 
-3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:5)盘点并拆分该目录下的文档。完成后，进入第 2.2 节，从实际专题目录中确认本轮要整理的专题。
+3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。完成后，进入第 2.2 节，从实际专题目录中确认本轮要整理的专题。
 
 ## 2.2 确认本轮专题目录
 
@@ -35,7 +39,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 3.1 核实材料并形成初稿
 
-范围确定后，核实该范围内的材料，形成《整理初稿》。[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:5)
+范围确定后，核实该范围内的材料，形成《整理初稿》。[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)
 
 ## 3.2 确认是否重新梳理考点
 
@@ -43,9 +47,9 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 3.3 确定本轮问题和答题范围
 
-1. **沿用已确认的考点时**，从《问题导航》中读取本轮文档对应的已确认问题和答题范围。[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:9)
+1. **沿用已确认的考点时**，从《问题导航》中读取本轮文档对应的已确认问题和答题范围。[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:11)
 
-2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。逐题筛选后，把每道追问和直接引出它的上一级问题放在一起，核对两道题的题干、考点和答题范围。若上一级题干已经明确问到了追问要单独考查的内容，判断删去这部分后，上一级问题能否完整考查原定目标。可以删去时，收窄上一级题干和答题范围，保留引出追问所需的内容。完成核对后，将入选问题登记到《问题导航》，再确定每道题对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:15) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:34) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:54)
+2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。逐题筛选后，把每道追问和直接引出它的上一级问题放在一起，核对两道题的题干、考点和答题范围。若上一级题干已经明确问到了追问要单独考查的内容，判断删去这部分后，上一级问题能否完整考查原定目标。可以删去时，收窄上一级题干和答题范围，保留引出追问所需的内容。完成核对后，将入选问题登记到《问题导航》，再确定每道题对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:17) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:36) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:56)
 
 ## 3.4 确定每道题对应的答题文档
 
@@ -53,11 +57,11 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 2. **沿用已确认的考点时**，核对现有文档能否回答对应问题。需要拆分或重组时，先请用户确认方案，再实施。
 
-文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:5)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:85)更新《问题导航》。
+文档调整和链接核对按[面试文档拆分与重组](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:7)执行。用户确认整理结果后，按[记录确认结果](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:87)更新《问题导航》。
 
 ## 3.5 逐篇整理与复核
 
-本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:5)处理对应的答题文档。
+本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)处理对应的答题文档。
 
 # 4 Skill 编写规范
 

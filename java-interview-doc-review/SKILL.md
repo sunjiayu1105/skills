@@ -134,7 +134,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 13. **事项拆分** 检查每条记录是否只包含一个需要确认或验证的事项。多个事项合在一条时，逐项拆开。
 
-14. **待确认与待验证** 需要补充信息、确认事实或由用户决定的，标为「待确认」。需要通过检查或测试判断结果的，标为「待验证」。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22) · [待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:98)
+14. **待确认与待验证** 需要补充信息、确认事实或由用户决定的，标为「待确认」。本题要求判断实际实现或运行结果，且现有证据不足时，检查对应结论是否标为「待验证」，并写明需要核实的行为或结果。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22) · [待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:98)
 
 15. **事项更新** 逐条对照本轮取得的确认答复或验证结果，检查篇末事项是否仍待处理。事项已解决时，核对正文是否写明结论及必要依据，并更新各处状态。各处表述一致后，从篇末移除已解决的条目。只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:100)
 

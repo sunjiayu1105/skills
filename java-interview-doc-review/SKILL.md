@@ -208,7 +208,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 1. **重新复核** 本轮复核或 AI 自检只要有一处修正，就从[复核全文并修正问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:9)开始下一轮，重新复核并执行 AI 自检。
 
-2. **结束复核** 只有同一轮的复核和 AI 自检都没有发现问题，才结束检查并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:213)。
+2. **结束复核** 如果还有事项需要确认或验证，检查正文是否写清哪些结论仍待确认或验证，再检查篇末是否写清具体事项及其影响。本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:213)。
 
 ## 1.4 记录复核结果
 

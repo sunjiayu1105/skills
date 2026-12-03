@@ -7,7 +7,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 1.1 独立判断与正确性核验
 
-以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-shared-rules/SKILL.md:6)执行。
+以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
 
 ## 1.2 跨专题公共规则维护
 

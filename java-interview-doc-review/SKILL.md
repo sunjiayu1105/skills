@@ -116,7 +116,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **篇末来源记录** 引用处标有「来源待确认」时，核对篇末「待确认或待验证事项」是否写明需要核验的具体内容。[来源待确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:34)
 
-5. **验证材料不足** 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-shared-rules/SKILL.md:6)检查正文和篇末待办，删除仅因方案尚未实现而添加的验证说明。题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。证据不足时，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)说明缺少的依据和受影响的结论。复核记录只写实际执行的检查及其结果。
+5. **验证材料不足** 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)检查正文和篇末待办，删除仅因方案尚未实现而添加的验证说明。题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。证据不足时，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)说明缺少的依据和受影响的结论。复核记录只写实际执行的检查及其结果。
 
 6. **事实与状态** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。
 

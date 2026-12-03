@@ -16,7 +16,7 @@ description: 按已确认的问题清单逐篇整理 Java 面试文档并复核�
 
 ## 1.2 逐篇编写正文并复核
 
-1. **整理正文。** 从《问题导航》打开当前答题文档，对照该题已确认的考点和答题范围，查阅该题引用的原始材料，编写或修订正文。已有内容符合要求时，保留原文。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:7)
+1. **整理正文。** 从《问题导航》打开当前答题文档，对照该题已确认的考点和答题范围，查阅该题引用的原始材料，编写或修订正文。已有内容符合要求时，保留原文。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)
 
 2. **复核全文。** 通读整理后的文档，按单篇复核步骤检查各节内容及受影响的关联文档。发现问题后修正，并复查改动涉及的位置。[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)
 

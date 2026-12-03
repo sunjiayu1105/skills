@@ -82,7 +82,7 @@ description: 从材料筛选 Java 面试考点，拟定主问题和追问，并�
 
    提交用户确认前，将本轮范围内的导航条目与入选清单逐题核对：补齐遗漏的入选题，移出本轮落选的旧题，确保两份清单中的问题一致。
 
-2. **关联答题文档。** 按主流程确定每道题对应的答题文档，在原条目中补上实际链接。核对链接是否指向回答该题的文档。拆分、重组及其确认时点遵循主文件中的流程。[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)
+2. **关联答题文档。** 按主流程确定每道题对应的答题文档，在原条目中补上实际链接。核对链接是否指向回答该题的文档。拆分、重组及其确认时点遵循主文件中的流程。[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)
 
 3. **记录确认结果。** 用户确认的问题标为“已确认”，按用户确认的顺序排列。用户明确排除的问题从本轮清单中移出。尚未决定的问题保留为“待确认”。本轮已确认问题对应的答题文档进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)。
 

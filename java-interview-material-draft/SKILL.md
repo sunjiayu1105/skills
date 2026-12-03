@@ -38,9 +38,9 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 1. 来源无法查阅或确认时，标明“来源待确认”，说明待核实内容和受影响的结论；其他有依据的内容可以继续整理。
 
-2. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:94)记录发现的待确认或待验证事项。
+2. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:96)记录发现的待确认或待验证事项。
 
-3. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:98)记录发现的异议。
+3. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:100)记录发现的异议。
 
 4. 整理中发现的问题写入文档的对应章节。无法归入文档现有问题章节的事项，在对话中说明。对话中的其他内容按本次任务的需要决定。
 

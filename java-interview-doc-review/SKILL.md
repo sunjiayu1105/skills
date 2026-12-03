@@ -116,7 +116,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **篇末来源记录** 引用处标有「来源待确认」时，核对篇末「待确认或待验证事项」是否写明需要核验的具体内容。[来源待确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:34)
 
-5. **验证材料不足** 无法取得项目代码、运行环境或实际配置时，省略只能依赖这些材料完成的检查，并在对应正文和「待确认或待验证事项」中说明缺少的材料、受影响的结论及后续核验方式。不得把未执行的代码检查、运行验证或生产配置核对记录为已完成。
+5. **验证材料不足** 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-shared-rules/SKILL.md:6)检查正文和篇末待办，删除仅因方案尚未实现而添加的验证说明。题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。证据不足时，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)说明缺少的依据和受影响的结论。复核记录只写实际执行的检查及其结果。
 
 6. **事实与状态** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。
 
@@ -172,7 +172,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 8. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:86)检查口述中应提供的详细方案链接。
 
-9. **本地链接跳转** 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:215)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
+9. **本地链接跳转** 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:217)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
 
 10. **授权范围** 对照修改前后的内容，逐项核实本次要求和授权范围。
 

@@ -104,7 +104,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 27. **口述字符数** 按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:76)复算当前口述内容，核对「口述内容字符数：N」的数值、位置和前后空行。复核中改动了口述小标题或正文时，按修改后的内容重新统计并更新该说明。
 
-28. **口述分段** 口述使用小标题分段时，逐段核对小标题能否概括该段要点。[分段规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:58)
+28. **口述分段** 按分段规则检查口述是否需要小标题。需要时，逐个阶段核对是否有对应的小标题，以及标题能否概括该阶段要做什么。[分段规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:58)
 
 ### 1.1.4 核实技术结论、参数和来源
 

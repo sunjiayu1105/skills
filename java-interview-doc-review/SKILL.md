@@ -48,7 +48,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 ### 1.1.3 检查面试口述、考点和详细方案
 
-1. **口述开头** 对照本题的「问题」「考点」和「答题范围」，单独读口述开头，检查它是否已经直接回答题目。[开头](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)
+1. **口述开头** 对照本题的问题、考点和答题范围，单独读第一段，检查这段话能否自然地说出口，并直接回答题目。总述题检查第一段是否概括了整体方案，段前是否有“总述”小标题。追问和独立问题检查第一段是否给出了本题结论。一段已经答清时，口述可以到此结束。[开头](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)
 
 2. **总述深度** 对照《问题导航》中本题和相关追问的题目、考点与答题范围，判断本题是否需要串起多个环节，并由追问展开各环节的具体做法。属于总述题时，逐个环节核对追问中对上一级答案的范围说明，检查口述是否讲清衔接下一步所需的前提、动作和结果。发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:10) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:48)
 

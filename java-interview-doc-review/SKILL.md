@@ -164,7 +164,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **技术栈说明** 核对篇首「说明」中的技术栈版本和正文中对应内容的来源链接。[说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:38)
 
-5. **问题条目** 答题文档的「问题」章节应保留导航条目的完整内容和顺序。[问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)
+5. **问题条目** 对照《问题导航》，检查答题文档的「问题」章节是否完整保留了本题条目的内容和顺序。「考点」和「候选理由」应各有一个小标题。导航中有「答题范围」时，也应为它单设小标题。「考点」下应使用有序列表，每项列出一个考点。[问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)
 
 6. **上一级问题** 如果本题承接另一道题，对照《问题导航》中的承接关系，检查本篇「说明」是否链接到直接上一级问题的答题文档。
 

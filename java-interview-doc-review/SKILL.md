@@ -78,7 +78,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 14. **阶段交接** 复核功能总述时，还要检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:57)
 
-15. **选择理由** 对方案选择，检查口述是否给出了影响选择的业务规则。[方案选择](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:64)
+15. **选择理由** 口述中提到方案选择时，检查是否讲清了为什么选这个方案。如果理解这个选择需要业务背景，再检查口述是否先交代了相关业务前提，接着说明原有做法可能遇到什么问题，以及采用所选方案后，处理结果会怎样变化。[方案选择](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:64)
 
 16. **机制边界** 对机制，检查它保护哪些操作、保护在何处结束。
 

@@ -18,7 +18,7 @@ description: 按《问题清单》逐篇整理与复核答题文档，在对应�
 
 1. **整理正文。** 从《问题清单》打开对应的答题文档，对照已确认的考点和答题范围，查阅引用的原始材料，整理正文。已有内容符合要求时保留原文。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)
 
-2. **复核全文。** 按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)检查本篇及受影响的关联文档。复核或自检中修正了内容时，重新复核全文并执行自检。本轮复核和自检均未发现需要修改的内容后，再记录本篇结果。
+2. **复核全文。** 按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)检查本篇及受影响的关联文档。达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:221)的条件后，记录本篇结果。
 
 3. **记录本篇结果。** 每篇整理完成后，将篇末「整理结果」原样写入《问题清单》的对应条目。全文复核完成后，同步该篇「复核结果」。保存后重读答题文档，确认两项篇末记录各自独占一行、使用二级标题，并与清单一致。更新结果时同步对应条目。
 

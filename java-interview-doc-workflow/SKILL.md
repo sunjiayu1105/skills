@@ -63,7 +63,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 ## 3.5 逐篇整理与复核
 
-本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)处理对应的答题文档。
+本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)处理对应的答题文档。更新篇末记录后，重新读取本次写入的文件，确认「整理结果」和「复核结果」仍各自独占一行，并保留为二级标题。
 
 ## 3.6 从复核后的面试口述中检查遗漏的追问
 

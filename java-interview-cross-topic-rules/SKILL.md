@@ -2,7 +2,7 @@
 name: java-interview-cross-topic-rules
 description: 整理或修改 Java 面试材料时，定位公共规则文档，维护跨专题已确认口径及来源。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
 
 # 1 跨专题公共规则维护
 

@@ -2,7 +2,7 @@
 name: java-interview-topic-selection
 description: 从材料筛选 Java 面试考点，在《问题清单》中拟定主问题和追问，并按用户意见更新同一份清单。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
 
 # 1 筛选与确认面试考点
 

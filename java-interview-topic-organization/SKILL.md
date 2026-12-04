@@ -2,7 +2,7 @@
 name: java-interview-topic-organization
 description: 对指定功能材料目录划分 Java 面试专题，整理公共说明并维护专题内编号。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
 
 # 1 专题划分与公共说明
 

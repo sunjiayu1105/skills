@@ -105,7 +105,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.10 Skill 执行记录
 
-按工作流中的[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:16)维护本篇记录。
+按通用规则中的[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)维护本篇记录。
 
 ## 1.11 整理结果
 

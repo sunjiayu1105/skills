@@ -15,9 +15,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 1.3 记录 Skill 执行情况
 
-在文档末段维护「Skill 执行记录」，列出最近一次处理该文档的对话中实际执行过的每一次 Skill 调用。
-
-本次对话首次对该文档执行 Skill 时，用这次执行的开始时间和 Skill 名称替换原有记录。此后，同一对话中每执行一次 Skill，就在末尾追加一行。时间格式为 `yyyy-MM-dd HH:mm:ss`。通过工作流调用和单独执行都要记录，同一 Skill 执行多次就分别记录。
+各阶段按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记实际调用。
 
 # 2 确定本轮整理范围
 

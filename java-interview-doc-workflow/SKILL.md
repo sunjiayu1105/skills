@@ -65,6 +65,14 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 本轮问题已确认、答题链接已核对后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)处理对应的答题文档。
 
+## 3.6 从复核后的面试口述中检查遗漏的追问
+
+1. **逐篇检查口述。** 完成本轮逐篇整理与复核后，逐篇阅读「面试口述版本」。从口述中的具体做法或结论出发，检查是否还有值得单独提问的内容，并核对《问题导航》是否已在直接引出它的问题下收录该追问。
+
+2. **调整问题导航。** 发现遗漏时，按[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:50)筛选候选追问。将入选追问列在直接引出它的问题下，再按[确定每道题对应的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)核对答题链接。其他专题已有答题范围吻合的文档时，直接链接该文档。链接核对后，请用户确认调整后的《问题导航》。
+
+3. **再次整理与复核。** 用户确认导航后，按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)处理新增或受影响的答题文档，再检查这些文档的口述。若仍有追问需要补入导航，继续这一轮流程。检查后导航无需调整时结束。
+
 # 4 Skill 编写规范
 
 拟定、修订或写入 Skill 规则时，按[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)执行。

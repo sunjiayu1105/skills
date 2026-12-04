@@ -52,13 +52,13 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 ## 2.1 确定检查范围
 
-每次修改任意一个名称以 `java-interview-` 开头的 Skill 后，列出仓库中名称以该前缀开头的全部 Skill，作为本次检查范围。
+每次修改任意一个名称以 `java-interview-` 开头的 Skill 后，将 [java-interview-doc-workflow](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md) 列入检查清单。从该 Skill 开始，逐层将引用到的 Skill 加入清单。同一个 Skill 只列一次，直到没有新的 Skill 需要加入。
 
 ## 2.2 按编写规范逐份检查
 
 1. 逐份通读检查范围内的 `SKILL.md`，对照[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)，逐条核对文档是否符合各项适用要求。
 
-2. 全部检查完成后，汇总不符合规范的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:67)逐项请用户确认修改文本。每项经用户确认后，再按确认文本修改并复查。
+2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:63)检查本次变更涉及的复核要求。两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:67)处理。
 
 ## 2.3 核对复核规则
 

@@ -32,11 +32,17 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. `java-interview-doc-workflow` 负责说明各阶段的执行顺序、进入条件和需要用户确认的时点。每个阶段的具体操作规则由负责该阶段的 Skill 维护，其他 Skill 需要使用时直接链接到对应条款。
 
-2. 从 `java-interview-doc-workflow` 开始，逐层检查它引用的所有 Skill。多个 Skill 涉及同一件事时，把相关条款放在一起核对。在相同条件下，它们对能否开始、先做哪一步、何时需要用户确认以及怎样才算完成，应给出一致的指引。
+2. 从 `java-interview-doc-workflow` 开始，逐层检查它直接或间接引用的所有 Skill。
+
+3. 多个 Skill 涉及同一事项时，将相关条款放在一起核对。在相同条件下，各条款对能否开始、先做哪一步、何时需要用户确认以及怎样才算完成，应给出一致的指引。
 
    **示例** 假设工作流规定“用户确认新增追问后，才能新建答题文档”，而文档重组 Skill 写的是“发现新追问时，可以直接新建答题文档”。对于一条刚提出、尚待确认的追问，前者要求等待，后者允许动手。文档重组 Skill 应写清“为已确认的追问安排答题文档”，并链接到工作流中的确认步骤。
 
-3. 前后两个阶段有依赖时，核对前一阶段的完成条件和后一阶段的进入条件。后一阶段需要使用的结果，应在进入该阶段前准备好。
+4. 合并重复条款前，逐条核对各处独有的适用条件、操作要求和复核要求，确保合并后仍能找到每项要求。
+
+5. 多处重复说明同一项要求时，将重复内容归入负责该事项的 Skill，其他位置直接链接到对应条款。
+
+6. 前后两个阶段有依赖时，核对前一阶段的完成条件和后一阶段的进入条件。后一阶段需要使用的结果，应在进入该阶段前准备好。
 
 ## 1.3 标题与编号
 
@@ -60,7 +66,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 逐份通读检查范围内的 `SKILL.md`，对照[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)，逐条核对文档是否符合各项适用要求。
 
-2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:65)检查本次变更涉及的复核要求。两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:69)处理。
+2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:71)检查本次变更涉及的复核要求。两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:75)处理。
 
 ## 2.3 核对复核规则
 
@@ -70,7 +76,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 检查发现需要修改的问题时，在同一条回复中报告问题总数，标明“第 1 项／共 N 项”，说明第 1 项的位置和修改理由，展示拟写入的完整文本，并请用户确认这一项。
 
-2. 用户确认当前项后，按确认文本修改并复查。复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:77)报告检查结果。
+2. 用户确认当前项后，按确认文本修改并复查。复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:83)报告检查结果。
 
 3. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 

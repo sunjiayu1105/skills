@@ -256,7 +256,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 8. **逐项确认** 每次确认一项。用户同意后，修改并复查该项，再继续下一项。
 
-9. **跳过事项** 用户要求跳过时，直接继续下一项。[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:53)
+9. **跳过事项** 用户要求跳过时，直接继续下一项。[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:59)
 
 ## 1.6 检查遗漏的追问
 

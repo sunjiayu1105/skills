@@ -54,7 +54,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 ## 2.1 确定检查范围
 
-每次修改任意一个名称以 `java-interview-` 开头的 Skill 后，将 [java-interview-doc-workflow](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md) 列入检查清单。从该 Skill 开始，逐层将引用到的 Skill 加入清单。同一个 Skill 只列一次，直到没有新的 Skill 需要加入。
+每次修改任意一个名称以 `java-interview` 开头的 Skill 后，将 [java-interview-doc-workflow](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md) 列入检查清单。从该 Skill 开始，逐层将引用到的 Skill 加入清单。同一个 Skill 只列一次，直到没有新的 Skill 需要加入。
 
 ## 2.2 按编写规范逐份检查
 

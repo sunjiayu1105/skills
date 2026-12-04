@@ -21,11 +21,11 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 2.1 确认是否拆分专题及拆分目录
 
-1. 先单独问用户“本轮需要先拆分专题吗？”用户选择跳过时，进入第 2.2 节确认本轮专题目录。
+1. 先单独问用户“本轮需要先拆分专题吗？”用户选择跳过时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:30)。
 
 2. 用户选择拆分时，再单独问“本轮要对哪个文件夹下的文档进行专题拆分？”用户在本轮已给出路径时，展示完整路径，请用户核对。
 
-3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。完成后，进入第 2.2 节，从实际专题目录中确认本轮要整理的专题。
+3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:30)，从实际专题目录中确认本轮要整理的专题。
 
 ## 2.2 确认本轮专题目录
 
@@ -33,7 +33,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 2.3 确认本轮具体文档
 
-直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。用户已明确给出范围时，直接进入“核实材料并形成初稿”。
+直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。用户已明确给出范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:40)。
 
 # 3 整理与复核专题材料
 
@@ -43,7 +43,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 3.2 确认是否重新梳理考点
 
-初稿形成后，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”用户已明确选择时，按其选择进入“确定本轮问题和答题范围”。
+初稿形成后，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”用户已明确选择时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:48)。
 
 ## 3.3 确定本轮问题和答题范围
 

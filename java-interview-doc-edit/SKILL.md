@@ -51,7 +51,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 3. **参考来源** 让读者能从口述中找到每项引用的做法或结论所对应的原文。 把参考链接放在对应内容的段末。不同内容来自不同资料时，按来源分段，各段末尾放对应链接。
 
-4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。第 3、4 条的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)。
+4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:52)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:54)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)。
 
 5. **开头** 开头直接回答面试官最想弄明白的问题。讲到关键做法时，如果第一次听项目的人还需要猜这一步解决了什么问题，就在做法后面补明原因。用自然、能直接说出口的话表达。总述题先概括整体方案，追问和独立问题先给出本题结论。开头已经答清时即可收住。总述题在概括整体方案的段落前，用“总述”小标题标明。
 

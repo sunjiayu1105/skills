@@ -254,7 +254,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 7. **发现问题** 发现复核覆盖遗漏、覆盖不全或规则冲突时，指出对应的编写要求和复核条款，说明具体差异。缺少复核条款时，写明哪项编写要求缺少对应的检查步骤。
 
-8. **逐项确认** 汇总发现的问题后，按编写规范中的[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:75)处理。
+8. **逐项确认** 汇总发现的问题后，按编写规范中的[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:77)处理。
 
 9. **跳过事项** 用户要求跳过当前项时，直接继续下一项。
 

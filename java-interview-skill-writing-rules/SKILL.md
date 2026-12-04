@@ -14,19 +14,21 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 ## 1.2 规则组织与表达
 
-1. 规则按职责分类。有先后依赖时，按实际执行顺序排列。
+1. 每条规则都应有存在的必要。判断时，看去掉这条规则后，执行者会缺少哪项具体指引。
 
-2. 规则应适用于该 Skill 处理的同类任务。示例可采用具体场景。
+2. 规则按职责分类。有先后依赖时，按实际执行顺序排列。
 
-3. 每条规则只阐述一个要点。写清这条规则约束谁或什么内容、适用于哪些情况，以及执行时需要满足的条件。各条规则的职责应清楚，避免重叠。
+3. 规则应适用于该 Skill 处理的同类任务。示例可采用具体场景。
 
-4. 规则较长时，按含义拆成几条。拆分后应保留原有的条件和限制。
+4. 每条规则只阐述一个要点。写清这条规则约束谁或什么内容、适用于哪些情况，以及执行时需要满足的条件。各条规则的职责应清楚，避免重叠。
 
-5. 示例应能说明对应的规则。规则有适用条件时，示例中的情形应符合这些条件。
+5. 规则较长时，按含义拆成几条。拆分后应保留原有的条件和限制。
 
-6. 示例放在对应规则下方，与规则正文空一行，缩进与该条规则的正文对齐。示例以 `**示例**` 开头，标签后留一个半角空格，再写示例内容。
+6. 示例应能说明对应的规则。规则有适用条件时，示例中的情形应符合这些条件。
 
-7. 相邻两条规则之间空一行。
+7. 示例放在对应规则下方，与规则正文空一行，缩进与该条规则的正文对齐。示例以 `**示例**` 开头，标签后留一个半角空格，再写示例内容。
+
+8. 相邻两条规则之间空一行。
 
 ### 1.2.1 工作流与关联 Skill
 
@@ -66,7 +68,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 逐份通读检查范围内的 `SKILL.md`，对照[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)，逐条核对文档是否符合各项适用要求。
 
-2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:71)检查本次变更涉及的复核要求。两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:75)处理。
+2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:73)检查本次变更涉及的复核要求。两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:77)处理。
 
 ## 2.3 核对复核规则
 
@@ -76,7 +78,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 检查发现需要修改的问题时，在同一条回复中报告问题总数，标明“第 1 项／共 N 项”，说明第 1 项的位置和修改理由，展示拟写入的完整文本，并请用户确认这一项。
 
-2. 用户确认当前项后，按确认文本修改并复查。复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:83)报告检查结果。
+2. 用户确认当前项后，按确认文本修改并复查。复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:85)报告检查结果。
 
 3. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 

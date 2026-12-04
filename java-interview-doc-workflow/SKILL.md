@@ -55,7 +55,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 3.5 逐篇整理与复核
 
-问题已确认且每道题的答题链接已回填并核对后，按确认的答题范围逐篇[编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)、[复核全文](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:55)，保存后[核对篇末记录和问题清单](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:23)。[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)
+按[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)处理本轮答题文档，将每篇的整理结果和复核结果写回《问题清单》。
 
 ## 3.6 从复核后的口述中检查遗漏的追问
 

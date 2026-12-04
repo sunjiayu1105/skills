@@ -57,9 +57,9 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 3.2 确认是否重新梳理考点
 
-- 初稿形成后，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”
+- 初稿形成后，如果用户尚未明确本轮选题方式，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”
 
-- 用户已明确选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
+- 用户已明确本轮选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
 
 ## 3.3 确定本轮问题和答题范围
 

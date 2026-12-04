@@ -16,7 +16,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ### 1.1.2 维护《问题清单》
 
-1. **文档确定后回填链接。** 按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)更新本轮已确认问题的答题链接。
+1. **回填答题链接。** 文档调整完成后，将每道已确认问题对应的实际文件链接写回《问题清单》。沿用已有文档的题目也要核对链接。逐题打开链接，确认目标文档与题目对应。
 
    交付时，汇总等其他文档在清单中列出名称和链接。
 
@@ -38,7 +38,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 2. 为每道已确认的主问题或追问安排答题文档时，按以下步骤处理。
 
-   1. 对照题目和答题范围，查找主要回答这道题的现有文档。
+   1. **复用已有文档。** 查找答题文档时，同时核对其他专题中回答同一问题的文档。答题范围吻合时，直接复用该文档。
 
    2. 找到合适的文档，就沿用该篇。只有找不到合适的文档时，才为这道题新建一篇。
 
@@ -192,6 +192,6 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 原 `013` 顺延为 `014` 后，将问题清单及相关文档中指向原 `013` 的链接改为指向 `014`。如果正文也有移动，再核对链接指向的行号。
 
-6. 完成拆分检查并修正发现的问题后，按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)核对题目与实际文档的对应关系，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
+6. 完成拆分检查并修正发现的问题后，按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)核对题目与实际文档的对应关系，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)。
 
 7. 本次整理结束或暂停后，在清单文档的「拆分记录」章节记录实际文件变更和已完成的检查结果。主分关系和尚待确认或验证的事项已有记录时，引用对应位置即可。

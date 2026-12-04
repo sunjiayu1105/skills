@@ -67,4 +67,4 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 # 4 Skill 编写规范
 
-拟定、修订或写入 Skill 规则时，按[Skill 编写规范](/C:/Users/Administrator/.codex/skills/skill-writing-rules/SKILL.md:5)执行。
+拟定、修订或写入 Skill 规则时，按[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)执行。

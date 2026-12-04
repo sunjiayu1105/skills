@@ -59,7 +59,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 3.6 从复核后的口述中检查遗漏的追问
 
-本轮答案逐篇复核后，按复核 Skill 的[检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:251)条款检查口述。需要新增追问或调整已有问题时，只请用户确认新增或受影响的条目。确认后更新同一份《问题清单》，按需调整答题文档、回填链接，再整理和复核受影响的答案。复查后仍有遗漏，就继续处理。确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
+本轮答案逐篇复核后，按复核 Skill 的[检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:255)条款检查口述。需要新增追问或调整已有问题时，只请用户确认新增或受影响的条目。确认后更新同一份《问题清单》，按需调整答题文档、回填链接，再整理和复核受影响的答案。复查后仍有遗漏，就继续处理。确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
 
 ## 3.7 交付《问题清单》
 

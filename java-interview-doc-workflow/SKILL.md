@@ -51,7 +51,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。核实材�
 
 1. **沿用已确认的考点时**，从《问题导航》中读取本轮文档对应的已确认问题和答题范围。[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:11)
 
-2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。逐题筛选后，把每道追问和直接引出它的上一级问题放在一起，核对两道题的题干、考点和答题范围。若上一级题干已经明确问到了追问要单独考查的内容，判断删去这部分后，上一级问题能否完整考查原定目标。可以删去时，收窄上一级题干和答题范围，保留引出追问所需的内容。完成核对后，将入选问题登记到《问题导航》，再确定每道题对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:17) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:36) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:56)
+2. **重新梳理考点时**，从《整理初稿》中挖掘考点，拟定主问题和追问。将新拟问题、《问题导航》中本轮范围内的已确认和待确认问题，以及现有答题文档中的问题，一并逐题筛选。逐题筛选后，把每道追问和直接引出它的上一级问题放在一起，核对两道题的题干、考点和答题范围。若上一级题干已经明确问到了追问要单独考查的内容，判断删去这部分后，上一级问题能否完整考查原定目标。可以删去时，收窄上一级题干和答题范围，保留引出追问所需的内容。完成核对后，《问题导航》只收录本专题值得独立考查的核心问题。仅用于解释某道入选题的前提、操作步骤或例子，归入该题的答题范围。再为每道入选题确定对应的答题文档。[从材料中挖掘考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:17) · [拟定主问题和追问](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:36) · [筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:56)
 
 ## 3.4 确定每道题对应的答题文档
 

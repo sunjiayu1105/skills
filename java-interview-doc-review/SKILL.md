@@ -38,7 +38,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 10. **整体方案** 对整体方案题，检查答题范围是否用本题的具体内容写清关键环节及其配合方式。
 
-11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案的答题范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:50)
+11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案的答题范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:52)
 
 ### 1.1.2 检查正文是否易于理解
 

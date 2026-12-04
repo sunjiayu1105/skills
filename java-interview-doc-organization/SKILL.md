@@ -154,7 +154,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 拟将《批次处理流程》中的「暂停与恢复」拆到《批次暂停与恢复》时，在方案中注明《迁移总览》里原来指向该小节的链接将改为指向新文档。
 
-6. 按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)确定本轮重组的实施和确认顺序。
+6. 按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)确定本轮重组的实施和确认顺序。
 
 7. 需要调整已确认的拆分方案时，先向用户说明要改什么、为什么要改，以及会影响哪些文档和链接。等用户确认这些变更后，再按调整后的方案修改文件和链接。
 
@@ -192,6 +192,6 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 原 `013` 顺延为 `014` 后，将问题清单及相关文档中指向原 `013` 的链接改为指向 `014`。如果正文也有移动，再核对链接指向的行号。
 
-6. 完成拆分检查并修正发现的问题后，按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)核对题目与实际文档的对应关系，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:56)。
+6. 完成拆分检查并修正发现的问题后，按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)核对题目与实际文档的对应关系，再进入[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)。
 
 7. 本次整理结束或暂停后，在清单文档的「拆分记录」章节记录实际文件变更和已完成的检查结果。主分关系和尚待确认或验证的事项已有记录时，引用对应位置即可。

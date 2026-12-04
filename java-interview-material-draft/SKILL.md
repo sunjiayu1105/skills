@@ -18,7 +18,7 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 4. 开始整理前，核对当前文档已有要求和材料来源。整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:195)执行。初稿涉及待确认、待验证或有异议的内容时，在对应位置标明，并在相应章节记录详情。
 
-5. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:69)中的规则确定编号和文件名。无需拆分或重组时同样适用。
+5. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:77)中的规则确定编号和文件名。无需拆分或重组时同样适用。
 
 ## 1.2 核实材料并整理初稿
 

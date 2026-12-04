@@ -30,7 +30,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
    **示例** `003_在线历史迁移`。
 
-2. 每个业务专题内的文档从 `001` 开始连续编号。前置文档按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:111)编号。新增、删除或移动文档时，只调整受影响专题内的编号。
+2. 每个业务专题内的文档从 `001` 开始连续编号。前置文档按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:119)编号。新增、删除或移动文档时，只调整受影响专题内的编号。
 
 3. 移动文档或修改文件名时，同步更新一级标题、问题清单、公共规则条目和受影响的文档链接。
 
@@ -38,7 +38,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 5. 逐个专题核对文档编号，确认编号连续且无重复。
 
-6. 核对文档顺序时，遵循[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:73)中的规则。
+6. 核对文档顺序时，遵循[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:81)中的规则。
 
 7. 逐一打开受移动或改名影响的链接，确认仍能定位到原先引用的内容。
 

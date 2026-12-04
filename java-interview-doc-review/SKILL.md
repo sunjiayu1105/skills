@@ -116,7 +116,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 4. **篇末来源记录** 引用处标有「来源待确认」时，核对篇末「待确认或待验证事项」是否写明需要核验的具体内容。[来源待确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:34)
 
-5. **验证材料不足** 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)检查正文和篇末待办，删除仅因方案尚未实现而添加的验证说明。题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。证据不足时，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)说明缺少的依据和受影响的结论。复核记录只写实际执行的检查及其结果。
+5. **验证材料不足** 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:203)检查正文和篇末待办，删除仅因方案尚未实现而添加的验证说明。题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。证据不足时，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22)说明缺少的依据和受影响的结论。复核记录只写实际执行的检查及其结果。
 
 6. **事实与状态** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。
 
@@ -126,7 +126,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 9. **篇末状态** 待确认、待验证和有异议的事项，要与篇末对应记录一致。
 
-10. **待核实事项的影响** 待确认或待验证事项影响正文结论时，检查对应段落是否写清受影响的判断，以及作出该判断还需要确认或验证什么。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:193)
+10. **待核实事项的影响** 待确认或待验证事项影响正文结论时，检查对应段落是否写清受影响的判断，以及作出该判断还需要确认或验证什么。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:22) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:191)
 
 11. **分歧及影响** 正文涉及异议时，检查对应做法或判断旁是否标明「有异议」并写清分歧。分歧影响本题结论时，检查正文是否就地说明具体影响。
 
@@ -138,7 +138,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 15. **事项更新** 逐条对照本轮取得的确认答复或验证结果，检查篇末事项是否仍待处理。事项已解决时，核对正文是否写明结论及必要依据，并更新各处状态。各处表述一致后，从篇末移除已解决的条目。只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:100)
 
-16. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:179)核对参数用途、适用条件、单位和取值依据。
+16. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:177)核对参数用途、适用条件、单位和取值依据。
 
 17. **参数设置** 题目问怎样设置时，逐个场景检查初值怎么定、何时调整。[参数取值](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:72)
 
@@ -172,7 +172,7 @@ description: 复核单篇 Java 面试答题文档、汇总或导航时，检查�
 
 8. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:86)检查口述中应提供的详细方案链接。
 
-9. **本地链接跳转** 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:217)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
+9. **本地链接跳转** 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:215)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。未实际点击时，在复核结果中注明跳转效果待验证。
 
 10. **授权范围** 对照修改前后的内容，逐项核实本次要求和授权范围。
 

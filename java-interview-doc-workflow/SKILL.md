@@ -7,7 +7,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。重新选�
 
 ## 1.1 独立判断与正确性核验
 
-以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:203)执行。
+以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:195)执行。
 
 ## 1.2 跨专题公共规则维护
 
@@ -67,7 +67,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。重新选�
 
 ## 3.5 逐篇整理与复核
 
-问题已确认且每道题已有对应文档后，按确认的答题范围逐篇[编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)、[复核全文](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:57)，保存后[核对篇末记录和进度表](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:23)。[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)
+问题已确认且每道题已有对应文档后，按确认的答题范围逐篇[编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)、[复核全文](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:55)，保存后[核对篇末记录和进度表](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:23)。[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)
 
 ## 3.6 从复核后的口述中检查遗漏的追问
 

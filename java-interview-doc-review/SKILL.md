@@ -8,13 +8,13 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 ## 1.1 复核全文并修正问题
 
-1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:19)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:43)、[检查面试口述、考点和详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:49)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:113)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:161)，覆盖全文及受影响的关联内容。
+1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:19)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:43)、[检查面试口述、考点和详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:49)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:113)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:165)，覆盖全文及受影响的关联内容。
 
 2. **修正问题** 发现有依据且在授权范围内的问题，逐项修正。
 
 3. **核对编写要求** 复核答题文档时，按本篇题目、答题范围和实际使用的章节，逐项对照[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用的要求。需要修正时，按对应条款修改并复查。
 
-4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:197)。
+4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:201)。
 
 ### 1.1.1 确定复核范围
 
@@ -124,6 +124,10 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 6. **事实与状态** 对照材料区分示例、建议、已确认方案、实际实现和已验证效果。
 
+   试读时跳过状态标签，只听候选人准备说出口的话，判断哪些是计划采取的做法，哪些是根据条件估算的结果，哪些是项目实际做过或测得的。口述传达的意思与材料不一致时，修改对应句子的措辞。
+
+   **示例** 材料只给了估算条件，口述却说“我们搬完这批流水用了大约 17 个小时”，听起来像是实际耗时。可以改成“如果单线程平均每秒能搬完 5000 条，3 亿条连续搬完，估计要 16 小时 40 分钟。”
+
 7. **口述来源** 逐段核对口述中的参考链接是否放在其所支持内容的段末。不同内容分别来自不同资料时，检查是否已按来源分段、各段链接是否对应。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:52)
 
 8. **就地标注** 按[状态标签](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:36)逐一检查五种标签是否使用「」和普通字重，标签后是否留一个半角空格。核对标签是否位于对应内容的开头。状态只适用于段中部分内容时，检查标签是否放在相关句子的开头。
@@ -212,7 +216,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 1. **重新复核** 本轮复核或 AI 自检只要有一处修正，就从[复核全文并修正问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:9)开始下一轮，重新复核并执行 AI 自检。
 
-2. **结束复核** 如果还有事项需要确认或验证，检查正文是否写清哪些结论仍待确认或验证，再检查篇末是否写清具体事项及其影响。本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:217)。
+2. **结束复核** 如果还有事项需要确认或验证，检查正文是否写清哪些结论仍待确认或验证，再检查篇末是否写清具体事项及其影响。本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:221)。
 
 ## 1.4 记录复核结果
 

@@ -113,4 +113,4 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.12 复核结果
 
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:217)填写。
+按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:221)填写。

@@ -49,7 +49,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 1. 重新梳理考点时，从[确定选题方式和筛选范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:10)开始选题。筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:120)请用户确认。将确认结果写回同一份《问题清单》后，再安排答题文档。
 
-2. 沿用已确认考点时，按[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:12)逐篇核对。已找到对应确认问题的文档，可以继续安排。其余文档待用户指定要沿用的问题后再安排。
+2. 沿用已确认考点时，按[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:12)逐篇核对。已明确对应哪道已确认问题的文档，可以进入下一阶段。
 
 3. 后续新增或调整问题时，先请用户确认受影响的条目。将确认结果写回同一份《问题清单》后，再处理对应的答题文档。
 

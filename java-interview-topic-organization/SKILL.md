@@ -20,9 +20,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 ## 1.3 建立公共说明
 
-1. 按[定位公共规则文档](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:11)维护公共规则文档。功能总述归入改造总览，公共说明集中维护各专题共同遵循的规则。
-
-2. 逐专题核对已确认规则，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)收录条目、标明适用专题并列出来源文档。已有条目补全适用范围和来源，按实施顺序排列。参考文章示例、待确认参数和待验证效果沿用原有标识。
+功能总述归入改造总览。专题划分完成后，逐专题检查哪些已确认规则由多个专题共同遵循，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)更新公共说明。
 
 ## 1.4 编号与核对
 

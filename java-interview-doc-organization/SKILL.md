@@ -16,7 +16,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ### 1.1.2 维护《问题导航》
 
-1. **全部答案复核完成后，补齐最终导航。** 按[交付《问题导航》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:86)填写并核对本轮答题链接。
+1. **全部答案复核完成后，补齐最终导航。** 按[交付《问题导航》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:80)填写并核对本轮答题链接。
 
    交付时，汇总等其他文档在导航中列出名称和链接。
 

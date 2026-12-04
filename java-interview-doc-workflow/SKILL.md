@@ -67,13 +67,7 @@ description: 用于整理、复核或拆分高级 Java 面试材料。重新选�
 
 ## 3.5 逐篇整理与复核
 
-问题已确认且每道题已有对应文档后，按导航中确认的题干和答题范围逐篇整理实际文档，复核全文，并将各篇结果同步到《文档整理进度》。[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)
-
-1. **写口述。** 先想清楚面试官最想弄明白什么，开头直接回答。讲到关键做法时，想一想，第一次听这个项目的人能否听懂这一步解决了什么问题。如果还缺一句理由，就紧接着讲清楚。
-
-2. **通读口述。** 写「复核结果」前，只看题干和「面试口述版本」，从头读一遍。题干问到的每一件事，都要能从口述里听到答案。遇到需要听者自己补出前提或推断原因的地方，改清楚后再从头读一遍。
-
-3. **核对篇末记录。** 更新记录后，重新打开文档，检查「整理结果」和「复核结果」是否各自独占一行，并使用二级标题。
+问题已确认且每道题已有对应文档后，按确认的答题范围逐篇[编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)、[复核全文](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:57)，保存后[核对篇末记录和进度表](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:23)。[逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-revision/SKILL.md:7)
 
 ## 3.6 从复核后的口述中检查遗漏的追问
 

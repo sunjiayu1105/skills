@@ -18,7 +18,7 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 4. 开始整理前，核对当前文档已有要求和材料来源。整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:195)执行。初稿涉及待确认、待验证或有异议的内容时，在对应位置标明，并在相应章节记录详情。
 
-5. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:75)中的规则确定编号和文件名。无需拆分或重组时同样适用。
+5. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:69)中的规则确定编号和文件名。无需拆分或重组时同样适用。
 
 ## 1.2 核实材料并整理初稿
 
@@ -30,7 +30,9 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 4. 整理过程中发现材料说法不一致，且无法根据现有依据判断哪种适用时，列出各自的出处、分歧和需要用户决定的事项，逐项向用户确认。用户确认后，再处理受影响的内容。
 
-5. 在已授权范围内，根据核实和修正后的材料，按[将各篇材料汇总到整理初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:31)形成《整理初稿》。
+5. 在已授权范围内，将核实和修正后的材料汇入本轮《整理初稿》。逐篇对照原文和已有汇总，相同内容保留一份，初稿缺少的内容逐项补入。只在旧汇总中出现的内容也要保留。
+
+6. 核对汇总内容是否完整。答题内容、业务流程、技术说明和示例都要保留，并保留各项内容对应的来源。已确认的规则、待确认或待验证的事项，以及异议与分析，也要随对应内容一并保留。
 
 ## 1.3 记录待确认事项与异议
 

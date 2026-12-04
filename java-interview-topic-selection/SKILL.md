@@ -5,6 +5,8 @@ description: 从材料筛选 Java 面试考点，在《问题清单》中拟定�
 
 处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
 
+“考点”是希望候选人讲清楚的内容。“问题”是面试官围绕考点提出的完整问句。一道题可以考查多个需要结合起来解释的要点。
+
 # 1 确定选题方式和筛选范围
 
 ## 1.1 确定本轮选题方式

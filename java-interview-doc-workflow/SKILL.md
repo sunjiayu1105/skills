@@ -63,21 +63,27 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 3.3 确定本轮问题和答题范围
 
-1. 重新梳理考点时，从[确定选题方式和筛选范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:10)开始选题。
+**重新梳理考点**
+
+1. 从[确定选题方式和筛选范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:10)开始选题。
 
 2. 筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:172)请用户确认。
 
 3. 将确认结果写回同一份《问题清单》后，再安排答题文档。
 
-4. 沿用已确认考点时，按[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:12)逐篇核对。
+**沿用已确认考点**
 
-5. 已明确对应哪道已确认问题的文档，可以进入下一阶段。
+1. 按[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:12)逐篇核对。
 
-6. 后续新增或调整问题时，先请用户确认受影响的条目。
+2. 已找到对应已确认问题的文档，可以进入文档安排阶段。
 
-7. 将确认结果写回同一份《问题清单》后，再处理对应的答题文档。
+**后续新增或调整问题**
 
-   **示例** 假设“历史数据怎样分批迁移？”原本也要求讲清进度保存失败后的恢复过程。复核时，拟将这部分单独列为追问：“一页数据已写入，但进度保存失败，任务重启后从哪里继续？”先请用户确认新增的追问，以及主问题的答题范围是否收窄为“讲清每页数据写完后，什么时候保存进度”。用户确认后，在同一份《问题清单》中更新主问题的范围，把追问列在主问题下面，再分别整理两道题的答案。
+1. 请用户确认新增或受影响的条目。
+
+2. 将确认结果写回同一份《问题清单》后，再处理对应的答题文档。
+
+   **示例** 复核“历史数据怎样分批迁移？”时，拟把“一页数据已写入，但进度保存失败，任务重启后从哪里继续？”单列为追问。先请用户确认这道追问，以及主问题是否只需讲到每页写完后何时保存进度。确认后，在原清单中更新主问题的答题范围，将追问列在主问题下面，再分别整理答案。
 
 ## 3.4 按已确认的问题调整答题文档
 
@@ -107,7 +113,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:112)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:118)。
 
 ## 3.7 交付《问题清单》
 

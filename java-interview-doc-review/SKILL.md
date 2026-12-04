@@ -38,7 +38,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 10. **整体方案** 对整体方案题，检查答题范围是否用本题的具体内容写清关键环节及其配合方式。
 
-11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案的答题范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:69)
+11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:75)
 
 ### 1.1.2 检查正文是否易于理解
 
@@ -50,7 +50,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 1. **口述开头** 对照本题的问题、考点和答题范围，单独读第一段，检查这段话能否自然地说出口，并直接回答题目。总述题检查第一段是否概括了整体方案，段前是否有“总述”小标题。追问和独立问题检查第一段是否给出了本题结论。一段已经答清时，口述可以到此结束。[开头](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:56)
 
-2. **总述深度** 对照《问题清单》中本题和相关追问的题目、考点与答题范围，判断本题是否需要串起多个环节，并由追问展开各环节的具体做法。属于总述题时，逐个环节核对追问中对上一级答案的范围说明，检查口述是否讲清衔接下一步所需的前提、动作和结果。发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:10) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:48)
+2. **总述深度** 对照《问题清单》中本题和相关追问的题目、考点与答题范围，判断本题是否需要串起多个环节，并由追问展开各环节的具体做法。属于总述题时，逐个环节核对追问中对上一级答案的范围说明，检查口述是否讲清衔接下一步所需的前提、动作和结果。发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:8) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:48)
 
 3. **考点覆盖** 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各个考点，并覆盖已确认的场景和深度。写复核结果前，只看题干和口述，从头读一遍。题干问到的每一件事都要能从口述里听到答案。需要听者自己补出前提或推断原因的地方，改清楚后再从头读一遍。
 
@@ -108,7 +108,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 27. **口述字符数** 按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:78)复算当前口述内容，核对「口述内容字符数：N」的数值、位置和前后空行。复核中改动了口述小标题或正文时，按修改后的内容重新统计并更新该说明。
 
-28. **口述分段** 按分段规则检查口述是否需要小标题。需要时，逐个阶段核对是否有对应的小标题，以及标题能否概括该阶段要做什么。[分段规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:60)
+28. **口述分段** 按分段规则检查口述是否需要小标题。需要时，逐个阶段核对是否有对应的小标题，以及标题能否概括该阶段要做什么。[分段](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:60)
 
 ### 1.1.4 核实技术结论、参数和来源
 

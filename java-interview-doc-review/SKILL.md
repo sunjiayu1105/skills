@@ -176,7 +176,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 5. **问题条目** 对照《问题清单》，检查答题文档是否完整呈现本题已确认的题干、考点、答题范围和入选理由。后三项各设小标题，考点用有序列表逐条列出。[问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:44)
 
-6. **直接主文档** 按[为每道问题确定答题文档和直接上级](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:31)核对追问文档的「说明」，确认其中的链接指向该文档的直接主文档。
+6. **直接主文档** 按[为每道问题确定答题文档和直接上级](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:29)核对追问文档的「说明」，确认其中的链接指向该文档的直接主文档。
 
 7. **总述的追问链接** 功能总述的段末追问链接应指向该段考点，文末「相关追问」应指向对应答题文档。
 
@@ -190,9 +190,9 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 12. **文件名前缀** 新建或改名的材料文件使用三位数字和下划线开头。
 
-13. **专题编号** 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:81)处理编号冲突。
+13. **专题编号** 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:79)处理编号冲突。
 
-14. **前置文档** 对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:119)核实前置文档的名称、顺序和保留要求。
+14. **前置文档** 对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:117)核实前置文档的名称、顺序和保留要求。
 
 15. **文件顺序** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 

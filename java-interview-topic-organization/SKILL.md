@@ -54,7 +54,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 2. 每个业务专题内的文档从 `001` 开始连续编号。
 
-3. 前置文档按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)编号。
+3. 《整理初稿》和《问题清单》按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)编号。
 
 4. 新增、删除或移动文档时，只调整受影响专题内的编号。
 

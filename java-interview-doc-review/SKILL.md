@@ -356,7 +356,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 发现编号冲突时，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)处理。
 
-14. **前置文档** 对照最终清单，按[确定前置文档的名称和排列顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)核实前置文档的名称、顺序和保留要求。
+14. **整理初稿与问题清单** 对照最终清单，按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)核实这两类文档的名称、顺序和保留要求。
 
 15. **文件顺序** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 

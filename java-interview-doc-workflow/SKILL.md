@@ -21,15 +21,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 1.3 记录 Skill 执行情况
 
-在文档末段的「Skill 执行记录」中，记录最近一次处理该文档的对话里实际执行的每一次 Skill 调用，包括通过工作流调用和单独执行。
-
-- 本次对话首次处理该文档时，用本次 Skill 的开始时间和名称替换旧记录。
-
-- 此后每调用一次就追加一行，同一 Skill 重复调用时分别记录。
-
-- 时间格式为 `yyyy-MM-dd HH:mm:ss`。
-
-仅查阅工作流条款时，执行记录中填写本次实际调用的 Skill。
+每次调用 Skill 时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)登记。
 
 # 2 专题整理
 
@@ -47,13 +39,13 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。
 
-4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)，从实际专题目录中确认本轮要整理的专题。
+4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)，从实际专题目录中确认本轮要整理的专题。
 
 ### 2.1.2 跳过专题拆分
 
 单独问用户“本轮要进行专题整理吗？”
 
-- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)，单独询问要整理的专题目录。
+- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)，单独询问要整理的专题目录。
 
 - 用户选择跳过专题整理时，单独问“本轮要单独整理指定文档吗？可以指定一篇或多篇。”
 
@@ -73,7 +65,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:78)。
+- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:70)。
 
 ## 2.3 核实材料并形成初稿
 
@@ -149,7 +141,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 本轮答案逐篇复核后，按[检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:441)检查口述。
 
-- 需要新增追问或调整已有问题时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:104)确认受影响的条目并更新原清单。
+- 需要新增追问或调整已有问题时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:96)确认受影响的条目并更新原清单。
 
 - 按更新后的清单调整受影响的答题文档，并回填对应链接。
 
@@ -157,7 +149,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:162)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:154)。
 
 ## 2.8 交付《问题清单》
 

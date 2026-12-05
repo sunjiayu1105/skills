@@ -1,39 +1,19 @@
 ---
 name: java-interview-doc-workflow
-description: 用同一份《问题清单》确认考点，按已确认的问题安排答题文档，回填链接后逐篇整理、复核并记录结果。
+description: 组织 Java 面试专题的选题、逐篇整理与交付，并提供在对话中直接修改面试材料时适用的维护规则。
 ---
 
-整理专题时按本工作流执行。已指定单独整理一篇或多篇文档时，逐篇执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。
+按专题推进时执行第 1 章。在对话中直接新增或修改指定文档时，从第 2 章「日常文档维护」开始。
 
-# 1 公共说明
+# 1 专题整理
 
-以下要求适用于专题整理，也适用于单独整理一篇或多篇指定文档。
+整理前查阅适用的跨专题公共规则。处理材料时，同样遵守[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:164)中关于公共规则、独立核验和执行记录的要求。
 
-## 1.1 查阅与维护跨专题公共规则
-
-1. 开始整理专题前，以及每次新增或修改 Java 面试材料文档前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用规则。
-
-2. 每次修改文档时，核对本次修改是否影响跨专题公共规则，并维护受影响的条目。
-
-## 1.2 独立判断与正确性核验
-
-每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
-
-## 1.3 记录 Skill 执行情况
-
-在文档末段的「Skill 执行记录」中，记录最近一次处理该文档的对话里实际执行的每一次 Skill 调用，包括通过工作流调用和单独执行。
-
-- 本次对话首次处理该文档时，用本次 Skill 的开始时间和名称替换旧记录。
-
-- 此后每调用一次就追加一行，同一 Skill 重复调用时分别记录。
-
-- 时间格式为 `yyyy-MM-dd HH:mm:ss`。
-
-# 2 选择整理方式
+## 1.1 选择整理方式
 
 先单独问用户“本轮需要先拆分专题吗？”根据答复进入相应分支。
 
-## 2.1 需要拆分专题
+### 1.1.1 需要拆分专题
 
 1. 用户选择拆分且尚未给出路径时，单独问“本轮要对哪个文件夹下的文档进行专题拆分？”
 
@@ -41,13 +21,13 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。
 
-4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，从实际专题目录中确认本轮要整理的专题。
+4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:40)，从实际专题目录中确认本轮要整理的专题。
 
-## 2.2 跳过专题拆分
+### 1.1.2 跳过专题拆分
 
 单独问用户“本轮要进行专题整理吗？”
 
-- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:62)，单独询问要整理的专题目录。
+- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:40)，单独询问要整理的专题目录。
 
 - 用户选择跳过专题整理时，单独问“本轮要单独整理指定文档吗？可以指定一篇或多篇。”
 
@@ -55,35 +35,33 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 用户也选择跳过单独整理时，结束本轮流程。
 
-# 3 专题整理
+## 1.2 确定专题目录和文档范围
 
-## 3.1 确定专题目录和文档范围
-
-### 3.1.1 确认本轮专题目录
+### 1.2.1 确认本轮专题目录
 
 - 单独问用户“本轮整理哪个专题目录？”用户已给出目录时，用实际目录名请其核对。
 
 - 在确认的专题目录内维护本轮材料。
 
-### 3.1.2 确认本轮具体文档
+### 1.2.2 确认本轮具体文档
 
 - 直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:74)。
+- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:52)。
 
-## 3.2 核实材料并形成初稿
+## 1.3 核实材料并形成初稿
 
 范围确定后，按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)核实本轮材料，形成《整理初稿》。
 
-## 3.3 确定本轮问题和答题范围
+## 1.4 确定本轮问题和答题范围
 
-### 3.3.1 确认选题方式
+### 1.4.1 确认选题方式
 
 - 初稿形成后，如果用户尚未明确本轮选题方式，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”
 
 - 用户已明确选题方式时，按其选择重新梳理考点或沿用已确认考点。
 
-### 3.3.2 重新梳理考点
+### 1.4.2 重新梳理考点
 
 1. 从[确定选题方式和筛选范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:10)开始选题。
 
@@ -91,13 +69,13 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 3. 将确认结果写回同一份《问题清单》后，再安排答题文档。
 
-### 3.3.3 沿用已确认考点
+### 1.4.3 沿用已确认考点
 
 1. 按[确定本轮选题方式](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:12)逐篇核对。
 
 2. 已找到对应已确认问题的文档，可以进入文档安排阶段。
 
-### 3.3.4 后续新增或调整问题
+### 1.4.4 后续新增或调整问题
 
 1. 请用户确认新增或受影响的条目。
 
@@ -105,7 +83,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
    **示例** 复核“历史数据怎样分批迁移？”时，拟把“一页数据已写入，但进度保存失败，任务重启后从哪里继续？”单列为追问。先请用户确认这道追问，以及主问题是否只需讲到每页写完后何时保存进度。确认后，在原清单中更新主问题的答题范围，将追问列在主问题下面，再分别整理答案。
 
-## 3.4 按已确认的问题调整答题文档
+## 1.5 按已确认的问题调整答题文档
 
 - 沿用已确认考点且需要重组时，先请用户确认调整方案。
 
@@ -113,13 +91,13 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 各题的答题文档链接已写回《问题清单》并核对后，进入逐篇整理与复核。
 
-## 3.5 逐篇整理与复核
+## 1.6 逐篇整理与复核
 
 - 本轮清单中的每篇答题文档均先整理正文，再复核全文。
 
 - 将每篇的整理结果和复核结果分别记入《问题清单》。
 
-### 3.5.1 核对本轮问题和答题链接
+### 1.6.1 核对本轮问题和答题链接
 
 1. 按《问题清单》逐题核对已确认的问题和答题文档链接。
 
@@ -127,7 +105,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 3. 同一轮分批处理或暂停后继续时，保留清单中已完成的记录，从尚待整理或复核的条目继续。
 
-### 3.5.2 按清单逐篇处理
+### 1.6.2 按清单逐篇处理
 
 1. 从《问题清单》打开本篇文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)整理并复核本篇。
 
@@ -141,11 +119,11 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
    - 遇到需要用户确认的事项时，记录本篇已完成的工作和待确认事项，先处理其他可继续的文档，收到答复后再回到该篇。
 
-## 3.6 从复核后的口述中检查遗漏的追问
+## 1.7 从复核后的口述中检查遗漏的追问
 
 - 本轮答案逐篇复核后，按[检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:441)检查口述。
 
-- 需要新增追问或调整已有问题时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:100)确认受影响的条目并更新原清单。
+- 需要新增追问或调整已有问题时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:78)确认受影响的条目并更新原清单。
 
 - 按更新后的清单调整受影响的答题文档，并回填对应链接。
 
@@ -153,9 +131,9 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:158)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:136)。
 
-## 3.7 交付《问题清单》
+## 1.8 交付《问题清单》
 
 本轮答案和补充追问均已处理完毕后，完成以下交付检查。
 
@@ -182,3 +160,32 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 4. 统计本轮完成篇数时，只计入本轮实际完成了正文整理和全文复核的答题文档。
 
 5. 汇报时提供《问题清单》链接、完成篇数和仍待处理的事项。
+
+# 2 日常文档维护
+
+在对话中直接提出新增、修改或整理一篇或多篇 Java 面试文档时，以本次指定的文档和修改事项为范围，从本章开始。项目 AGENTS.md 可以直接引用本章。
+
+## 2.1 查阅与维护跨专题公共规则
+
+1. 开始整理专题前，以及每次新增或修改 Java 面试材料文档前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用规则。
+
+2. 每次修改文档时，核对本次修改是否影响跨专题公共规则，并维护受影响的条目。
+
+## 2.2 独立判断与正确性核验
+
+每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
+
+## 2.3 记录 Skill 执行情况
+
+在文档末段的「Skill 执行记录」中，记录最近一次处理该文档的对话里实际执行的每一次 Skill 调用，包括通过工作流调用和单独执行。
+
+- 本次对话首次处理该文档时，用本次 Skill 的开始时间和名称替换旧记录。
+
+- 此后每调用一次就追加一行，同一 Skill 重复调用时分别记录。
+
+- 时间格式为 `yyyy-MM-dd HH:mm:ss`。
+仅查阅本章条款时，执行记录中填写本次实际调用的 Skill。
+
+## 2.4 修改与复核指定文档
+
+按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)中适用于本次修改的条款核对依据、修改并复核。指定多篇文档时，逐篇处理。

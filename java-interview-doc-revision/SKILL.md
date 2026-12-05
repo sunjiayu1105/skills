@@ -2,7 +2,7 @@
 name: java-interview-doc-revision
 description: 按《问题清单》逐篇整理与复核答题文档，在对应条目中同步篇末结果。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:16)登记本次执行。
 
 # 1 逐篇整理与复核
 
@@ -18,31 +18,13 @@ description: 按《问题清单》逐篇整理与复核答题文档，在对应�
 
 3. 同一轮分批处理或暂停后继续时，保留清单中已完成的记录，从尚待整理或复核的条目继续。
 
-## 1.2 逐篇编写正文并复核
+## 1.2 按清单逐篇处理
 
-1. **整理正文并记录结果。**
+1. 从《问题清单》打开本篇文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)整理并复核本篇。
 
-   - 从《问题清单》打开对应文档，对照已确认的考点和答题范围，查阅引用的原始材料，按[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)整理正文。已有内容符合要求时保留原文。
+2. 写完本篇整理记录后，将记录原样写入清单对应条目。写完复核记录后，同样将其原样写回。
 
-   - 按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:244)写入本篇本轮的整理记录。
-
-   - 将篇末整理记录原样写入《问题清单》的对应条目。
-
-2. **复核全文并记录结果。**
-
-   - 本篇已有本轮整理记录后，按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)检查本篇及受影响的关联文档。
-
-   - 达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:391)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:397)填写本篇复核记录。
-
-   - 将篇末复核记录原样写入清单的对应条目。
-
-3. **核对两项记录。**
-
-   - 保存后重读答题文档，确认篇末「整理结果」和「复核结果」各用一个独占一行的二级标题。
-
-   - 重读清单对应条目，确认两项记录与篇末逐项一致。
-
-   - 后续更新任一记录时，同步更新清单中的对应内容。
+3. 重读清单条目，核对两项记录与篇末逐项一致。后续更新任一记录时，同步更新清单。
 
 4. **继续处理下一篇。**
 

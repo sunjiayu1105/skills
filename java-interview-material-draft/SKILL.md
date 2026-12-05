@@ -2,7 +2,7 @@
 name: java-interview-material-draft
 description: 开始整理 Java 面试专题时，核实项目材料和来源，形成初稿并记录待确认事项。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:16)登记本次执行。
 
 # 1 核实材料并形成初稿
 

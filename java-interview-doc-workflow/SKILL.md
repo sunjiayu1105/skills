@@ -19,7 +19,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 1.3 记录 Skill 执行情况
 
-各阶段按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记实际调用。
+各阶段按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:16)登记实际调用。
 
 # 2 确定本轮整理范围
 

@@ -2,7 +2,7 @@
 name: java-interview-doc-revision
 description: 按《问题清单》逐篇整理与复核答题文档，在对应条目中同步篇末结果。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:16)登记本次执行。
 
 # 1 逐篇整理与复核
 

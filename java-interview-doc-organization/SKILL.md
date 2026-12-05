@@ -2,7 +2,7 @@
 name: java-interview-doc-organization
 description: 按已确定的考点拆分、移动或重组 Java 面试文档，维护主分关系、编号、清单和引用。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:14)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:16)登记本次执行。
 
 # 1 面试文档拆分与重组
 

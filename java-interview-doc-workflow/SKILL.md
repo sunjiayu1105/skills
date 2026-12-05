@@ -25,7 +25,15 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 1. 先单独问用户“本轮需要先拆分专题吗？”
 
-2. 用户选择跳过拆分时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:38)。
+2. 用户选择跳过专题拆分时，单独问“本轮要进行专题整理吗？”
+
+   - 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:46)，单独询问要整理的专题目录。
+
+   - 用户选择跳过专题整理时，单独问“本轮要单独整理指定文档吗？可以指定一篇或多篇。”
+
+   - 用户选择单独整理时，按已指定的文档逐篇执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。尚未指定文档时，先请用户给出文件名或路径。
+
+   - 用户也选择跳过单独整理时，结束本轮流程。
 
 3. 用户选择拆分且尚未给出路径时，单独问“本轮要对哪个文件夹下的文档进行专题拆分？”
 
@@ -33,7 +41,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 5. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。
 
-6. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:38)，从实际专题目录中确认本轮要整理的专题。
+6. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:46)，从实际专题目录中确认本轮要整理的专题。
 
 ### 2.1.2 确认本轮专题目录
 
@@ -45,7 +53,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:50)。
+- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)。
 
 ## 2.2 核实材料并形成初稿
 
@@ -55,7 +63,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 初稿形成后，如果用户尚未明确本轮选题方式，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”
 
-- 用户已明确本轮选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)。
+- 用户已明确本轮选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:68)。
 
 ## 2.4 确定本轮问题和答题范围
 
@@ -109,7 +117,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:114)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:122)。
 
 ## 2.8 交付《问题清单》
 

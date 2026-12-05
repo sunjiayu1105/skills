@@ -10,9 +10,11 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 用户明确保护的内容不得擅自修改。
 
-2. 修改 Skill 文件前，在对话中说明变更范围，并展示拟写入的完整文本。
+2. 在对话中展示拟写入的规则前，先按[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)核对完整文本，使其符合各项适用要求。
 
-3. 用户确认后，按确认文本原样写入对应位置。
+3. 修改 Skill 文件前，在对话中说明变更范围，并展示拟写入的完整文本。
+
+4. 用户确认后，按确认文本原样写入对应位置。
 
 ## 1.2 划分工作流与各 Skill 的职责
 

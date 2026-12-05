@@ -5,6 +5,8 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 # 1 面试材料通用规则
 
+本章适用于整理 Java 面试专题材料，也适用于单独新增或修改答题文档。
+
 ## 1.1 独立判断与正确性核验
 
 - 以下各阶段均按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)执行。
@@ -19,7 +21,19 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 ## 1.3 记录 Skill 执行情况
 
-各阶段按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:16)登记实际调用。
+在文档末段的「Skill 执行记录」中，记录最近一次处理该文档的对话里实际执行的每一次 Skill 调用，包括通过工作流调用和单独执行。
+
+- 本次对话首次处理该文档时，用本次 Skill 的开始时间和名称替换旧记录。
+
+- 此后每调用一次就追加一行，同一 Skill 重复调用时分别记录。
+
+- 时间格式为 `yyyy-MM-dd HH:mm:ss`。
+
+## 1.4 修改与复核 Java 面试材料
+
+每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
+
+修改 Java 面试材料后，对本次修改的每篇文档执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。
 
 # 2 确定本轮整理范围
 
@@ -27,7 +41,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 1. 先单独问用户“本轮需要先拆分专题吗？”
 
-2. 用户选择跳过拆分时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:40)。
+2. 用户选择跳过拆分时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)。
 
 3. 用户选择拆分且尚未给出路径时，单独问“本轮要对哪个文件夹下的文档进行专题拆分？”
 
@@ -35,7 +49,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 5. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。
 
-6. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:40)，从实际专题目录中确认本轮要整理的专题。
+6. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)，从实际专题目录中确认本轮要整理的专题。
 
 ## 2.2 确认本轮专题目录
 
@@ -47,7 +61,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:54)。
+- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:68)。
 
 # 3 整理与复核专题材料
 
@@ -59,7 +73,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 初稿形成后，如果用户尚未明确本轮选题方式，单独问用户“本轮是重新梳理考点，还是沿用已确认的考点？”
 
-- 用户已明确本轮选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
+- 用户已明确本轮选题方式时，按其选择进入[确定本轮问题和答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:78)。
 
 ## 3.3 确定本轮问题和答题范围
 
@@ -113,7 +127,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:118)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:132)。
 
 ## 3.7 交付《问题清单》
 

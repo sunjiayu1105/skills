@@ -2,7 +2,7 @@
 name: java-interview-doc-review
 description: 复核单篇 Java 面试答题文档、汇总或清单时，检查口述、证据、参数和关联文档。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-general-rules/SKILL.md:16)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)登记本次执行。
 
 # 1 单篇面试文档复核步骤
 

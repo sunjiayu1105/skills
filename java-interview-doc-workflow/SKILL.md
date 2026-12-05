@@ -7,7 +7,7 @@ description: 用同一份《问题清单》确认考点，按已确认的问题�
 
 # 1 专题整理
 
-开始整理专题前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用规则。各阶段按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对材料，处理每篇文档时按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:16)登记实际调用。
+开始整理专题前，以及每次新增或修改 Java 面试材料文档前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用规则。每次修改文档时，核对本次修改是否影响跨专题公共规则，并维护受影响的条目。各阶段按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对材料，处理每篇文档时按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:16)登记实际调用。
 
 ## 1.1 确定本轮整理范围
 

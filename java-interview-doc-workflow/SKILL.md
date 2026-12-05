@@ -113,21 +113,11 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.7 从复核后的口述中检查遗漏的追问
 
-- 本轮答案逐篇复核后，按[检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:441)检查口述。
-
-- 需要新增追问或调整已有问题时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:96)确认受影响的条目并更新原清单。
-
-- 按更新后的清单调整受影响的答题文档，并回填对应链接。
-
-- 重新整理和复核受影响的答案。
-
-- 复查仍有遗漏时，继续按本节处理。
-
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:128)。
+本轮答案逐篇复核后，按[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)检查口述。确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:118)。
 
 ## 2.8 交付《问题清单》
 
-本轮答案和补充追问均处理完毕后，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:467)完成检查，向用户提供清单链接、完成篇数和仍待处理的事项。
+本轮答案和补充追问均处理完毕后，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:445)完成检查，向用户提供清单链接、完成篇数和仍待处理的事项。
 
 # 3 日常文档维护
 

@@ -6,19 +6,21 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 ## 1.1 确定检查范围
 
-- 每次修改任意一个名称以 `java-interview` 开头的 Skill 后，以 [java-interview-doc-workflow](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md) 为检查起点。
+1. 修改任意一个 `java-interview-*` Skill 后，提交前从 `java-interview-doc-workflow` 开始检查。
 
-- 逐层将引用到的 Skill 加入清单，直到没有新的 Skill 需要加入。
+2. 用户指定检查某个工作流及其引用时，从用户指定的工作流开始检查。
 
-- 同一个 Skill 只列一次。
+3. 从检查起点沿引用逐层查找，直到所有直接或间接引用的 Skill 都已纳入检查范围。
+
+4. 同一次检查中，每个 Skill 只检查一次。
 
 ## 1.2 按编写规范逐份检查
 
 1. 逐份通读检查范围内的 `SKILL.md`，对照[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)，逐条核对文档是否符合各项适用要求。
 
-2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:23)检查本次变更涉及的复核要求。
+2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:25)检查本次变更涉及的复核要求。
 
-3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:31)处理。
+3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:33)处理。
 
 ## 1.3 核对复核规则
 
@@ -40,7 +42,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 5. 复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。
 
-6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:47)报告检查结果。
+6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:49)报告检查结果。
 
 7. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 

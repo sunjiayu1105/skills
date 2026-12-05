@@ -13,17 +13,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 - 每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
 
-## 1.2 记录 Skill 执行情况
-
-在文档末段的「Skill 执行记录」中，记录最近一次处理该文档的对话里实际执行的每一次 Skill 调用，包括通过工作流调用和单独执行。
-
-- 本次对话首次处理该文档时，用本次 Skill 的开始时间和名称替换旧记录。
-
-- 此后每调用一次就追加一行，同一 Skill 重复调用时分别记录。
-
-- 时间格式为 `yyyy-MM-dd HH:mm:ss`。
-
-## 1.3 修改文档内容
+## 1.2 修改文档内容
 
 每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
 
@@ -35,7 +25,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:244)写入本篇本轮的整理记录。
 
-## 1.4 复核本次修改
+## 1.3 复核本次修改
 
 修改 Java 面试材料后，对本次修改的每篇文档执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。
 

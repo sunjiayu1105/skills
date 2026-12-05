@@ -127,13 +127,11 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 1. 从《问题清单》中当前题目的条目打开对应的答题文档。
 
-2. 写完本篇整理记录后，将记录原样写入清单对应条目。写完复核记录后，同样将其原样写回。
+2. 每项篇末记录形成后，按[按清单整理时同步本篇记录](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:38)回填清单。
 
-3. 重读清单条目，核对两项记录与篇末逐项一致。后续更新任一记录时，同步更新清单。
+3. **继续处理下一篇。**
 
-4. **继续处理下一篇。**
-
-   - 完成本篇后，直接处理清单中的下一篇。
+   - 本篇两项记录均已回填并核对后，处理清单中的下一篇。
 
    - 遇到需要用户确认的事项时，记录本篇已完成的工作和待确认事项，先处理其他可继续的文档，收到答复后再回到该篇。
 
@@ -149,7 +147,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:154)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:152)。
 
 ## 2.8 交付《问题清单》
 

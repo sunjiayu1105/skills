@@ -63,9 +63,9 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ### 2.2.2 确认本轮文档范围
 
-- 直接问用户“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
+- 用户尚未明确文档范围时，单独问：“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确给出文档范围时，直接进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:70)。
+- 用户已明确文档范围时，进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:70)。
 
 ## 2.3 核实材料并形成初稿
 

@@ -2,7 +2,7 @@
 name: java-interview-answer-self-check
 description: 在 Java 面试材料复核结束时，按已确认的自检要求复查答案并修正遗漏。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:20)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)登记本次执行。
 
 # 1 AI自检
 

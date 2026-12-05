@@ -119,7 +119,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.6 逐篇整理与复核
 
-- 本轮清单中的每篇答题文档均先整理正文，再复核全文。
+- 本轮清单中的每篇答题文档均按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)先整理正文，再复核全文。
 
 - 将每篇的整理结果和复核结果分别记入《问题清单》。
 
@@ -133,7 +133,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ### 2.6.2 按清单逐篇处理
 
-1. 从《问题清单》打开本篇文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)整理并复核本篇。
+1. 从《问题清单》中当前题目的条目打开对应的答题文档。
 
 2. 写完本篇整理记录后，将记录原样写入清单对应条目。写完复核记录后，同样将其原样写回。
 

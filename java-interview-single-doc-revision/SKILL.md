@@ -5,21 +5,17 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 # 1 单篇整理与复核
 
-## 1.1 确定修改范围并核对依据
+## 1.1 确定本次整理范围
 
-按[公共说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:8)执行，并根据用户指定的文档和修改事项确定本次范围。
+1. 按用户要求整理指定文档。用户限定了处理范围时，按该范围整理。
 
-- 开始整理或修改前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用于本次任务的规则。
-
-- 每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
+2. 整理和复核本篇文档时，按工作流的[公共说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:8)执行。
 
 ## 1.2 按文档用途整理正文
 
 每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
 
 涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:211)执行。
-
-本次修改影响公共规则条目时，同步更新对应条目。
 
 答题文档按已确认的题目、考点和答题范围核对引用的原始材料。已有内容符合要求时保留原文。
 

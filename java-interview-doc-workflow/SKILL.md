@@ -109,29 +109,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.6 逐篇整理与复核
 
-- 本轮清单中的每篇答题文档均按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)先整理正文，再复核全文。
-
-- 将每篇的整理结果和复核结果分别记入《问题清单》。
-
-### 2.6.1 核对本轮问题和答题链接
-
-1. 按《问题清单》逐题核对已确认的问题和答题文档链接。
-
-2. 用户明确要求整理的其他文档按指定用途处理。
-
-3. 同一轮分批处理或暂停后继续时，保留清单中已完成的记录，从尚待整理或复核的条目继续。
-
-### 2.6.2 按清单逐篇处理
-
-1. 从《问题清单》中当前题目的条目打开对应的答题文档。
-
-2. 每项篇末记录形成后，按[按清单整理时同步本篇记录](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:38)回填清单。
-
-3. **继续处理下一篇。**
-
-   - 本篇两项记录均已回填并核对后，处理清单中的下一篇。
-
-   - 遇到需要用户确认的事项时，记录本篇已完成的工作和待确认事项，先处理其他可继续的文档，收到答复后再回到该篇。
+按[按问题清单逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-batch-doc-revision/SKILL.md:6)处理本轮文档。本轮答案均已复核后，进入下一节检查遗漏的追问。
 
 ## 2.7 从复核后的口述中检查遗漏的追问
 
@@ -145,7 +123,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 复查仍有遗漏时，继续按本节处理。
 
-- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:150)。
+- 确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:128)。
 
 ## 2.8 交付《问题清单》
 

@@ -20,29 +20,31 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 2. 规则按职责分类。
 
-3. 有先后依赖时，按实际执行顺序排列。
+3. 同一条规则适用于多个章节时，将其单独列在这些章节共用的「公共说明」中。各适用章节需要提示执行时，直接链接到对应条款。
 
-4. 规则应适用于该 Skill 处理的同类任务。
+4. 有先后依赖时，按实际执行顺序排列。
 
-5. 示例可采用具体场景。
+5. 规则应适用于该 Skill 处理的同类任务。
 
-6. 每条规则只阐述一个要点。
+6. 示例可采用具体场景。
 
-7. 写清这条规则约束谁或什么内容、适用于哪些情况，以及执行时需要满足的条件。
+7. 每条规则只阐述一个要点。
 
-8. 各条规则的职责应清楚，避免重叠。
+8. 写清这条规则约束谁或什么内容、适用于哪些情况，以及执行时需要满足的条件。
 
-9. 规则较长时，按含义拆成几条。拆分后应保留原有的条件和限制。
+9. 各条规则的职责应清楚，避免重叠。
 
-10. 示例应能说明对应的规则。规则有适用条件时，示例中的情形应符合这些条件。
+10. 规则较长时，按含义拆成几条。拆分后应保留原有的条件和限制。
 
-11. 示例放在对应规则下方，与规则正文空一行。
+11. 示例应能说明对应的规则。规则有适用条件时，示例中的情形应符合这些条件。
 
-12. 示例的缩进与该条规则的正文对齐。
+12. 示例放在对应规则下方，与规则正文空一行。
 
-13. 示例以 `**示例**` 开头，标签后留一个半角空格，再写示例内容。
+13. 示例的缩进与该条规则的正文对齐。
 
-14. 相邻两条规则之间空一行。
+14. 示例以 `**示例**` 开头，标签后留一个半角空格，再写示例内容。
+
+15. 相邻两条规则之间空一行。
 
 ### 1.2.1 工作流与关联 Skill
 
@@ -100,9 +102,9 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 1. 逐份通读检查范围内的 `SKILL.md`，对照[Skill 编写规范](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:5)，逐条核对文档是否符合各项适用要求。
 
-2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:107)检查本次变更涉及的复核要求。
+2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:109)检查本次变更涉及的复核要求。
 
-3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:115)处理。
+3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:117)处理。
 
 ## 2.3 核对复核规则
 
@@ -124,7 +126,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 5. 复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。
 
-6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:131)报告检查结果。
+6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-writing-rules/SKILL.md:133)报告检查结果。
 
 7. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 

@@ -99,7 +99,3 @@ description: 为名称以 java-interview 开头的 Skill 起草或修改规则�
 3. 引用章节时，链接到标题所在行。引用规则时，链接到规则的第一行。
 
 4. 目标章节或规则移到其他行后，同步更新链接里的行号。
-
-## 1.9 修改后检查
-
-修改名称以 `java-interview` 开头的 Skill 后，按[变更检查与逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:5)检查本次修改。

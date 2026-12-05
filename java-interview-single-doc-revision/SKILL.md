@@ -11,7 +11,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 - 开始整理或修改前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用于本次任务的规则。
 
-- 在处理材料的各个阶段，按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对题目、材料和结论。
+- 每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
 
 ## 1.2 记录 Skill 执行情况
 

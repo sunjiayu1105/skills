@@ -13,7 +13,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 - 每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
 
-## 1.2 修改文档内容
+## 1.2 按文档用途整理正文
 
 每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
 
@@ -25,7 +25,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:244)写入本篇本轮的整理记录。
 
-## 1.3 复核本次修改
+## 1.3 复核本篇并填写复核记录
 
 修改 Java 面试材料后，对本次修改的每篇文档执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。
 

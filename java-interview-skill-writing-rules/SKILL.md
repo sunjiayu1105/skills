@@ -6,7 +6,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 本节适用于名称以 `java-interview` 开头的 Skill 的编写，也适用于在对话中拟定或修订 Skill 规则。
 
-## 1.1 修改边界
+## 1.1 确定 Skill 修改范围与授权
 
 1. 用户明确保护的内容不得擅自修改。
 
@@ -48,7 +48,7 @@ description: 拟定、编写或修改名称以 java-interview 开头的 Skill �
 
 16. 相邻两条规则之间空一行。
 
-### 1.2.1 工作流与关联 Skill
+### 1.2.1 划分工作流与关联 Skill 的职责
 
 1. `java-interview-doc-workflow` 负责说明各阶段的执行顺序、进入条件和需要用户确认的时点。
 

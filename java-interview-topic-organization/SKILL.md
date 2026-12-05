@@ -46,7 +46,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 - 专题划分完成后，逐专题检查哪些已确认规则由多个专题共同遵循，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)更新公共说明。
 
-## 1.4 编号与核对
+## 1.4 编排专题内的文档编号并核对结果
 
 1. 专题文件夹使用三位数字编号，不足三位时在前面补 `0`。
 

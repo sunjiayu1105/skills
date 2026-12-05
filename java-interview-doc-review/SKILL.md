@@ -26,7 +26,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 2. **适用场景** 先核对用户本次要求和本篇「已确认规则」，明确每项要求适用的场景。
 
-3. **关联文档** 复核答题文档时，结合本篇已有的「已确认规则」「待确认或待验证事项」和「异议与分析」，列出本轮需要一并检查的关联文档。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:8)
+3. **关联文档** 复核答题文档时，结合本篇已有的「已确认规则」「待确认或待验证事项」和「异议与分析」，列出本轮需要一并检查的关联文档。[核对题目、答题范围和依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:8)
 
 4. **答题文档的阅读顺序** 先看题目，再单独通读「面试口述版本」。有详细方案时，再核对方案及其与口述的关系。
 
@@ -96,7 +96,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 属于总述题时，逐个环节核对追问中对上一级答案的范围说明，检查口述是否讲清衔接下一步所需的前提、动作和结果。
 
-   - 发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[开始整理](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:8) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:110)
+   - 发现某处细节只回答追问时，指出它属于哪道追问，并按本题范围收住。[核对题目、答题范围和依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:8) · [答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:110)
 
 3. **考点覆盖**
 
@@ -418,7 +418,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 8. **复核记录数量** 每篇保留最新一条复核结果。
 
-## 1.5 检查复核规则对编写细则的覆盖情况
+# 2 检查复核规则对编写细则的覆盖情况
 
 1. **提交前检查** 修改面试文档编写细则、细则引用的 Skill 或其他内容，或修改本复核规则后，在提交前检查整份编写细则。
 
@@ -438,11 +438,11 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 9. **跳过事项** 用户要求跳过当前项时，直接继续下一项。
 
-## 1.6 检查遗漏的追问
+# 3 检查遗漏的追问
 
 按[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)执行。
 
-## 1.7 交付前复核《问题清单》
+# 4 交付前复核《问题清单》
 
 1. **从清单查答案。**
 

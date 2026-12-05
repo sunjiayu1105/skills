@@ -2,7 +2,7 @@
 name: java-interview-writing-rules
 description: 编写或修改 Java 面试材料时核对正文表达、参数说明、项目事实和验证边界。
 ---
-处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:178)登记本次执行。
+处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:22)登记本次执行。
 
 # 1 文档编写要求
 

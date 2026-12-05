@@ -7,7 +7,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 ## 1.1 确定修改范围并核对依据
 
-按[日常文档维护](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:164)执行，并根据用户指定的文档和修改事项确定本次范围。
+按[公共说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:8)执行，并根据用户指定的文档和修改事项确定本次范围。
 
 - 开始整理或修改前，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)查阅适用于本次任务的规则。
 

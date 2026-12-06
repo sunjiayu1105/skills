@@ -119,9 +119,9 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 让读者能从口述中找到每项引用的做法或结论所对应的原文。
 
-   - 把参考链接放在对应内容的段末。
+   - 把来源链接放在各自支持的句子后。
 
-   - 不同内容来自不同资料时，按来源分段，各段末尾放对应链接。
+   - 同一段口述可以引用多份资料。
 
 4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:118)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:126)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)。
 

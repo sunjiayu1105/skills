@@ -222,9 +222,9 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 7. **口述来源**
 
-   - 逐段核对口述中的参考链接是否放在其所支持内容的段末。
+   - 逐句核对来源链接是否紧跟在它支持的句子后。
 
-   - 不同内容分别来自不同资料时，检查是否已按来源分段、各段链接是否对应。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:118)
+   - 同一段引用多份资料时，逐个打开链接，核对原文是否支持对应句子。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:118)
 
 8. **就地标注**
 

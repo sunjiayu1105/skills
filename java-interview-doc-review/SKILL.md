@@ -182,7 +182,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 题干措辞有误时，给出建议问法。
 
-    - 需要修改已确认的问题时，按[调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:205)请用户确认并更新《问题清单》，再同步修改受影响的答题文档。
+    - 需要修改已确认的问题时，按[调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:200)请用户确认并更新《问题清单》，再同步修改受影响的答题文档。
 
 27. **口述字符数**
 

@@ -430,11 +430,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 9. **跳过事项** 用户要求跳过当前项时，直接继续下一项。
 
-# 3 检查遗漏的追问
-
-按[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)执行。
-
-# 4 交付前复核《问题清单》
+# 3 交付前复核《问题清单》
 
 1. **从清单查答案。**
 

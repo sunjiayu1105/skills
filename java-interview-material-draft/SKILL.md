@@ -60,9 +60,9 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 2. 其他有依据的内容可以继续整理。
 
-3. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:216)记录发现的待确认或待验证事项。
+3. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:212)记录发现的待确认或待验证事项。
 
-4. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:230)记录发现的异议。
+4. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:226)记录发现的异议。
 
 5. 整理中发现的问题写入文档的对应章节。
 

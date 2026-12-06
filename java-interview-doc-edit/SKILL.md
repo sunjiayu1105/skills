@@ -95,15 +95,11 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 - 列出适用于全文的技术栈版本。
 
-- 追问文档在「说明」中链接到该文档的直接主文档。
-
 ## 1.4 问题
 
-- 根据《问题清单》写入本题已确认的题干、考点、答题范围和入选理由。
+- 根据《问题清单》写入本题的题干、考点、答题范围和入选理由，并说明本题是否为主问题。
 
-- 考点、答题范围和入选理由各设小标题。
-
-- 考点用有序列表逐条列出。
+- 本题是追问时，在本节补充其直接主问题。
 
 ## 1.5 面试口述版本
 
@@ -123,7 +119,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 同一段口述可以引用多份资料。
 
-4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:118)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:126)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)。
+4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:122)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)。
 
 5. **开头**
 
@@ -157,7 +153,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
     - 解释关键配置项的作用和取值理由。
 
-    - 仅供实现参考的细节按[详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:188)展开。
+    - 仅供实现参考的细节按[详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:184)展开。
 
 12. **独立追问**
 
@@ -235,7 +231,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 - 属于个人判断时，明确标为「个人观点」。
 
-- 事项解决后按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:224)处理。
+- 事项解决后按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:220)处理。
 
 ## 1.10 Skill 执行记录
 
@@ -257,4 +253,4 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.12 复核结果
 
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:407)填写。
+按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:405)填写。

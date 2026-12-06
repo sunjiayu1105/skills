@@ -19,7 +19,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 答题文档按已确认的题目、考点和答题范围核对引用的原始材料。已有内容符合要求时保留原文。
 
-答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:244)写入本篇本轮的整理记录。
+答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:240)写入本篇本轮的整理记录。
 
 ## 1.3 复核本篇并填写复核记录
 
@@ -27,7 +27,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 复核答题文档时，本篇已有本轮整理记录后，按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)检查本篇及受影响的关联文档。
 
-达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:401)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:407)填写本篇复核记录。
+达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:399)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:405)填写本篇复核记录。
 
 单篇整理或复核中发现的问题，记录在对应答题文档中，随后继续本轮整理，无需就记录的问题逐项向用户确认。
 

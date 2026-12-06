@@ -324,49 +324,49 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 5. **问题条目**
 
-   - 对照《问题清单》，核对「问题」章节中的题干、考点、答题范围和入选理由是否完整、准确。
+   - 对照《问题清单》，核对「问题」章节中的题干是否完整、准确。
+
+   - 在“问题”章节下逐项核对[问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:98)规定的三个小节。比对标题文字时忽略章节编号，再对照《问题清单》核对各小节内容。
 
    - 检查「问题」章节是否说明本题为主问题或追问，并核对标记是否与《问题清单》一致。[问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:98)
 
-6. **直接主问题** 本题是追问时，对照《问题清单》，检查答题文档的「问题」章节是否写明直接引出本题的问题。
-
-7. **追问文档链接**
+6. **追问文档链接**
 
    - 对照《问题清单》逐个检查直接追问。「答题范围」中的链接应紧跟对应考点，「面试口述版本」中的链接应紧跟引出该追问的原句。分别打开两处链接，确认都指向回答该追问的文档。
 
    - 检查链接文字是否写明具体追问。同一处引出多个追问时，检查链接是否在该处下方用 Markdown 列表逐行展示。
 
-8. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:192)检查口述中应提供的详细方案链接。
+7. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:192)检查口述中应提供的详细方案链接。
 
-9. **本地链接跳转**
+8. **本地链接跳转**
 
    - 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:229)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。
 
    - 未实际点击时，在复核结果中注明跳转效果待验证。
 
-10. **授权范围** 对照修改前后的内容，逐项核实本次要求和授权范围。
+9. **授权范围** 对照修改前后的内容，逐项核实本次要求和授权范围。
 
-11. **关联影响**
+10. **关联影响**
 
     - 检查本篇其他章节及关联文档，包括其他目录中受影响的文档和链接。
 
     - 授权范围内的内容同步修正，超出范围时说明具体影响并请用户确认。
 
-12. **文件名前缀** 新建或改名的材料文件使用三位数字和下划线开头。
+11. **文件名前缀** 新建或改名的材料文件使用三位数字和下划线开头。
 
-13. **专题编号**
+12. **专题编号**
 
     - 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号。
 
     - 发现编号冲突时，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)处理。
 
-14. **整理初稿与问题清单** 对照最终清单，按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)核实这两类文档的名称、顺序和保留要求。
+13. **整理初稿与问题清单** 对照最终清单，按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)核实这两类文档的名称、顺序和保留要求。
 
-15. **文件顺序** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
+14. **文件顺序** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 
-16. **主分文档顺序** 按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)核对实际顺序。用户已指定顺序，或已确认拆分方案中的顺序时，按该顺序核对。其余情况下，检查每篇主文档是否排在其直接分文档之前，包括总述与展开各阶段的分文档。
+15. **主分文档顺序** 按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)核对实际顺序。用户已指定顺序，或已确认拆分方案中的顺序时，按该顺序核对。其余情况下，检查每篇主文档是否排在其直接分文档之前，包括总述与展开各阶段的分文档。
 
-17. **顺序修正**
+16. **顺序修正**
 
     - 发现顺序有误时，调整文件名中的编号。
 

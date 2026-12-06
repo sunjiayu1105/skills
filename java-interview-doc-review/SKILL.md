@@ -56,7 +56,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 10. **整体方案** 对整体方案题，检查答题范围是否用本题的具体内容写清关键环节及其配合方式。
 
-11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:109)
+11. **追问边界** 某个环节另有追问时，检查范围是否写明总述讲到什么结论，以及哪个具体问题由哪道追问展开。[整体方案](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:80)
 
 ### 1.1.2 检查正文是否易于理解
 
@@ -188,7 +188,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 题干措辞有误时，给出建议问法。
 
-    - 需要修改已确认的问题时，按[调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:200)请用户确认并更新《问题清单》，再同步修改受影响的答题文档。
+    - 需要修改已确认的问题时，按[调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:162)请用户确认并更新《问题清单》，再同步修改受影响的答题文档。
 
 27. **口述字符数**
 

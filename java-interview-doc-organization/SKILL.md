@@ -96,9 +96,9 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    6. 独立追问的完整答案放在分文档。
 
-   7. 按[核对题目、答题范围和依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:18)在「答题范围」的相应考点后链接追问文档。
+   7. 在「答题范围」中，[将追问文档链接紧跟在对应考点后](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:18)。
 
-   8. 按[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114)在「面试口述版本」中引出追问的原句旁链接对应文档。
+   8. 在「面试口述版本」中，按[面试口述中的追问链接](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114)的要求，在引出追问的原句旁链接对应文档。
 
    **分文档的面试口述**
 
@@ -210,7 +210,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    **示例** 拟将《批次处理流程》中的「暂停与恢复」拆到《批次暂停与恢复》时，在方案中注明《迁移总览》里原来指向该小节的链接将改为指向新文档。
 
-8. 按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:102)确定本轮重组的实施和确认顺序。
+8. 按[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:104)确定本轮重组的实施和确认顺序。
 
 9. 需要调整已确认的拆分方案时，先向用户说明要改什么、为什么要改，以及会影响哪些文档和链接。等用户确认这些变更后，再按调整后的方案修改文件和链接。
 

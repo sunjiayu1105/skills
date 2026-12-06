@@ -31,6 +31,6 @@ description: 复核 Java 面试口述后，对照《问题清单》找出遗漏�
 
    - 仅需补全已有答案时，按已确认的答题范围执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。
 
-   - 需要新增追问，或调整题干、考点、答题范围、追问归属时，先更新同一份《问题清单》，再从[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:102)继续。
+   - 需要新增追问，或调整题干、考点、答题范围、追问归属时，先更新同一份《问题清单》，再从[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:104)继续。
 
 5. 受影响的答题文档完成单篇复核后，针对相应的总述和追问，重新执行[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)。

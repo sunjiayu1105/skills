@@ -83,7 +83,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 1. 从[确定选题方式和筛选范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:10)开始选题。
 
-2. 筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:172)请用户确认。
+2. 筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:177)请用户确认。
 
 3. 将确认结果写回同一份《问题清单》后，再安排答题文档。
 

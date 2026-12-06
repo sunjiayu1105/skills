@@ -15,7 +15,7 @@ description: 复核 Java 面试口述后，对照《问题清单》找出遗漏�
 
 ## 1.2 确认问题并更新答案
 
-1. 对新发现的追问，按[筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:115)判断是否值得单独成题。
+1. 对新发现的追问，按[筛选问题并核对依据](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:120)判断是否值得单独成题。
 
 2. 新追问通过筛选或已有问题需要调整时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:96)确认受影响的条目，并更新同一份《问题清单》。
 

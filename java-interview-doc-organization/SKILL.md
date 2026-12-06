@@ -96,9 +96,9 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    6. 独立追问的完整答案放在分文档。
 
-   7. 总述可以在文末用「相关追问」列出题目和链接，无需在口述中逐篇介绍。
+   7. 按[核对题目、答题范围和依据](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:18)在「答题范围」的相应考点后链接追问文档。
 
-   8. 口述中已经讲到的核心考点，如果有分文档详细说明，可以在对应段末链接到具体内容。同一链接列一次即可。
+   8. 按[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114)在「面试口述版本」中引出追问的原句旁链接对应文档。
 
    **分文档的面试口述**
 

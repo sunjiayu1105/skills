@@ -29,6 +29,8 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:395)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:401)填写本篇复核记录。
 
+单篇整理或复核中发现的问题，记录在对应答题文档中，随后继续本轮整理，无需就记录的问题逐项向用户确认。
+
 保存后重读答题文档，核对「整理结果」和「复核结果」各用一个独占一行的二级标题。
 
 ## 1.4 按清单整理时同步本篇记录

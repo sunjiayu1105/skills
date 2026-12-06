@@ -17,7 +17,7 @@ description: 按已确认的《问题清单》逐篇推进 Java 面试答题文�
 
 1. 从当前题目的清单条目打开答题文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)先整理正文，再复核全文。
 
-2. 每项篇末记录形成后，按[按清单整理时同步本篇记录](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:34)回填当前条目。
+2. 每项篇末记录形成后，按[按清单整理时同步本篇记录](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:36)回填当前条目。
 
 3. 本篇整理和复核均已完成时，核对两项结果已回填到《问题清单》，再处理下一篇。
 

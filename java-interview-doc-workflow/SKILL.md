@@ -113,11 +113,11 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.7 从复核后的口述中检查遗漏的追问
 
-本轮答案逐篇复核后，按[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)检查口述。确认没有遗漏后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:118)。
+本轮答案逐篇复核后，按[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)检查口述。完成检查并记录发现的覆盖缺口后，进入[交付《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:118)。
 
 ## 2.8 交付《问题清单》
 
-本轮答案和补充追问均处理完毕后，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:433)完成检查，向用户提供清单链接、完成篇数和仍待处理的事项。
+本轮指定答题文档均已完成单篇复核，且已检查总述与追问对主问题的覆盖情况时，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:433)完成检查，向用户提供答题文档、《问题清单》、完成篇数和仍待处理的事项。本轮复核形成待用户审阅的《总述与追问修改方案》时，将方案随本轮文档一并交付。用户确认后，按确认内容处理。
 
 # 3 日常文档维护
 
@@ -126,3 +126,5 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 ## 3.1 修改与复核指定文档
 
 按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)中适用于本次修改的条款核对依据、修改并复核。指定多篇文档时，逐篇处理。
+
+单篇复核完成后，对本次维护的文档及其相关总述、追问执行[从复核后的口述中检查遗漏的追问](/C:/Users/Administrator/.codex/skills/java-interview-follow-up-review/SKILL.md:6)。检查结束后交付本次维护的文档。本轮复核形成待用户审阅的《总述与追问修改方案》时，将方案随本轮文档一并交付。用户确认后，按确认内容处理。

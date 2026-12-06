@@ -47,16 +47,18 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 3. 用户确认拆分目录后，按功能职责划分模块，再根据模块内的主问题确定专题及其阅读顺序。具体执行[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)。
 
-4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)，从实际专题目录中确认本轮要整理的专题。
+4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)，从实际专题目录中确认本轮要整理的专题。
 
 ### 2.1.2 跳过专题拆分
 
 用户已选择专题整理或单独整理指定文档时，直接进入对应步骤。尚未选择时，单独问“本轮要进行专题整理吗？”
 
-- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)，单独询问要整理的专题目录。
+- 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)，单独询问要整理的专题目录。
 
 - 用户选择跳过专题整理时，单独问“本轮要单独整理指定文档吗？可以指定一篇或多篇。”
+
 - 用户选择单独整理时，按已指定的文档逐篇执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。尚未指定文档时，先请用户给出文件名或路径。
+
 - 用户也选择跳过单独整理时，结束本轮流程。
 
 ## 2.2 确定专题目录和文档范围
@@ -71,7 +73,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 - 用户尚未明确文档范围时，单独问：“本轮整理当前专题哪些编号的文档？”用户可以选择全部、指定编号范围或单个编号。
 
-- 用户已明确文档范围时，进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:76)。
+- 用户已明确文档范围时，进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:78)。
 
 ## 2.3 核实材料并形成初稿
 
@@ -129,4 +131,4 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)中适用于本次修改的条款核对依据、修改并复核。指定多篇文档时，逐篇处理。
 
-单篇复核完成后，交付本次维护的文档。用户提出需要新增的追问时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:102)处理。
+单篇复核完成后，交付本次维护的文档。用户提出需要新增的追问时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:104)处理。

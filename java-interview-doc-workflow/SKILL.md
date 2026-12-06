@@ -23,6 +23,12 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 每次调用 Skill 时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)登记。
 
+## 1.4 同步目录名称中的题数
+
+1. 首次确认《问题清单》，或确认新增、删除、调整题目归属后，在本次修改中核对受影响目录的题数。
+2. 新增、删除或移动文件后，在本次修改中核对文件变动是否影响题数。跨目录移动时，同时核对原目录和目标目录。
+3. 按[专题划分与公共说明中的目录题数命名规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:77)更新受影响的目录名。目录改名后，同步更新导航和引用，并验证链接能定位到原来的内容。
+
 # 2 专题整理
 
 各阶段遵守[公共说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:8)。
@@ -34,11 +40,8 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 ### 2.1.1 需要拆分专题
 
 1. 用户选择拆分且尚未给出路径时，单独问“本轮要对哪个文件夹下的文档进行专题拆分？”
-
 2. 用户已给出拆分路径时，展示完整路径，请用户核对。
-
-3. 用户明确确认拆分目录后，按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)盘点并拆分该目录下的文档。
-
+3. 用户确认拆分目录后，按功能职责划分模块，再根据模块内的主问题确定专题及其阅读顺序。具体执行[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)。
 4. 完成后，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)，从实际专题目录中确认本轮要整理的专题。
 
 ### 2.1.2 跳过专题拆分
@@ -46,11 +49,8 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 单独问用户“本轮要进行专题整理吗？”
 
 - 用户选择整理专题时，进入[确认本轮专题目录](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)，单独询问要整理的专题目录。
-
 - 用户选择跳过专题整理时，单独问“本轮要单独整理指定文档吗？可以指定一篇或多篇。”
-
 - 用户选择单独整理时，按已指定的文档逐篇执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。尚未指定文档时，先请用户给出文件名或路径。
-
 - 用户也选择跳过单独整理时，结束本轮流程。
 
 ## 2.2 确定专题目录和文档范围

@@ -17,7 +17,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 1.2 独立判断与正确性核验
 
-每步操作都须按[独立判断与正确性核验](/C:/Users/Administrator/.codex/skills/java-interview-fact-check/SKILL.md:7)核对该步涉及的题目、材料和结论。
+每步操作都须按[独立判断与正确性核验](references/fact-check.md:3)核对该步涉及的题目、材料和结论。
 
 ## 1.3 记录 Skill 执行情况
 
@@ -69,7 +69,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.3 核实材料并形成初稿
 
-范围确定后，按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)核实本轮材料，形成《整理初稿》。
+范围确定后，按[核实材料并形成初稿](references/material-draft.md:3)核实本轮材料，形成《整理初稿》。
 
 ## 2.4 确定本轮问题和答题范围
 
@@ -109,7 +109,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.6 逐篇整理与复核
 
-按[按问题清单逐篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-batch-doc-revision/SKILL.md:6)处理本轮文档。本轮答案均已复核后，进入下一节检查遗漏的追问。
+按[按问题清单逐篇整理与复核](references/batch-doc-revision.md:2)处理本轮文档。本轮答案均已复核后，进入下一节检查遗漏的追问。
 
 ## 2.7 从复核后的口述中检查遗漏的追问
 

@@ -1,3 +1,7 @@
+---
+name: java-interview-batch-doc-revision
+description: 按已确认的《问题清单》逐篇推进 Java 面试答题文档的整理与复核，处理分批续做和待确认条目。
+---
 
 # 1 按问题清单逐篇整理与复核
 

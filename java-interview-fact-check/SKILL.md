@@ -1,3 +1,7 @@
+---
+name: java-interview-fact-check
+description: 分析 Java 面试材料时核查问题前提、依据与不确定事项，独立判断结论。
+---
 处理文档时，先按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)登记本次执行。
 
 # 1 独立判断与正确性核验

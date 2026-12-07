@@ -8,7 +8,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 ## 1.1 复核全文并修正问题
 
-1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:23)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:61)、[检查面试口述、考点和详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:81)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:209)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:307)、[核对篇末整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:385)，覆盖全文及受影响的关联内容。
+1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:23)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:61)、[检查面试口述、考点和详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:81)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:211)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:309)、[核对篇末整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:387)，覆盖全文及受影响的关联内容。
 
 2. **修正问题** 发现有依据且在授权范围内的问题，逐项修正。
 
@@ -18,7 +18,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 需要修正时，按对应条款修改并复查。
 
-4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:389)。
+4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:391)。
 
 ### 1.1.1 确定复核范围
 
@@ -40,7 +40,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 已有规则发生变更时，核对变更内容是否经用户确认。
 
-   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[已确认规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:208)
+   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[已确认规则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:204)
 
 7. **汇总范围** 对照应汇总的文档清单检查有无遗漏。
 
@@ -90,9 +90,9 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 一段已经答清时，口述可以到此结束。[开头](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:128)
 
-2. **整体方案类主问题的口述深度**
+2. **整体方案**
 
-   - 通读整体方案类主问题答题文档的整个「面试口述版本」，对照题干逐问核对。题干问到完成条件或阶段交接时，检查口述是否在讲到该环节时说清条件。
+   - 题干要求说明整体方案时，通读本题的面试口述，逐问核对是否答全。题干问到完成条件或阶段交接时，检查口述是否在讲到该环节时说清条件。
 
 
 
@@ -102,9 +102,11 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 先只看题干和口述，检查题干问到的事情是否都已回答。再逐项对照已确认的考点，找出直接回答每个考点的句子。只提到考点名称的，补清本题要求的判断、理由或条件，讲到已确认的深度。
 
-   - 对照上一级回答中引出追问的那句话，检查追问是否直接回答了新增的问题。重复讲解上一级结论的内容，只保留理解本题所需的前提。[独立追问](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:162)
+   - 本题有上级文档时，将本题口述与上一级引出它的那句话放在一起读。检查本题是否答清了追问多问的内容，重复的背景只保留理解本题所需的部分。[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:162)
 
-   - 检查用于说明考点的示例是否放在承接该考点的追问答题文档中。读完示例后，应能说清例子中的哪个条件影响了什么判断或结果。[示例归属](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:112) · [追问中的示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:172)
+   - 本题有下级文档时，逐道对照本题与下一级已确认的答题范围。检查本题是否答全了自己的考点，再检查交给下一级的示例和具体步骤是否已在本题提前展开。发现越界时修正对应文档；需要调整两题的范围时，先请用户确认。[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:106) · [调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:166)
+
+   - 检查用于说明考点的示例是否放在承接该考点的追问答题文档中。读完示例后，应能说清例子中的哪个条件影响了什么判断或结果。[示例归属](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:112) · [追问中的示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:168)
 
    - 发现重复时，先对照两题已确认的答题范围。某篇口述越界的，在该篇修正；两题的范围本身重叠，或移动示例会改变已确认范围的，列出各题需要调整的内容，先请用户确认。[调整已确认的问题](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:166)
 
@@ -158,7 +160,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     **示例** 首次启动批次时，只有状态更新命中一行的实例，才在同一事务里保存扫描范围并创建任务。该实例确认事务提交成功后，再派发任务。
 
-14. **阶段交接** 复核讲解整个功能的主问题答题文档时，还要检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:57)
+14. **阶段交接** 本题涉及多个阶段时，检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:57)
 
 15. **选择理由**
 
@@ -182,7 +184,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 22. **补充内容的相关性** 逐段核对详细方案与本题的关系。补充口述中未涉及的内容时，检查它是否有助于回答本题。
 
-23. **结论的展开** 重述口述结论时，检查是否只保留理解该段所需的说明，并进一步讲清具体做法、理由或适用条件。[展开内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:198)
+23. **结论的展开** 重述口述结论时，检查是否只保留理解该段所需的说明，并进一步讲清具体做法、理由或适用条件。[展开内容](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:194)
 
 24. **题干前提与范围**
 
@@ -190,7 +192,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 检查题干是否覆盖已确认的答题范围。
 
-25. **跨题归属** 同一机制涉及多道题时，根据清单中的已确认范围，打开各题对应的实际文档逐篇核对。讲解整个功能的主问题答题文档中某个细节仅回答独立追问时，检查其归属。
+25. **跨题归属** 同一机制涉及多道题时，逐篇对照已确认的答题范围。若某个细节由下一级追问承接，检查上一级是否只讲了答清本题所需的结论，以及下一级是否讲清了该细节。
 
 26. **题目调整**
 
@@ -200,7 +202,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 27. **口述字符数**
 
-    - 按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:186)复算当前口述内容，核对「口述内容字符数：N」的数值、位置和前后空行。
+    - 按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:182)复算当前口述内容，核对「口述内容字符数：N」的数值、位置和前后空行。
 
     - 复核中改动了口述小标题或正文时，按修改后的内容重新统计并更新该说明。
 
@@ -212,7 +214,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 2. **来源待确认** 引用无法查阅或不能判断是否支持结论时，在对应语句旁标明「来源待确认」，说明影响哪项结论。
 
-3. **详细方案的引用位置** 详细方案引用资料支持某项结论时，检查来源是否标在该结论旁。[引用位置](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:204)
+3. **详细方案的引用位置** 详细方案引用资料支持某项结论时，检查来源是否标在该结论旁。[引用位置](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:200)
 
 4. **篇末来源记录** 引用处标有「来源待确认」时，核对篇末「待确认或待验证事项」是否写明需要核验的具体内容。[来源待确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:80)
 
@@ -266,7 +268,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 需要补充信息、确认事实或由用户决定的，标为「待确认」。
 
-    - 本题要求判断实际实现或运行结果，且现有证据不足时，检查对应结论是否标为「待验证」，并写明需要核实的行为或结果。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42) · [待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:222)
+    - 本题要求判断实际实现或运行结果，且现有证据不足时，检查对应结论是否标为「待验证」，并写明需要核实的行为或结果。[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42) · [待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:218)
 
 15. **事项更新**
 
@@ -276,11 +278,11 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 各处表述一致后，从篇末移除已解决的条目。
 
-    - 只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:230)
+    - 只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:226)
 
 16. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:175)核对参数用途、适用条件、单位和取值依据。
 
-17. **参数设置** 题目问怎样设置时，逐个场景检查初值怎么定、何时调整。[参数取值](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:174)
+17. **参数设置** 题目问怎样设置时，逐个场景检查初值怎么定、何时调整。[参数取值](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:170)
 
 18. **取值待确认**
 
@@ -298,7 +300,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 核对正文是否给出计算结果。
 
-    - 按文中的数值和单位复算。[计算示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:176)
+    - 按文中的数值和单位复算。[计算示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:172)
 
 22. **取值合理性** 题目要求判断取值是否合理时，用项目数据算出可确定的工作量或任务数，结合运行条件解释结果。材料不足时，指出缺少哪项数据、影响哪个判断。
 
@@ -344,7 +346,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 检查链接文字是否写明具体追问。同一处引出多个追问时，检查链接是否在该处下方用 Markdown 列表逐行展示。
 
-7. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:202)检查口述中应提供的详细方案链接。
+7. **详细方案链接** 按[关联口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:198)检查口述中应提供的详细方案链接。
 
 8. **本地链接跳转**
 
@@ -366,13 +368,13 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 按[专题划分与公共说明](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:7)确定核对范围，检查各业务专题是否分别从 `001` 连续编号、有无重号。
 
-    - 发现编号冲突时，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)处理。
+    - 发现编号冲突时，按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:93)处理。
 
-13. **整理初稿与问题清单** 对照最终清单，按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)核实这两类文档的名称、顺序和保留要求。
+13. **整理初稿与问题清单** 对照最终清单，按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:147)核实这两类文档的名称、顺序和保留要求。
 
 14. **文件顺序** 查看本轮各篇答题文档的实际文件名，按文件名开头的三位数字从小到大排序。
 
-15. **主分文档顺序** 按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)核对实际顺序。用户已指定顺序，或已确认拆分方案中的顺序时，按该顺序核对。其余情况下，检查每篇主文档是否排在其直接分文档之前，包括主问题答题文档与展开各阶段的分文档。
+15. **文档顺序** 按[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:93)核对文档顺序。用户已指定或确认顺序时，按该顺序核对。其余情况下，逐对检查上级文档是否排在它直接引出的下级文档之前。
 
 16. **顺序修正**
 
@@ -384,7 +386,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 ### 1.1.6 核对篇末整理结果
 
-本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:250)核对篇末记录，确认记录包含本轮实际整理结果和本地整理时间。本轮只执行复核时，可以没有本轮整理记录。
+本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:246)核对篇末记录，确认记录包含本轮实际整理结果和本地整理时间。本轮只执行复核时，可以没有本轮整理记录。
 
 ## 1.2 执行 AI 自检
 
@@ -398,7 +400,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 5. **异议依据** 逐条核对「异议与分析」中的判断及其依据。文中判定某项要求或结论有误时，检查是否指出具体错误，并给出足以证明该错误的依据。
 
-6. **个人判断** 属于个人判断时，检查是否明确标为「个人观点」。[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:236)
+6. **个人判断** 属于个人判断时，检查是否明确标为「个人观点」。[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:232)
 
 ## 1.3 判断是否需要重新复核
 
@@ -408,7 +410,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 如果还有事项需要确认或验证，检查正文是否写清哪些结论仍待确认或验证，再检查篇末是否写清具体事项及其影响。
 
-   - 本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:413)。
+   - 本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:415)。
 
 ## 1.4 记录复核结果
 
@@ -426,7 +428,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 3. **用户要求检查** 用户要求检查覆盖情况时，也执行本节。
 
-4. **日常复核发现问题** 日常复核答题文档时，如果发现复核规则对某项编写要求存在遗漏、覆盖不全或规定冲突，按本节[发现问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:435)、[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:437)和[跳过事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:439)处理。
+4. **日常复核发现问题** 日常复核答题文档时，如果发现复核规则对某项编写要求存在遗漏、覆盖不全或规定冲突，按本节[发现问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:437)、[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:439)和[跳过事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:441)处理。
 
 5. **覆盖判定** 逐条核对每项编写要求由哪个复核步骤检查。复核步骤直接引用对应条款，且检查内容和适用条件均与该要求一致时，判为已覆盖。[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)
 

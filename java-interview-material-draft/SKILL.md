@@ -24,7 +24,7 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 7. 初稿涉及待确认、待验证或有异议的内容时，在对应位置标明，并在相应章节记录详情。
 
-8. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:111)中的规则确定编号和文件名。无需拆分或重组时同样适用。
+8. 在项目材料目录中新建任何 Markdown 文档前，按[安排文档顺序、编号和文件名](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:89)中的规则确定编号和文件名。无需拆分或重组时同样适用。
 
 ## 1.2 核实材料并整理初稿
 
@@ -60,9 +60,9 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 2. 其他有依据的内容可以继续整理。
 
-3. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:222)记录发现的待确认或待验证事项。
+3. 形成初稿时，按[待确认或待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:218)记录发现的待确认或待验证事项。
 
-4. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:236)记录发现的异议。
+4. 形成初稿时，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:232)记录发现的异议。
 
 5. 整理中发现的问题写入文档的对应章节。
 

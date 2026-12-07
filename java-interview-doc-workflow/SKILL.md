@@ -29,7 +29,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 2. 新增、删除或移动文件后，在本次修改中核对文件变动是否影响题数。跨目录移动时，同时核对原目录和目标目录。
 
-3. 按[目录题数命名规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:77)更新受影响的目录名。目录改名后，同步更新导航和引用，并验证链接能定位到原来的内容。
+3. 按[目录题数命名规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-organization/SKILL.md:75)更新受影响的目录名。目录改名后，同步更新导航和引用，并验证链接能定位到原来的内容。
 
 # 2 专题整理
 
@@ -121,7 +121,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.7 交付《问题清单》
 
-本轮指定答题文档均已完成单篇复核后，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:441)完成检查，向用户提供答题文档、《问题清单》、完成篇数和仍待处理的事项。
+本轮指定答题文档均已完成单篇复核后，按[交付前复核《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:443)完成检查，向用户提供答题文档、《问题清单》、完成篇数和仍待处理的事项。
 
 # 3 日常文档维护
 

@@ -32,7 +32,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 6. 同级模块和专题按功能执行顺序排列。理解后一项需要先掌握前一项时，将前一项排在前面。
 
-7. 讲解整个功能、多个阶段及其交接条件的主问题答题文档放在改造总览，排在各阶段的详细文档之前。
+7. 本题讲解整个功能的改造方案时，将答题文档归入「改造总览」。涉及多个阶段时，讲清各阶段怎样衔接，并将该文档排在分别展开这些阶段的文档之前。
 
 8. 专题内部按主问题、直接追问、更深一层追问的顺序排列。
 
@@ -46,8 +46,6 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 ## 1.3 建立公共说明
 
-- 讲解整个功能的主问题答题文档归入改造总览。
-
 - 专题划分完成后，逐专题检查哪些已确认规则由多个专题共同遵循，按[跨专题公共规则维护](/C:/Users/Administrator/.codex/skills/java-interview-cross-topic-rules/SKILL.md:7)更新公共说明。
 
 ## 1.4 编排专题内的文档编号并核对结果
@@ -58,7 +56,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 2. 每个业务专题内的文档从 `001` 开始连续编号。
 
-3. 《整理初稿》和《问题清单》按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:169)编号。
+3. 《整理初稿》和《问题清单》按[将《整理初稿》和《问题清单》排在答题文档之后](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:147)编号。
 
 4. 新增、删除或移动文档时，只调整受影响专题内的编号。
 
@@ -68,7 +66,7 @@ description: 对指定功能材料目录划分 Java 面试专题，整理公共�
 
 7. 逐个专题核对文档编号，确认编号连续且无重复。
 
-8. 核对文档顺序时，遵循[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:115)中的规则。
+8. 核对文档顺序时，遵循[按阅读顺序分配文档编号](/C:/Users/Administrator/.codex/skills/java-interview-doc-organization/SKILL.md:93)中的规则。
 
 9. 逐一打开受移动或改名影响的链接，确认仍能定位到原先引用的内容。
 

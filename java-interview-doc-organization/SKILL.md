@@ -98,7 +98,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
    7. 在「答题范围」中，[将追问文档链接紧跟在对应考点后](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:18)。
 
-   8. 在「面试口述版本」中，按[面试口述中的追问链接](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:110)的要求，在引出追问的原句旁链接对应文档。
+   8. 在「面试口述版本」中，按[面试口述中的追问链接](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114)的要求，在引出追问的原句旁链接对应文档。
 
    **分文档的面试口述**
 
@@ -190,7 +190,7 @@ description: 按已确定的考点拆分、移动或重组 Java 面试文档，�
 
 ## 1.3 编制并执行拆分与重组方案
 
-1. 拟定拆分方案时，按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:176)的字符数统计口径评估面试口述篇幅。
+1. 拟定拆分方案时，按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:186)的字符数统计口径评估面试口述篇幅。
 
 2. 预计口述超过 300 字符时，对照本题已确认的答题范围检查篇幅。已有追问承接的细节移入对应答题文档，答清本题所需的内容保留在本篇。
 

@@ -17,7 +17,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
 
-涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:211)执行。
+涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
 
 答题文档按已确认的题目、考点和答题范围核对引用的原始材料。已有内容符合要求时保留原文。
 
@@ -29,9 +29,9 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 复核答题文档时，本篇已有本轮整理记录后，按[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)检查本篇及受影响的关联文档。
 
-达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:405)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:411)填写本篇复核记录。
+达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:407)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:413)填写本篇复核记录。
 
-日常修改或单独执行本 Skill 时，先核对答题文档「问题」章节与《问题清单》中本题已确认的内容。按已确认的题干、考点和答题范围修改口述。范围内的表述和引用问题可直接修正。凡需改动已确认的「问题」章节内容，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:162)请用户确认。
+日常修改或单独执行本 Skill 时，先核对答题文档「问题」章节与《问题清单》中本题已确认的内容。按已确认的题干、考点和答题范围修改口述。范围内的表述和引用问题可直接修正。凡需改动已确认的「问题」章节内容，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:166)请用户确认。
 
 保存后重读答题文档，核对「整理结果」和「复核结果」各用一个独占一行的二级标题。
 

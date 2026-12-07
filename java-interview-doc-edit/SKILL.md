@@ -69,7 +69,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 本题需要判断实际实现或运行结果，且现有证据不足时，在对应结论旁标「待验证」，写明需要检查的行为或结果。
 
-   - 编写尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:211)执行。
+   - 编写尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
 
 5. **有异议**
 
@@ -97,7 +97,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.4 问题
 
-- 用户确认问题后，答题文档「问题」章节中的题干、考点、答题范围、入选理由和主问题或追问的归属，均与《问题清单》中该题的对应内容保持一致。需要改动其中任何一项时，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:162)请用户确认，再更新清单并同步到答题文档。
+- 用户确认问题后，答题文档「问题」章节中的题干、考点、答题范围、入选理由和主问题或追问的归属，均与《问题清单》中该题的对应内容保持一致。需要改动其中任何一项时，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:166)请用户确认，再更新清单并同步到答题文档。
 
 - 在“问题”章节下设置三个小节，标题名称分别为“考点”“入选理由”“答题范围”。
 
@@ -263,4 +263,4 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.12 复核结果
 
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:411)填写。
+按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:413)填写。

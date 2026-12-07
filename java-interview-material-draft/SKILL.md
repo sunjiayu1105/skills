@@ -20,7 +20,7 @@ description: 开始整理 Java 面试专题时，核实项目材料和来源，�
 
 5. 开始整理前，核对当前文档已有要求和材料来源。
 
-6. 整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:211)执行。
+6. 整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
 
 7. 初稿涉及待确认、待验证或有异议的内容时，在对应位置标明，并在相应章节记录详情。
 

@@ -91,7 +91,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 1. 按[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)提取候选考点并核对依据，再按[确定拟题或沿用范围](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:10)拟题。
 
-2. 有总述题时，先按[写清答题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:68)拟定主问题、完整口述和对应追问，将三者一并写入《问题清单》。筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:134)请用户确认。
+2. 有考查整体方案的主问题时，先按[写清答题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:68)拟定主问题、完整口述和对应追问，将三者一并写入《问题清单》。筛选完成后，按[写入《问题清单》并完成确认](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:134)请用户确认。
 
 3. 将确认结果写回同一份《问题清单》后，再安排答题文档。
 

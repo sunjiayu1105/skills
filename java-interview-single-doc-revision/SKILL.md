@@ -29,7 +29,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 达到[结束复核](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:399)的条件后，按[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:405)填写本篇复核记录。
 
-单篇整理或复核中发现的问题，记录在对应答题文档中，随后继续本轮整理，无需就记录的问题逐项向用户确认。
+日常修改或单独执行本 Skill 时，先核对答题文档「问题」章节与《问题清单》中本题已确认的内容。按已确认的题干、考点和答题范围修改口述。范围内的表述和引用问题可直接修正。凡需改动已确认的「问题」章节内容，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:162)请用户确认。
 
 保存后重读答题文档，核对「整理结果」和「复核结果」各用一个独占一行的二级标题。
 

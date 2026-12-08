@@ -102,7 +102,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 本题有下级文档时，逐道对照本题与下一级已确认的答题范围。检查本题是否答全了自己的考点，再检查交给下一级的示例和具体步骤是否已在本题提前展开。发现越界时修正对应文档；需要调整两题的范围时，先请用户确认。[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:108)
 
-   - 检查用于说明考点的示例是否放在承接该考点的追问答题文档中。读完示例后，应能说清例子中的哪个条件影响了什么判断或结果。[示例归属](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114) · [追问中的示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:170)
+   - 按本题已确认的答题范围检查示例。示例由下一级追问承接时，核对它是否在对应追问中展开。读完示例后，应能说清哪个条件影响了什么判断或结果。[示例归属](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:114) · [追问中的示例](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:170)
 
    - 发现重复时，先对照两题已确认的答题范围。某篇口述越界的，在该篇修正；两题的范围本身重叠，或移动示例会改变已确认范围的，列出各题需要调整的内容，先请用户确认。
 

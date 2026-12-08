@@ -39,9 +39,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ### 2.2.2 确认本轮文档范围
 
-- 用户尚未明确文档范围时，询问需要整理哪些文档，可指定全部文档、文件名或路径。
-
-- 用户已明确文档范围时，进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:46)。
+专题目录确认后，按[确认整理范围](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:6)处理整个目录，进入[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:44)。
 
 ## 2.3 核实材料并形成初稿
 
@@ -61,7 +59,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 1. 用户提出新增或调整问题时，先将拟议改动写入《问题清单草稿》。执行[与用户确认问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:22)，更新《问题变动》，向用户说明哪些题目和答题文档会受影响。
 
-2. 用户确认问题变动、正式《问题清单》写回后，进入[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:66)。
+2. 用户确认问题变动、正式《问题清单》写回后，进入[按已确认的问题调整答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:64)。
 
 ## 2.5 按已确认的问题调整答题文档
 
@@ -85,4 +83,4 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)中适用于本次修改的条款核对依据、修改并复核。指定多篇文档时，逐篇处理。
 
-单篇复核完成后，交付本次维护的文档。用户提出需要新增的追问时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:60)处理。
+单篇复核完成后，交付本次维护的文档。用户提出需要新增的追问时，按[后续新增或调整问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:58)处理。

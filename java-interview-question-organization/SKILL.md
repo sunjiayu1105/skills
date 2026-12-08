@@ -25,7 +25,7 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 2. 在对话中展示《问题清单草稿》，列出《问题变动》中的逐题差异和受影响的答题文档，请用户确认问题、顺序和变动。
 
-3. 用户提出修改时，先更新草稿，再与上轮清单重新对照，更新《问题变动》。向用户展示更新后的草稿、逐题差异和受影响的答题文档，再次请用户确认。
+3. 用户提出修改时，先更新草稿，再按[对照本轮草稿与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)更新《问题变动》。向用户展示完整草稿、逐题差异和受影响的答题文档，再次请用户确认。
 
 4. 用户确认后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单。
 
@@ -37,7 +37,7 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 1. 根据已确认的《问题变动》，对其中列出的每篇现行答题文档执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)，整理正文并复核全文。
 
-2. 每篇的整理结果或复核结果形成后，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:41)回填到正式《问题清单》的对应条目。上轮结果保留为历史记录，本轮按实际完成的工作登记。
+2. 将本轮的整理结果和复核结果更新到《问题清单》的对应条目。
 
 3. 某篇需要暂停时，记录已完成的步骤和暂停原因，继续处理其他可整理的文档。同一轮恢复时，保留已完成的记录，从尚待整理或复核的条目继续。
 

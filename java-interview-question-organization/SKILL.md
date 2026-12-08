@@ -31,4 +31,6 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 # 5 更新答题文档
 
-用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对清单链接，结束本轮。
+用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对清单链接。
+
+根据已确认的《问题变动》，对其中列出的每篇现行答题文档执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。全部完成后，结束本轮。

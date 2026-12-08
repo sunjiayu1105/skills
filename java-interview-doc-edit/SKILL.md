@@ -13,7 +13,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 3. 动笔前，对照本题和相关追问在《问题清单》中的题目、考点与答题范围，确认本题要回答到哪一步。
 
-4. 按《问题清单》核对本题直接承接哪道题、直接引出哪些追问。有上级文档时，按[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:162)编写口述。有下级文档时，按[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:106)确定本题讲到哪里，以及哪些内容由下一级展开。
+4. 按《问题清单》核对本题直接承接哪道题、直接引出哪些追问。有上级文档时，按[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:164)编写口述。有下级文档时，按[答题范围](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:108)确定本题讲到哪里，以及哪些内容由下一级展开。
 
 5. 在「答题范围」中，写明每个考点讲到哪一步，将追问文档链接紧跟在对应考点后。
 
@@ -29,7 +29,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 2. **标题和编号**
 
-   - 全文只设一个一级标题，使用含编号的完整文件名，省略 `.md`。
+   - 全文只设一个一级标题，使用完整文件名，省略 `.md`。
 
    - 正文从二级标题起，各级标题按 `1`、`1.1`、`1.1.1` 分层编号，同级编号连续。
 
@@ -97,7 +97,9 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.4 问题
 
-- 用户确认问题后，答题文档「问题」章节中的题干、考点、答题范围、入选理由和主问题或追问的归属，均与《问题清单》中该题的对应内容保持一致。需要改动其中任何一项时，先按 [java-interview-question-list 第 4.3 节](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:166)请用户确认，再更新清单并同步到答题文档。
+1. 题干、考点、答题范围、入选理由以及问题之间的直接上下级关系，统一以《问题清单》中已确认的条目为准。答题文档的「问题」章节同步展示该题的信息，方便阅读。两处不一致时，按清单中的已确认内容校正答题文档。
+
+2. 已确认的问题信息需要变更时，先请用户确认。
 
 - 在“问题”章节下设置三个小节，标题名称分别为“考点”“入选理由”“答题范围”。
 
@@ -123,7 +125,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 同一段口述可以引用多份资料。
 
-4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:118)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:126)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)。
+4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:120)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:128)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)。
 
 5. **开头**
 
@@ -133,7 +135,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 用自然、能直接说出口的话表达。
 
-   - 整体方案类主问题围绕题干讲清整体方案，可按讲述顺序自然分段。整体方案讲清后结束口述，已由追问承接的具体做法放到对应追问中展开。
+   - 题干问整体做法时，围绕题干，在已确认的答题范围内讲清本题的考点，可以按讲述顺序分段。某个环节的具体做法已有追问承接时，本题讲到理解整体方案所需的结论，具体做法放到对应追问中展开。
 
    - 追问和独立问题先给出本题结论。开头已经答清时即可收住。
 
@@ -145,7 +147,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 8. **多场景** 同一道题在不同场景下有不同做法时，先说明各自的适用条件，再分别作答。
 
-9. **方案选择** 题干问到“为什么这样选”，或本题的答题范围要求解释选择理由时，讲清选择依据。听者需要了解业务背景才能理解这个选择时，先说明相关前提，再讲原有做法可能遇到什么问题，以及所选方案如何解决它。主问题回答中提到的选择已有追问承接时，在引出它的原句旁链接追问。
+9. **方案选择** 题干问到“为什么这样选”，或本题的答题范围要求解释选择理由时，讲清选择依据。听者需要了解业务背景才能理解这个选择时，先说明相关前提，再讲原有做法可能遇到什么问题，以及所选方案如何解决它。如果《问题清单》已将某项选择理由交给本题的直接追问展开，本题按已确认的答题范围讲到相应结论，并在提到这项选择的句子旁链接到该追问的答题文档。
 
 10. **机制分工** 多个机制共同起作用时，逐一说明每个机制负责哪一步、解决什么问题，以及哪些问题还需其他机制处理。
 
@@ -157,7 +159,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
     - 解释关键配置项的作用和取值理由。
 
-    - 仅供实现参考的细节按[详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:190)展开。
+    - 仅供实现参考的细节按[详细方案](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:192)展开。
 
 12. **承接上一级问题**
 
@@ -213,37 +215,17 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 用户确认后，同步修改规则和正文。
 
-## 1.8 待确认或待验证事项
+## 1.8 关联事项 Skill
 
-1. **待确认或待验证事项**
+- 按[待确认与待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:6)记录相关事项。
 
-   - 每条只记录一件事，写清需要补充的信息、作出的决定或执行的检查，以及它影响的判断。
+- 按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)记录相关异议。
 
-   - 既需确认事实、又需测试效果时，分别记录。
-
-   - 本题要求判断实际实现或运行结果，且缺少判断所需的代码、环境或配置时，写明缺少的材料及其影响的具体判断。
-
-2. **事项更新**
-
-   - 待确认、待验证或有异议的事项有了结论后，先更新正文中的表述、状态和依据，再移除篇末已解决的事项。
-
-   - 部分解决时，保留仍需处理的具体问题。
-
-## 1.9 异议与分析
-
-- 写明有分歧的具体说法、判断依据及其对答案的影响。
-
-- 资料能够证明错误时，指出错在哪里。
-
-- 属于个人判断时，明确标为「个人观点」。
-
-- 事项解决后按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:226)处理。
-
-## 1.10 Skill 执行记录
+## 1.9 Skill 执行记录
 
 按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)维护本篇记录。
 
-## 1.11 整理结果
+## 1.10 整理结果
 
 - 每篇只保留最新一条整理记录。
 
@@ -257,6 +239,6 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 - 仍有事项影响答题时，指出具体影响。
 
-## 1.12 复核结果
+## 1.11 复核结果
 
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:415)填写。
+按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:395)填写。

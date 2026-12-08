@@ -1,0 +1,34 @@
+---
+name: java-interview-question-organization
+description: 整理指定目录的问题，汇总旧答题文档全文，按功能顺序排列问题，确认问题变动后增量更新文档。
+---
+
+# 1 确认整理范围
+
+用户已指定整理目录时，使用该目录。尚未指定目录时，先请用户指定。
+
+用户限定了文档范围时，只整理指定的文档。用户只指定目录时，整理该目录及其子目录中的文档。
+
+# 2 形成整理初稿
+
+按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)，先将本轮范围内的旧答题文档全文汇入《整理初稿》，再依据初稿核实材料。
+
+# 3 梳理考点并拟定问题
+
+从[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)开始，梳理候选考点、考查价值和依据。
+
+取得候选考点、考查价值和依据后，从[确定拟题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:10)开始拟题，形成《问题清单草稿》。
+
+# 4 与用户确认问题清单
+
+1. 按[对照本轮草稿与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)形成《问题变动》。
+
+2. 在对话中展示《问题清单草稿》，列出《问题变动》中的逐题差异和受影响的答题文档，请用户确认问题、顺序和变动。
+
+3. 用户提出修改时，先更新草稿，再与上轮清单重新对照，更新《问题变动》。向用户展示更新后的草稿、逐题差异和受影响的答题文档，再次请用户确认。
+
+4. 用户确认后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单。
+
+# 5 更新答题文档
+
+用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对清单链接，结束本轮。

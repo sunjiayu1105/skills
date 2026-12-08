@@ -133,4 +133,4 @@ description: 从本轮候选考点拟定并筛选面试问题，确定直接上�
 
 # 5 排列《问题清单草稿》中的问题
 
-拟题完成后，按[按功能先后顺序排题](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:21)排好《问题清单草稿》中的所有问题。
+拟题完成后，按[按功能先后顺序排题](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:23)排好《问题清单草稿》中的所有问题。

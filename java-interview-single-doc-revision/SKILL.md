@@ -41,4 +41,4 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 ## 1.4 按清单整理时同步本篇记录
 
-篇末记录形成或变更时，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:45)同步本篇记录。
+篇末记录形成或变更时，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:47)同步本篇记录。

@@ -16,7 +16,9 @@ description: 统一维护 Java 面试《问题清单》的题目、顺序、确�
 
 # 2 按筛选结果更新草稿
 
-修改已有题目时，更新草稿中该题原有的章节。按[合并重复问题](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:104)合并题目后，将仍需考查的要点和对应依据写入合并后的题目章节。例如，“任务中断后从哪里继续？”和“重启后如何确定恢复位置？”合并后，在草稿中只保留一个题目章节。
+修改已有题目时，更新草稿中该题原有的章节。按[合并重复问题](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:104)合并题目后，将仍需考查的要点和对应依据写入合并后的题目章节。
+
+**示例** “任务中断后从哪里继续？”和“重启后如何确定恢复位置？”合并后，在草稿中只保留一个题目章节。
 
 # 3 按功能先后顺序排题
 

@@ -27,11 +27,11 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 3. 用户提出修改时，先更新草稿，再按[对照本轮草稿与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)更新《问题变动》。向用户展示完整草稿、逐题差异和受影响的答题文档，再次请用户确认。
 
-4. 用户确认后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单。
+4. 用户确认后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:33)写回正式清单。
 
 # 5 更新答题文档
 
-用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对清单链接。
+用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:33)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:37)核对清单链接。
 
 # 6 按《问题变动》逐篇整理与复核
 

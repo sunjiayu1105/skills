@@ -73,7 +73,7 @@ description: 组织 Java 面试专题的选题、逐篇整理与交付，并提�
 
 ## 2.7 交付《问题清单》
 
-本轮指定答题文档均已完成单篇复核后，按[核对清单并交付](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:63)完成检查，向用户提供答题文档、《问题清单》、完成篇数和仍待处理的事项。
+本轮指定答题文档均已完成单篇复核后，按[核对清单并交付](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:65)完成检查，向用户提供答题文档、《问题清单》、完成篇数和仍待处理的事项。
 
 # 3 日常文档维护
 

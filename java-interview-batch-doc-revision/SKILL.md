@@ -7,7 +7,7 @@ description: 按已确认的《问题清单》逐篇推进 Java 面试答题文�
 
 ## 1.1 核对清单范围与续做位置
 
-1. 按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对已确认的问题和对应的答题文档链接。
+1. 按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:37)核对已确认的问题和对应的答题文档链接。
 
 2. 用户明确要求整理的其他文档，按指定用途处理。
 
@@ -19,4 +19,4 @@ description: 按已确认的《问题清单》逐篇推进 Java 面试答题文�
 
 1. 从当前题目的清单条目打开答题文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)先整理正文，再复核全文。
 
-2. 每项篇末结果形成后，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:45)回填。遇到暂停时写清进度和原因，再继续处理其他可整理的文档。
+2. 每项篇末结果形成后，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:47)回填。遇到暂停时写清进度和原因，再继续处理其他可整理的文档。

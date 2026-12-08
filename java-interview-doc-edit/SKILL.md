@@ -163,7 +163,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 12. **承接上一级问题**
 
-    - 本题有上级文档时，先从《问题清单》找到上一级回答中引出本题的那句话，明确本题多问了什么。
+    - 本题有上级文档时，按本题已确认的题干和答题范围，明确本题多问了什么。
 
     - 口述开头直接回答本题。需要借用上一级的结论时，用一句话交代，再按本题已确认的考点和答题范围，讲清具体做法、理由或判断条件。
 
@@ -241,4 +241,4 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 ## 1.11 复核结果
 
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:395)填写。
+按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:397)填写。

@@ -9,7 +9,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 1. 按用户要求整理指定文档。用户限定了处理范围时，按该范围整理。
 
-2. 整理和复核本篇文档时，按工作流的[公共说明](/C:/Users/Administrator/.codex/skills/java-interview-doc-workflow/SKILL.md:8)执行。
+2. 整理和复核本篇文档时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)在本篇文档中登记实际执行的每次 Skill 调用。
 
 ## 1.2 按文档用途整理正文
 

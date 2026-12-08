@@ -33,22 +33,12 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 用户确认问题清单并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:31)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对清单链接。
 
-# 6 按问题清单逐篇整理与复核
+# 6 按《问题变动》逐篇整理与复核
 
-## 6.1 核对清单范围与续做位置
+1. 根据已确认的《问题变动》，对其中列出的每篇现行答题文档执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)，整理正文并复核全文。
 
-1. 按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:35)核对已确认的问题和对应的答题文档链接。
+2. 每篇的整理结果或复核结果形成后，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:41)回填到正式《问题清单》的对应条目。上轮结果保留为历史记录，本轮按实际完成的工作登记。
 
-2. 用户明确要求整理的其他文档，按指定用途处理。
+3. 某篇需要暂停时，记录已完成的步骤和暂停原因，继续处理其他可整理的文档。同一轮恢复时，保留已完成的记录，从尚待整理或复核的条目继续。
 
-3. 按本轮变动开始逐篇处理时，读取已确认的《问题变动》，为其中列出的每篇现行答题文档重新整理正文并复核全文。以上轮结果为历史记录，以本轮实际完成的工作登记结果。
-
-4. 同一轮分批处理或暂停后继续时，保留清单中已完成的记录，从尚待整理或复核的条目继续。
-
-## 6.2 按清单逐篇处理答题文档
-
-1. 从当前题目的清单条目打开答题文档，按[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)先整理正文，再复核全文。
-
-2. 每项篇末结果形成后，按[回填整理与复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:41)回填。遇到暂停时写清进度和原因，再继续处理其他可整理的文档。
-
-本轮涉及的文档全部处理完成后，结束本轮。
+《问题变动》中列出的现行答题文档全部完成整理与复核后，结束本轮。

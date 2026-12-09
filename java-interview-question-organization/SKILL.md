@@ -17,7 +17,9 @@ description: 整理指定目录的面试问题，核实材料并按功能顺序�
 
 1. 从[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)开始，从《整理初稿》中提取候选考点，说明每个考点的考查价值和依据。
 
-2. 取得候选考点后，从[确定拟题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:10)开始拟题，按功能顺序排列题目，形成《问题变动》。已有正式《问题清单》时，以上轮已确认的清单为底稿，拟定本轮变动。首次整理时，根据本轮目录的材料拟题。
+2. 已有正式《问题清单》时，以上轮已确认的清单为底稿。首次整理时，以《整理初稿》中已核实的材料为依据。
+
+3. 根据候选考点、考查价值和依据，按[确定拟题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:10)拟定本轮问题，按功能顺序排列题目，形成《问题变动》。
 
 # 3 与用户确认《问题变动》
 
@@ -27,13 +29,13 @@ description: 整理指定目录的面试问题，核实材料并按功能顺序�
 
 # 4 执行已确认的变动
 
-## 4.1 写回正式清单，逐项记录执行结果
+从写回第一项变动开始，每处理完一处，就在《问题变动》对应条目的「执行结果」中记录实际处理时间、处理位置和结果，并核对记录与刚完成的操作是否一致。
+
+## 4.1 写回正式清单
 
 用户确认《问题变动》后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:38)逐项写回正式清单。
 
-从写回第一项变动开始，每处理完一处，就在《问题变动》对应条目的「执行结果」中记录实际处理时间、处理位置和结果，并核对记录与刚完成的操作是否一致。
-
-## 4.2 更新答题文档，核对题目与答案
+## 4.2 更新并核对答题文档，确认拟删除的文件
 
 1. 正式清单写回后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新受影响的答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:48)核对清单链接。
 

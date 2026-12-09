@@ -5,7 +5,7 @@ description: 整理指定目录的问题，汇总应纳入的文档全文，按�
 
 # 1 确认整理范围
 
-用户已指定整理目录时，使用该目录。尚未指定目录时，先请用户指定。
+用户已指定整理目录时，使用该目录。尚未指定目录时，先请用户指定。确定目录后，先[读取或创建专题 README](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:6)。本轮涉及专题全局规则变动时，按[更新专题全局规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:12)处理。
 
 每轮整理以指定文件夹为单位。已有正式《问题清单》时，以上轮已确认的清单为本轮底稿。
 

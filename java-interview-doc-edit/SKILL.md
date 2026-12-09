@@ -29,21 +29,21 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 2. **标题和编号**
 
-   - 全文只设一个一级标题，使用完整文件名，省略 `.md`。
+   - 全文只设一个一级标题，按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:239) 确定标题文字。
 
-   - 正文从二级标题起，各级标题按 `1`、`1.1`、`1.1.1` 分层编号，同级编号连续。
+   - 正文各级标题沿用同一条款规定的编号。
 
    - 标题应概括本节内容。
 
    - 标题与正文之间留一空行。
 
-   - 需要列序号的条目使用 Markdown 有序列表，从 `1.` 开始。
+   - 按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29) 编排正文列表和嵌套列表。
 
 ### 1.2.1 标注来源和状态
 
 1. **链接文字**
 
-   - 引用资料时，先写做法或结论，再附上链接。
+   - 引用资料时，先写做法或结论，再附上链接。答题文档涉及多个文档链接时，按[多个文档链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:243) 排版。
 
    - 每个链接都在可点击的文字中先写目标内容的类型，再写具体主题。
 
@@ -69,7 +69,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 本题需要判断实际实现或运行结果，且现有证据不足时，在对应结论旁标「待验证」，写明需要检查的行为或结果。
 
-   - 编写尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
+   - 编写尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:209)执行。
 
 5. **有异议**
 
@@ -101,7 +101,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 2. 已确认的问题信息需要变更时，先请用户确认。
 
-- 在“问题”章节下设置三个小节，标题名称分别为“考点”“入选理由”“答题范围”。
+3. 在答题文档的“问题”章节中，凡[《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:10)要求同步的信息，每项都用该项名称作为独立的 Markdown 小标题，对应内容另起一段写在标题下方。直接上级或直接下级为空时，在对应标题下写“无”。
 
 ## 1.5 面试口述版本
 

@@ -7,7 +7,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 ## 1.1 确定本次整理范围
 
-1. 按用户要求整理指定文档。用户限定了处理范围时，按该范围整理。
+1. 按用户要求整理指定文档。用户限定了处理范围时，按该范围整理。确定所属专题后，先[读取或创建专题 README](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:6)。修改涉及专题全局规则时，按[更新专题全局规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:12)处理。
 
 2. 整理和复核本篇文档时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)在本篇文档中登记实际执行的每次 Skill 调用。
 
@@ -19,7 +19,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
 
-涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
+涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:209)执行。
 
 答题文档按已确认的题目、考点和答题范围核对引用的原始材料。已有内容符合要求时保留原文。
 

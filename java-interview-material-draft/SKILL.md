@@ -30,7 +30,7 @@ description: 汇总指定目录内应纳入的文档全文，依据《整理初�
 
 5. 开始整理前，核对初稿中已有的要求和材料来源。
 
-6. 整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:205)执行。
+6. 整理尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:209)执行。
 
 ## 1.2 核实材料并整理初稿
 

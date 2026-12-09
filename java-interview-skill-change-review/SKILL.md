@@ -6,7 +6,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 ## 1.1 确定检查范围
 
-1. 修改任意一个 `java-interview-*` Skill 后，提交前从 `java-interview-doc-workflow` 开始检查。
+1. 提交前，以本次新增或修改的每个 `java-interview-*` Skill 为检查起点。本次删除了 Skill 时，根据删除前的版本找出与它直接相互关联的 Skill，包括它引用的和引用它的。将其中仍保留的 Skill 加入检查起点，并检查当前文件中是否还有指向已删除 Skill 的引用。
 
 2. 用户指定检查某个工作流及其引用时，从用户指定的工作流开始检查。
 

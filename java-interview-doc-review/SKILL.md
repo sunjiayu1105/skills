@@ -362,13 +362,13 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 12. **顺序修正**
 
-    - 编号与已确认顺序不一致时，按正式清单修正文件名和一级标题，并同步清单及文档间的引用。
+    - 编号与正式《问题清单》已确认的顺序不一致时，按[按清单顺序给文件编号并更新引用](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:18)修正本次复核涉及的文档及受影响的引用。
 
     - 逐项打开受影响的链接，核对题目和目标文档。
 
 ### 1.1.6 核对篇末整理结果
 
-本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:228)核对篇末记录，确认记录包含本轮实际整理结果和本地整理时间。本轮只执行复核时，可以没有本轮整理记录。
+本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:228)核对篇末记录，确认记录包含本轮实际整理结果和本地整理时间。本轮只执行复核时，可以没有本轮整理记录。本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，检查「整理结果」是否写明原因。
 
 ## 1.2 执行 AI 自检
 

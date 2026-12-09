@@ -21,13 +21,11 @@ description: 整理指定目录的问题，汇总应纳入的文档全文，按�
 
 # 4 与用户确认《问题变动》
 
-1. 按[对照本轮拟题与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)形成《问题变动》。
+1. 向用户展示拟题阶段形成的《问题变动》，说明逐题差异、拟定顺序和受影响的答题文档，请用户确认本轮变动。
 
-2. 向用户展示《问题变动》，说明逐题差异、拟定顺序和受影响的答题文档，请用户确认本轮变动。
+2. 用户提出调整时，按调整后的拟题结果重新[对照本轮拟题与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)，更新《问题变动》中所有受本次调整影响的内容，再将更新后的《问题变动》交给用户确认。
 
-3. 用户提出调整时，直接更新《问题变动》中对应的条目及受影响的题目、顺序和上下级关系，再将更新后的《问题变动》交给用户确认。
-
-4. 用户确认《问题变动》后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:38)写回正式清单。每写回一项变动，随即按[逐项记录变动执行结果](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:32)更新对应条目。
+3. 用户确认《问题变动》后，按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:38)写回正式清单。每写回一项变动，随即按[逐项记录变动执行结果](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:30)更新对应条目。
 
 # 5 逐项记录变动执行结果
 

@@ -5,9 +5,9 @@ description: 整理并复核单篇 Java 面试文档，按《主问题清单》�
 
 # 1 单篇整理、复核与追问
 
-## 1.1 确定本次整理范围
+## 1.1 整理单篇文档
 
-1. 按用户要求整理指定文档。用户限定了处理范围时，按该范围整理。
+1. 每次整理一篇文档。用户限定了处理范围时，按该范围整理。
 
 2. 整理和复核本篇文档时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)在本篇文档中登记实际执行的每次 Skill 调用。
 

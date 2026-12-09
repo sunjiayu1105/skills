@@ -3,17 +3,17 @@ name: java-interview-question-organization
 description: 整理指定目录的考点，逐题编写并复核答题文档，根据面试口述递归整理直接下级问题，直到覆盖本轮全部考点。
 ---
 
-# 1 确定整理目录，准备《整理初稿》
+# 1 确定整理目录，核实《内容汇总》
 
 1. 每轮整理一个指定目录。用户已指定目录时，直接使用该目录。尚未指定时，请用户指定。
 
 2. 确定目录后，先[读取或创建专题 README](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:6)。本轮涉及专题全局规则变动时，按[更新专题全局规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:12)处理。
 
-3. 按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)确定本轮收集范围，将应纳入的源文档全文汇入《整理初稿》，再依据初稿核实材料。
+3. 读取本专题已有的《内容汇总》，对照项目约束、引用的原始材料和对应版本的技术资料核实其中的说法。在汇总的对应内容旁记录核实结论和依据。资料不足时标明待核实事项及其影响。
 
 # 2 整理本轮考点
 
-从《整理初稿》中提取考点，核对每项考点的考查价值和材料依据，列出本轮要考查的考点。[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)
+从已核实的《内容汇总》中提取考点，核对每项考点的考查价值和材料依据，列出本轮要考查的考点。[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)
 
 # 3 拟定主问题并写入《主问题清单》
 

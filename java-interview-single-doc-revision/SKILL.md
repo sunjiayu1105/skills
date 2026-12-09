@@ -23,7 +23,7 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 答题文档按已确认的题目和考点核对引用的原始材料。已有内容符合要求时保留原文。
 
-答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:230)写入本篇本轮的整理记录。
+答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:216)写入本篇本轮的整理记录。
 
 ## 1.3 复核本篇并填写复核记录
 

@@ -11,19 +11,9 @@ description: 整理和复核一篇 Java 面试文档，按本篇用途核对依�
 
 2. 整理和复核本篇文档时，按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)在本篇文档中登记实际执行的每次 Skill 调用。
 
-## 1.2 根据题干整理正文
+## 1.2 整理正文
 
-以当前题干为依据整理答题文档。主问题和追问都围绕各自的题干组织口述，答清题干问到的内容，并覆盖本题已确认的考点。
-
-整理追问时，结合直接上级的口述，明确当前题干需要进一步解释什么。
-
-每次修改 Java 面试材料时，拟修改的内容须符合[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)中适用于本次修改的要求。
-
-涉及尚未实现的方案时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:209)执行。
-
-答题文档按已确认的题目和考点核对引用的原始材料。已有内容符合要求时保留原文。
-
-答题文档按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:216)写入本篇本轮的整理记录。
+按[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)整理本篇并记录整理结果，再进入复核。
 
 ## 1.3 复核本篇并填写复核记录
 

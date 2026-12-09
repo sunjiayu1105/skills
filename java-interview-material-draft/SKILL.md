@@ -38,7 +38,7 @@ description: 汇总指定目录内应纳入的文档全文，依据《整理初�
 
 3. 修正涉及变更用户已确认的要求时，先说明哪项要求需要调整、建议怎样调整以及依据是什么，待用户同意后再修改该项要求。
 
-4. 核实材料时发现尚未确定的事项，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:42)标注状态。
+4. 核实材料时发现尚未确定的事项，按[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:40)标注状态。
 
 5. 正文应在现有依据能够支持的范围内给出结论。
 

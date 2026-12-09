@@ -17,7 +17,7 @@ description: 整理指定目录的考点，逐题编写并复核答题文档，�
 
 # 3 拟定主问题并写入《主问题清单》
 
-调用拟题 Skill，直接执行[拟定主问题并写入《主问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:124)。本轮后续整理、复核和进度回写均以这份清单为准。调用其他 Skill 时，跳过《问题清单》《问题变动》的维护和问题变动确认步骤。
+调用拟题 Skill，直接执行[拟定主问题并写入《主问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:6)。本轮后续整理、复核和进度回写均以这份清单为准。调用其他 Skill 时，跳过《问题清单》《问题变动》的维护和问题变动确认步骤。
 
 # 4 按《主问题清单》逐题整理与复核
 

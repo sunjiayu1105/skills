@@ -35,9 +35,11 @@ description: 整理指定目录的问题，汇总应纳入的文档全文，按�
 
 # 6 更新答题文档
 
-用户确认《问题变动》并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:38)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:44)核对清单链接。
+用户确认《问题变动》并按[按确认结果更新《问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:38)写回正式清单后，按[按问题变动安排答题文档](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:6)更新答题文档，再按[维护答题文档链接](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:48)核对清单链接。
 
 ## 6.1 核对清单与答题文档
+
+确认本轮目录中有《整理初稿》《问题清单》和《问题变动》。按[按清单顺序给文件编号并更新引用](/C:/Users/Administrator/.codex/skills/java-interview-answer-doc-update/SKILL.md:18)核对每篇现行答题文档的编号，以及三份过程文档的编号和排列顺序。
 
 从正式《问题清单》逐题打开答题链接，确认每道题都能找到对应的答题文档。再列出目录中的实际文件，逐篇核对答题文档，确认每篇现行答案都对应清单中的一道题。发现漏题、缺文档、错链或同题多份时，对照已确认的《问题变动》核实并处理。清单条目与现行答题文档一一对应后，再开始逐篇整理与复核。
 

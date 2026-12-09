@@ -20,7 +20,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 2. 逐份检查完成后，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:25)检查本次变更涉及的复核要求。
 
-3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:33)处理。
+3. 两项检查都完成后，汇总发现的问题，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:43)处理。
 
 ## 1.3 核对复核规则
 
@@ -29,6 +29,16 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 - 需要复核的要求应能找到对应步骤。
 
 - 发现遗漏、覆盖不全或标准冲突时，列出具体条款和修改建议。
+
+- 提交前，若本次修改涉及[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)、该细则引用的内容，或[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)，逐条检查整份编写细则。被引用的内容发生变化时，一并检查其中适用于文档编写的要求。
+
+- 用户要求检查单篇复核规则是否覆盖面试文档编写细则时，逐条核对每项编写要求由哪个复核步骤检查。
+
+- 逐项找出检查该编写要求的复核步骤。复核步骤直接链接到对应条款，且检查内容和适用条件均与编写要求一致时，该项通过。
+
+- 全部通过时，用一句话报告结果。发现遗漏、覆盖不全或冲突时，列出编写要求、对应的复核步骤和具体差异。缺少复核步骤时，写明哪项要求尚无对应检查。
+
+- 需要修改规则时，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:43)处理。用户要求跳过某项时，继续下一项。结束时汇总已修正、已跳过和仍待处理的事项。
 
 ## 1.4 逐项确认
 
@@ -42,7 +52,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 5. 复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。
 
-6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:49)报告检查结果。
+6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:59)报告检查结果。
 
 7. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 

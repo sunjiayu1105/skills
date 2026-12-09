@@ -20,6 +20,8 @@ description: 起草或修改 java-interview-* Skill 的规则时，用这份规�
 
 4. 同一要求由负责这件事的 Skill 统一维护。其他 Skill 用到这项要求时，直接链接到对应条款。
 
+5. `java-interview-doc-review` 只维护单篇 Java 面试文档的复核规则。其他复核要求由负责相应工作的 Skill 维护，写在实际执行该项检查的流程位置。
+
 ## 1.3 组织章节与整理重复条款
 
 1. 把同一类事项放在同一节，让章节标题概括该节条款共同处理的事情。
@@ -113,3 +115,11 @@ description: 起草或修改 java-interview-* Skill 的规则时，用这份规�
 3. 在对话中展示准备写入的完整文本，请用户确认。
 
 4. 用户确认后，把确认的文本原样写到对应位置。
+
+# 2 已确认规则
+
+起草、修改或复核 `java-interview-*` Skill 时，遵循以下规则。
+
+1. 用户只要求复核一篇 Java 面试文档时，直接调用 `java-interview-doc-review`，执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。
+
+2. 用户要求整理并复核一篇 Java 面试文档时，调用 `java-interview-single-doc-revision`，执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。

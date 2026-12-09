@@ -9,15 +9,13 @@ description: 整理指定目录的面试问题，核实材料并按功能顺序�
 
 2. 确定目录后，先[读取或创建专题 README](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:6)。本轮涉及专题全局规则变动时，按[更新专题全局规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:12)处理。
 
-3. 收集材料时，逐份查看答题文档以外的文件，弄清每份文件的用途、哪些内容需要保留，以及哪些文档还在引用它。
-
-4. 按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)，将本轮应纳入的文档全文汇入《整理初稿》，再依据初稿核实材料。
+3. 按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)确定本轮收集范围，将应纳入的源文档全文汇入《整理初稿》，再依据初稿核实材料。
 
 # 2 拟定问题，形成《问题变动》
 
 1. 从[确定考点挖掘范围](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)开始，从《整理初稿》中提取候选考点，说明每个考点的考查价值和依据。
 
-2. 已有正式《问题清单》时，以上轮已确认的清单为底稿。首次整理时，以《整理初稿》中已核实的材料为依据。
+2. 以《整理初稿》中已核实的材料为本轮拟题依据。需要核对旧题时，按[对照本轮拟题与上轮问题清单](/C:/Users/Administrator/.codex/skills/java-interview-question-change-comparison/SKILL.md:6)确定底稿。已有上轮已确认的《问题清单》时使用该清单，缺少清单但已有答题文档时，从文档的「问题」章节核对旧题。
 
 3. 根据候选考点、考查价值和依据，按[确定拟题范围](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:10)拟定本轮问题，按功能顺序排列题目，形成《问题变动》。
 
@@ -49,7 +47,7 @@ description: 整理指定目录的面试问题，核实材料并按功能顺序�
 
 # 6 按已确认的范围删除文件并核对引用
 
-1. 用户确认后，逐份核对需要保留的内容已写入哪份现行文档，补齐遗漏并修正受影响的引用，再删除用户明确同意删除的文件。
+1. 按用户对每份文件的答复处理。用户同意删除的，先核对需要保留的内容已写入哪份现行文档，补齐遗漏并修正受影响的引用，再删除该文件。用户明确要求保留的，保留原件，并在对应条目的「执行结果」中记录这一决定。用户尚未答复的，保留原件，交付时列为待确认删除的文件。
 
 2. 删除后，重新列出目录中的文件。从每篇现行答题文档查回清单中的题目，再从该题打开对应答案。逐一打开本次修改过的链接，核对目标文件和引用内容。
 
@@ -61,6 +59,6 @@ description: 整理指定目录的面试问题，核实材料并按功能顺序�
 
 # 8 核对执行记录，交付《问题变动》
 
-1. 逐项核对《问题变动》的「执行结果」。已处理的部分应有实际处理时间和结果。整项尚未处理时，该字段留空。
+1. 逐项核对《问题变动》的「执行结果」。对已处理的部分，按[记录实际处理时间、处理位置和结果](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:28)的要求，核对记录是否完整、是否与实际操作一致。整项尚未处理时，该字段留空。
 
 2. 向用户交付《问题变动》的文档链接。全部处理完毕时，说明本轮已完成。仍有待办时，列出已完成的部分、待续事项和原因。还有文件等待用户确认删除时，列出具体文件。

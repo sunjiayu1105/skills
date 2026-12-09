@@ -1,6 +1,6 @@
 ---
 name: java-interview-question-organization
-description: 整理指定目录的问题，汇总旧答题文档全文，按功能顺序排列问题，确认问题变动后增量更新文档。
+description: 整理指定目录的问题，汇总应纳入的文档全文，按功能顺序排列问题，确认问题变动后增量更新答题文档。
 ---
 
 # 1 确认整理范围
@@ -11,7 +11,7 @@ description: 整理指定目录的问题，汇总旧答题文档全文，按功�
 
 # 2 形成整理初稿
 
-按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)，先将本轮范围内的旧答题文档全文汇入《整理初稿》，再依据初稿核实材料。
+按[核实材料并形成初稿](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:7)将本轮应纳入的文档全文汇入《整理初稿》，再依据初稿核实材料。
 
 # 3 梳理考点并拟定问题
 

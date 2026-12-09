@@ -19,7 +19,7 @@ description: 整理指定目录的考点，逐题编写并复核答题文档，�
 
 # 4 按《主问题清单》逐题整理与复核
 
-1. 按清单顺序处理主问题。对当前题执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。「面试口述版本」只保留一段，用这一段答清题干并覆盖本题全部已确认考点。复核发现漏答时，补齐口述并重新复核。
+1. 按清单顺序处理主问题。对当前题执行[单篇整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision/SKILL.md:6)。
 
 2. 根据复核后的这段口述，确定哪些内容需要进一步展开，将它们拟成对应的直接下级问题，在下级问题的答案中展开。在答题文档中写明直接上下级关系。已有题目和已复核的答案能够承接时，复用对应文档。
 

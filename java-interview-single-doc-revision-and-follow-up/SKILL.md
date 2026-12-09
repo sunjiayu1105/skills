@@ -1,6 +1,6 @@
 ---
 name: java-interview-single-doc-revision-and-follow-up
-description: 整理并复核单篇 Java 面试文档，从复核后的口述确定直接追问。
+description: 整理并复核单篇 Java 面试文档，根据复核后的口述递归整理各层直接追问。
 ---
 
 # 1 单篇整理、复核与追问
@@ -17,6 +17,10 @@ description: 整理并复核单篇 Java 面试文档，从复核后的口述确�
 
 执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。
 
-## 1.4 复核后确定直接追问
+## 1.4 复核后递归整理直接追问
 
-复核完成后调用 [java-interview-direct-follow-up](/C:/Users/Administrator/.codex/skills/java-interview-direct-follow-up/SKILL.md:6)。有直接追问时，按[关联直接追问的答题文档](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:234)处理。
+本题复核完成后，调用 [java-interview-direct-follow-up](/C:/Users/Administrator/.codex/skills/java-interview-direct-follow-up/SKILL.md:6) 确定直接追问。
+
+有直接追问时，依次把每道追问作为当前题，从[单篇整理、复核与追问](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)重新开始。每道追问复核后，继续按同一规则处理它的直接追问。
+
+当前题没有直接追问时结束该分支，返回上一级处理下一道追问。起始题及其各层追问全部处理完毕后，本次整理结束。

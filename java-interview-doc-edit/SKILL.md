@@ -230,7 +230,3 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 ## 1.10 复核结果
 
 按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:397)填写。
-
-## 1.11 关联直接追问的答题文档
-
-已有题目及其已复核的答案能够承接直接追问时，复用对应文档。在当前题和追问的答题文档中写明直接上下级关系。

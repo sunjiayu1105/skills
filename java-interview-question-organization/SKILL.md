@@ -7,9 +7,7 @@ description: 整理指定目录的考点，逐题编写并复核答题文档，�
 
 1. 每轮整理一个指定目录。用户已指定目录时，直接使用该目录。尚未指定时，请用户指定。
 
-2. 确定目录后，先[读取或创建专题 README](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:6)。本轮涉及专题全局规则变动时，按[更新专题全局规则](/C:/Users/Administrator/.codex/skills/java-interview-topic-readme/SKILL.md:12)处理。
-
-3. 将本专题已有的《内容汇总》交给 java-interview-material-draft，直接执行[核实已有《内容汇总》](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:85)。
+2. 调用 [java-interview-material-draft](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:6) 核实本专题已有的《内容汇总》。
 
 # 2 整理本轮考点
 

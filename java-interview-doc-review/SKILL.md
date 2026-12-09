@@ -46,7 +46,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 8. **汇总结论** 逐项核对汇总结论是否与对应文档的最新结论一致。
 
-9. **问题清单条目** 按[核对清单并交付](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:64)检查。
+9. **问题清单条目** 按[从目录逐份核对文件](/C:/Users/Administrator/.codex/skills/java-interview-question-organization/SKILL.md:48)检查。
 
 10. **整体方案** 对整体方案题，检查答题范围是否用本题的具体内容写清关键环节及其配合方式。
 
@@ -424,4 +424,6 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 # 3 交付前复核《问题清单》
 
-按[核对清单并交付](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:64)执行。
+1. 逐题阅读清单条目，检查初次接触项目的人能否看懂。涉及业务流程时，检查各环节做什么、怎样进入下一环节是否写清楚。
+
+2. 检查每道题的答题范围是否另起一行，并以「答题范围」开头。

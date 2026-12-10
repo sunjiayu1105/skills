@@ -3,7 +3,7 @@ name: java-interview-dispute-analysis
 description: 记录 Java 面试材料中的异议与分析。
 ---
 
-# 1 异议与分析
+# 1 在《内容汇总》中维护异议与分析
 
 - 写明有分歧的具体说法、判断依据及其对答案的影响。
 
@@ -11,4 +11,4 @@ description: 记录 Java 面试材料中的异议与分析。
 
 - 属于个人判断时，明确标为「个人观点」。
 
-- 事项解决后按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:16)处理。
+- 事项解决后，更新《内容汇总》中的判断和依据，再更新答题文档中的状态标识和链接。

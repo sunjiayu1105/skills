@@ -7,7 +7,7 @@ description: 按专题依次核实材料、挖掘问题、拟定问题，直到�
 
 1. 每轮处理一个专题目录。用户尚未指定目录时，先请用户指定，再[核实《内容汇总》](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:6)。用户已指定时，直接核实。
 
-2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:47)。
+2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:37)。
 
 3. 根据《问题变动清单》处理问题文档。新增问题时，新建文档；移出问题时，删除对应文档；修改问题时，修改对应文档。新增和修改的问题，执行单篇文档整理与复核。
 

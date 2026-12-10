@@ -7,7 +7,7 @@ description: 按专题依次核实材料、挖掘考点、拟定主问题，递�
 
 1. 每轮处理一个专题目录。用户尚未指定目录时，先请用户指定，再[核实《内容汇总》](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:6)。用户已指定时，直接核实。
 
-2. 根据已核实的汇总[挖掘本轮考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)，再按这些考点[拟定主问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-drafting/SKILL.md:6)。
+2. 根据已核实的汇总[挖掘本轮考点](/C:/Users/Administrator/.codex/skills/java-interview-topic-selection/SKILL.md:8)，再按这些考点[拟定主问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-main-question-drafting-and-comparison/SKILL.md:6)。
 
 3. 依清单顺序，对当前主问题执行[单篇整理、复核与追问](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)。
 

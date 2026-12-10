@@ -209,11 +209,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 - 按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)在《内容汇总》中记录相关异议。
 
-## 1.8 Skill 执行记录
-
-按[记录 Skill 执行情况](/C:/Users/Administrator/.codex/skills/java-interview-skill-log/SKILL.md:6)维护本篇记录。
-
-## 1.9 整理结果
+## 1.8 整理结果
 
 - 每篇只保留最新一条整理记录。
 
@@ -226,7 +222,3 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 - 本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，在「整理结果」中写明原因。
 
 - 仍有事项影响答题时，指出具体影响。
-
-## 1.10 复核结果
-
-按复核 Skill 中的[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:397)填写。

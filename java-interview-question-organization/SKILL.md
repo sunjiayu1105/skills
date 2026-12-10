@@ -11,6 +11,6 @@ description: 按专题依次核实材料、挖掘考点、拟定主问题，递�
 
 3. 依清单顺序，对当前主问题执行[单篇整理、复核与追问](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)。
 
-4. 一道主问题及其各层追问全部完成后，立即[回写主问题处理结果](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:54)，再处理下一道主问题。处理中断时，按同一规则回写当前进度后结束本轮。
+4. 依清单顺序完成全部主问题及其各层追问后，在《主问题清单》中统一记录本轮最终处理结果及实际完成时间。处理中断时，先记录实际中断时间、已完成的步骤，以及停在哪道题、哪一步，再结束本轮。
 
 5. 全部主问题完成后，[交付《主问题清单》](/C:/Users/Administrator/.codex/skills/java-interview-question-list/SKILL.md:58)。

@@ -19,7 +19,7 @@ description: 整理并复核单篇 Java 面试文档，根据复核后的口述�
 
 ## 1.4 复核后递归整理直接追问
 
-本题复核完成后，调用 [java-interview-direct-follow-up](/C:/Users/Administrator/.codex/skills/java-interview-direct-follow-up/SKILL.md:6) 确定直接追问。
+本题复核完成后，读完当前题已复核的口述，找出还需要进一步解释的内容，将这些内容拟成直接追问，交由对应追问展开。口述已答清且没有需要展开的内容时，本题没有直接追问。
 
 有直接追问时，在当前答题文档中新增该追问的章节，写明追问题干和口述，再把每道追问作为当前题，从[单篇整理、复核与追问](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)重新开始。每道追问复核后，继续在当前文档中处理它的直接追问。
 

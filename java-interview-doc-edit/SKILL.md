@@ -13,7 +13,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 3. 对照题干和已有追问，确定本题需要讲清哪些内容。
 
-4. 核对本题直接承接哪道题、已引出哪些追问。有上级文档时，按[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:164)编写口述。有下级文档时，[按题目类型编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:106)，确定哪些内容由下一级展开。
+4. 核对本题直接承接哪道题、已引出哪些追问。有上级文档时，按[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:160)编写口述。有下级文档时，[按题目类型编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:102)，确定哪些内容由下一级展开。
 
 5. 查阅本篇的「已确认规则」。
 
@@ -25,11 +25,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
 1. **章节顺序** 根据本题需要选用章节，按以下顺序排列：说明 → 问题 → 面试口述版本 → 已确认规则 → Skill 执行记录 → 整理结果 → 复核结果。
 
-2. **标题和编号**
-
-   - 全文只设一个一级标题，按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:239) 确定标题文字。
-
-   - 正文各级标题沿用同一条款规定的编号。
+2. **标题和列表格式**
 
    - 标题应概括本节内容。
 
@@ -129,7 +125,7 @@ description: 新增或修改 Java 面试答题文档时，编排题干、口述�
 
    - 同一段口述可以引用多份资料。
 
-4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:124)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:132)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:40)。
+4. **内容状态** 在对应做法或结论处标明适用状态，让读者看清哪些是「我自行确认」的，哪些仍「待确认」「待验证」或「有异议」。[参考来源](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:120)和[内容状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:128)的具体标注方式见[标注来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:36)。
 
 5. **开头**
 

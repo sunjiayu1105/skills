@@ -9,7 +9,7 @@ description: 按专题依次核实材料、挖掘问题、拟定问题，直到�
 
 2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:37)。
 
-3. 每个专题只维护一份 `问题整理结果.md`，所有问题的整理结果都写入该文档。根据《问题变动清单》在文档内新增、移出或修改对应问题的内容，并对新增和修改的内容进行整理与复核。
+3. 每个专题只维护一份 `问题整理结果.md`，所有问题的整理结果都写入该文档。根据《问题变动清单》在文档内新增、移出或修改对应问题的内容。新增和修改的内容，执行[单篇文档整理与复核](/C:/Users/Administrator/.codex/skills/java-interview-single-doc-revision-and-follow-up/SKILL.md:6)。
 
 4. 依清单顺序完成全部问题后，在《问题变动清单》中记录本轮最终处理结果、实际完成时间和“已完成”。处理中断时，在清单中记录实际中断时间、已完成的步骤和停在哪道题的哪一步，再结束本轮。
 

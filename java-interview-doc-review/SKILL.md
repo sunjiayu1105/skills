@@ -308,7 +308,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 2. **章节编排**
 
-   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对四项内容的顺序和记录位置；有直接追问时，检查追问题干是否作为所属问题的下一级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
+   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对题干标题及「面试口述版本」「整理结果」「复核结果」的顺序和记录位置；有直接追问时，检查追问题干是否作为所属问题的下一级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
 
    - 检查标题编号。按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29) 核对正文列表与嵌套列表的格式和编号。
 
@@ -332,7 +332,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 6. **问题条目**
 
-   - 使用正式《问题清单》时，按[问题信息的小标题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:24)核对各项内容。核对标题名称时忽略章节编号。
+   - 使用正式《问题清单》时，按[题干标题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)核对题干。核对标题名称时忽略章节编号。
 
    - 使用正式《问题清单》时，打开本题已确认的条目，逐项比对题干、问题内容、入选理由和直接上下级关系。答题文档有遗漏或与清单不一致时，按清单校正。若清单条目本身需要变更，先请用户确认。
 

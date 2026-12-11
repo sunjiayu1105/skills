@@ -1,6 +1,6 @@
 ---
-name: java-interview-doc-edit
-description: 新增或修改单篇 Java 面试答题文档时，整理题干、答案、追问和整理记录。
+name: java-interview-question-doc-organization
+description: 整理单篇 Java 面试问题文档中的题干、答案、追问和整理结果。
 ---
 
 # 1 单篇问题文档整理

@@ -8,11 +8,11 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 1. 提交前，以本次新增或修改的每个 `java-interview-*` Skill 为检查起点。本次删除了 Skill 时，根据删除前的版本找出与它直接相互关联的 Skill，包括它引用的和引用它的。将其中仍保留的 Skill 加入检查起点，并检查当前文件中是否还有指向已删除 Skill 的引用。
 
-2. 用户指定检查某个工作流及其引用时，从用户指定的工作流开始检查。
+2. 用户指定检查某个 Skill 时，以用户指定的 Skill 为检查起点。
 
-3. 从检查起点沿引用逐层查找，直到所有直接或间接引用的 Skill 都已纳入检查范围。
+3. 对每个检查起点，同时查找它引用的 Skill 和引用它的 Skill。对新找到的每个 Skill 重复这两个方向的查找，直到没有新的 Skill 加入检查范围。
 
-4. 同一次检查中，每个 Skill 只检查一次。
+4. 同一 Skill 只加入一次。多个起点重叠或出现循环引用时，每个 Skill 仍只检查一次。
 
 ## 1.2 按编写规范逐份检查
 
@@ -30,7 +30,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 - 发现遗漏、覆盖不全或标准冲突时，列出具体条款和修改建议。
 
-- 提交前，若本次修改涉及[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:6)、该细则引用的内容，或[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)，逐条检查整份编写细则。被引用的内容发生变化时，一并检查其中适用于文档编写的要求。
+- 提交前，若本次修改涉及[面试文档编写细则](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:6)、该细则引用的内容，或[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:7)，逐条检查整份编写细则。被引用的内容发生变化时，一并检查其中适用于文档编写的要求。
 
 - 用户要求检查单篇复核规则是否覆盖面试文档编写细则时，逐条核对每项编写要求由哪个复核步骤检查。
 

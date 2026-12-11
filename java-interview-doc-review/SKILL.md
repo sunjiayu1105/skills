@@ -40,7 +40,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 修改影响专题《内容汇总》时，核对拟同步的完整表述是否逐条经用户确认，并检查汇总与对应问题是否同步。变更已确认内容时，同时核对是否向用户说明了变更及影响。
 
-   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[《内容汇总》关联内容同步](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:76)
+   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[《内容汇总》关联内容同步](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:75)
 
 7. **汇总范围** 对照应汇总的文档清单检查有无遗漏。
 
@@ -198,12 +198,6 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 需要修改已确认的问题时，请用户确认并更新《问题清单》，再同步修改受影响的答题文档。
 
-27. **答案字符数**
-
-    - 按[字符数](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:66)复算当前答案内容，核对「答案内容字符数：N」的数值、位置和前后空行。
-
-    - 复核中改动了答案小标题或正文时，按修改后的内容重新统计并更新该说明。
-
 28. **答案分段** 按《问题清单》整理时，检查每道问题的答案是否只有一段。其他整理任务按[分段](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:60)检查。
 
 ### 1.1.4 核实技术结论、参数和来源
@@ -308,7 +302,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 2. **章节编排**
 
-   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对题干标题、「答案」、追问及答案的顺序，以及全部追问之后的「整理结果」和「复核结果」；有追问时，检查所有追问题干是否作为主问题下面的同级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
+   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对题干标题、「答案」、追问及答案的顺序，以及全部追问之后的「整理结果」和「复核结果」；有追问时，检查主问题及其所有层级的追问题干是否都直接写在主问题下面，并使用统一的同级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
 
    - 检查标题编号。按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29) 核对正文列表与嵌套列表的格式和编号。
 
@@ -368,7 +362,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 ### 1.1.6 核对整理结果
 
-本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:76)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，检查「整理结果」是否写明原因。
+本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:75)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，检查「整理结果」是否写明原因。
 
 ## 1.2 执行 AI 自检
 

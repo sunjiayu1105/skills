@@ -50,7 +50,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 10. **按题型检查口述** 对照[按题目类型编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:44)逐项检查本题所属类型应讲清的内容。
 
-11. **追问边界** 检查本题是否答清题干、覆盖已确认的问题内容，再检查由直接追问展开的细节是否放到了对应文档。
+11. **追问边界** 检查本题是否答清题干、覆盖已确认的问题内容，再检查由追问展开的细节是否放到了对应文档。
 
 12. **授权范围** 对照修改前后的内容，逐项核实本次要求和授权范围。
 
@@ -98,11 +98,11 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 先只看题干和口述，检查题干问到的事情是否都已回答。再逐项对照已确认的问题内容，找出直接回答每一项的句子。只提到名称的，补清本题要求的判断、理由或条件，讲到已确认的深度。
 
-   - 本题有上级文档时，检查本题是否答清了追问多问的内容，重复的背景只保留理解本题所需的部分。[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:40)
+   - 有追问时，检查每个追问是否答清相对主问题新增的内容，重复的背景只保留理解该追问所需的部分。[承接上一级问题](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:40)
 
-   - 对照本题与直接追问的题干和问题内容，检查本题是否答全，交给下一级的示例和步骤是否由对应追问展开。[按题目类型编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:44)
+   - 对照主问题与各追问的题干和问题内容，检查主问题是否答全，交给追问的示例和步骤是否由对应追问展开。[按题目类型编写口述](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:44)
 
-   - 对照本题已确认的考查内容，按[由下一级追问承接的示例和具体操作步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:36)核对示例是否在对应题目中展开。
+   - 对照本题已确认的考查内容，按[由追问承接的示例和具体操作步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:36)核对示例是否在对应题目中展开。
 
    - 追问中使用示例时，按[用例子讲清哪个条件影响了什么判断或结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:74)检查示例是否讲清了条件及其影响。
 
@@ -190,7 +190,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
     - 检查题干是否覆盖已确认的考查内容。
 
-25. **跨题归属** 同一机制涉及多道题时，逐篇对照已确认的考查内容。若某个细节由下一级追问承接，检查上一级是否只讲了答清本题所需的结论，以及下一级是否讲清了该细节。
+25. **跨题归属** 同一机制涉及多道题时，逐篇对照已确认的考查内容。若某个细节由追问承接，检查主问题是否只讲了答清本题所需的结论，以及对应追问是否讲清了该细节。
 
 26. **题目调整**
 
@@ -308,7 +308,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 2. **章节编排**
 
-   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对题干标题、「答案」、追问及答案的顺序，以及全部追问之后的「整理结果」和「复核结果」；有直接追问时，检查追问题干是否作为所属问题的下一级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
+   - 按文档用途检查章节取舍和顺序。复核 `问题整理结果.md` 时，逐题核对题干标题、「答案」、追问及答案的顺序，以及全部追问之后的「整理结果」和「复核结果」；有追问时，检查所有追问题干是否作为主问题下面的同级标题。[章节顺序](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:20)
 
    - 检查标题编号。按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29) 核对正文列表与嵌套列表的格式和编号。
 

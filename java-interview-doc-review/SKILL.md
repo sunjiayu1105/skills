@@ -40,7 +40,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
    - 修改影响专题《内容汇总》时，核对拟同步的完整表述是否逐条经用户确认，并检查汇总与对应问题是否同步。变更已确认内容时，同时核对是否向用户说明了变更及影响。
 
-   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[《内容汇总》关联内容同步](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:92)
+   - 用户确认了具体替换文本时，核对文档措辞是否与确认文本一致。[《内容汇总》关联内容同步](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:76)
 
 7. **汇总范围** 对照应汇总的文档清单检查有无遗漏。
 
@@ -368,7 +368,7 @@ description: 复核单篇 Java 面试答题文档、汇总或清单时，检查�
 
 ### 1.1.6 核对整理结果
 
-本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:106)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，检查「整理结果」是否写明原因。
+本轮对本篇执行过 `java-interview-doc-edit` 时，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-doc-edit/SKILL.md:84)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。本轮已执行 `java-interview-doc-edit`，但尚未整理正文时，检查「整理结果」是否写明原因。
 
 ## 1.2 执行 AI 自检
 

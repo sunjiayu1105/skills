@@ -9,9 +9,9 @@ description: 按专题依次核实材料、挖掘问题、拟定问题，直到�
 
 1. 每轮处理一个专题目录。用户尚未指定目录时，先请用户指定，再[核实《内容汇总》](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:6)。用户已指定时，直接核实。
 
-2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:37)。
+2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:37)。将《问题变动清单》中的题干变动交付用户确认。用户确认后，先将确认的变动同步到《问题清单》，再按确认的变动进入问题文档整理。
 
-3. 每个专题只维护一份 `问题整理结果.md`，所有问题的整理结果都写入该文档。按《问题变动清单》处理文档中的新增、移出或修改内容。新增和修改的内容，执行[单篇问题文档整理](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:6)。整理完成后，再按需要执行[单篇问题文档复核](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:6)。
+3. 每个专题只维护一份 `问题整理结果.md`，所有问题的整理结果都写入该文档。按《问题变动清单》处理文档中的新增、移出或修改内容。新增和修改的内容，执行[单篇问题文档整理](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:6)。整理完成后，对本轮新增和修改的问题及其追问执行[单篇问题文档复核](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:6)。
 
 4. 按功能逻辑执行顺序排列问题。每道问题内部的追问，也按功能逻辑执行顺序排列。
 

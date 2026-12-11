@@ -15,7 +15,7 @@ description: 按专题依次核实材料、挖掘问题、拟定问题，直到�
 
 4. 按功能逻辑执行顺序排列问题。每道问题内部的追问，也按功能逻辑执行顺序排列。
 
-5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-question-editing-rules/SKILL.md:6)执行。
+5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-material-common-rules/SKILL.md:6)执行。
 
 6. 依清单顺序完成全部问题后，在《问题变动清单》中记录本轮最终处理结果、实际完成时间和“已完成”。处理中断时，在清单中记录实际中断时间、已完成的步骤和停在哪道题的哪一步，再结束本轮。
 

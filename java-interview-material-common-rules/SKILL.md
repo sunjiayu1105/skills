@@ -1,6 +1,6 @@
 ---
-name: java-interview-question-editing-rules
-description: 维护 Java 面试问题组织和日常修改问题文档共同遵守的规则。
+name: java-interview-material-common-rules
+description: 维护 Java 面试材料时共同遵守的公共规则。
 ---
 
 # 1 内容汇总关联同步

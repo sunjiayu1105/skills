@@ -15,7 +15,7 @@ description: 新增或修改单篇 Java 面试答题文档时，整理题干、�
 
 4. 编写或修订正文时，遵循[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)。
 
-5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-question-editing-rules/SKILL.md:6)执行。
+5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-material-common-rules/SKILL.md:6)执行。
 
 ## 1.2 文档章节和排版
 

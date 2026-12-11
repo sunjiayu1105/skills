@@ -38,7 +38,7 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 - 全部通过时，用一句话报告结果。发现遗漏、覆盖不全或冲突时，列出编写要求、对应的复核步骤和具体差异。缺少复核步骤时，写明哪项要求尚无对应检查。
 
-- 需要修改规则时，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:43)处理。用户要求跳过某项时，继续下一项。结束时汇总已修正、已跳过和仍待处理的事项。
+- 需要修改规则时，按[逐项确认](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:43)处理。
 
 ## 1.4 逐项确认
 
@@ -52,10 +52,14 @@ description: 检查 Java 面试工作流及其引用的 Skill，按编写规范�
 
 5. 复查通过后，在报告结果的同一条回复中，按上述格式请用户确认下一项。
 
-6. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:59)报告检查结果。
+6. 用户要求跳过当前项时，将该项记为已跳过，继续下一项。
 
-7. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
+7. 全部处理完毕后，按[在对话中报告检查结果](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:61)报告检查结果。
+
+8. 用户对当前项提出调整意见时，先展示调整后的完整文本，再请用户确认当前项。
 
 ## 1.5 在对话中报告检查结果
 
 - 在对话中说明已调用 `java-interview-skill-change-review`、检查了哪些内容以及检查结果。
+
+- 汇总本轮已修正、已跳过和仍待处理的事项。

@@ -11,7 +11,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 2. 根据当前题干，从本专题已核实的《内容汇总》中找出相关材料、成立条件和依据，确定本题需要回答的内容。
 
-3. 按[待确认和待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:22)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。
+3. 按[待确认和待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:22)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。整理初稿时，发现本题的待确认或待验证事项已有结论，按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:16)处理。
 
 4. 编写或修订正文时，遵循[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)。
 

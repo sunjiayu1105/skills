@@ -5,6 +5,20 @@ description: 按专题依次核实材料、挖掘问题、拟定问题，直到�
 
 # 1 整理专题问题
 
+## 1.1 问题整理的关联内容同步
+
+修改问题文档时，如果修改内容会影响专题《内容汇总》中的已确认规则、项目事实、问题依据或其他关联内容：
+
+1. 先逐条展示拟同步的完整表述。
+
+2. 用户逐条确认后，再同步修改《内容汇总》和问题文档。
+
+3. 已确认内容需要变更时，先说明变更内容及影响，确认后执行同步修改。
+
+
+
+## 1.2 整理专题问题
+
 1. 每轮处理一个专题目录。用户尚未指定目录时，先请用户指定，再[核实《内容汇总》](/C:/Users/Administrator/.codex/skills/java-interview-material-draft/SKILL.md:6)。用户已指定时，直接核实。
 
 2. 根据已核实的汇总[挖掘本轮问题](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:8)，再按这些问题[拟定问题并记录本轮变动](/C:/Users/Administrator/.codex/skills/java-interview-question-selection-and-comparison/SKILL.md:37)。

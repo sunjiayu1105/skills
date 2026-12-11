@@ -1,5 +1,5 @@
 ---
-name: java-interview-single-doc-revision-and-follow-up
+name: java-interview-single-doc-revision-and-review
 description: 整理并复核单篇 Java 面试文档。
 ---
 
@@ -16,3 +16,4 @@ description: 整理并复核单篇 Java 面试文档。
 ## 1.3 复核本篇
 
 执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-doc-review/SKILL.md:7)。本篇文档复核通过后，本次整理结束。
+

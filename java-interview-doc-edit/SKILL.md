@@ -79,7 +79,7 @@ description: 新增或修改单篇 Java 面试答题文档时，整理题干、�
 
 2. 用户逐条确认后，再同步修改《内容汇总》和问题文档。已确认内容需要变更时，先说明变更内容及影响，确认后执行同步修改。
 
-3. 按[待确认与待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:6)记录相关事项，按[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)记录相关异议。
+3. 按[待确认和待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:22)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)处理相关事项。
 
 ## 1.5 整理结果
 

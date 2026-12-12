@@ -7,11 +7,11 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 ## 1.1 整理入口
 
-1. 整理本次指定的问题。新增问题时，先在 `问题整理结果.md` 中新增该问题的章节，再整理问题内容。已有问题直接定位到对应章节后整理。
+1. 整理《问题整理结果》中的问题时，已有问题在对应章节中整理，新增问题先创建章节再整理。用户指定整理一篇独立答题文档时，直接在该文档中整理。
 
 2. 根据当前题干，从本专题已核实的《内容汇总》中找出相关材料、成立条件和依据，确定本题需要回答的内容。
 
-3. 按[待确认和待验证事项](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:22)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。整理初稿时，发现本题的待确认或待验证事项已有结论，按[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:16)处理。
+3. 按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。
 
 4. 编写或修订正文时，遵循[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)。
 
@@ -29,7 +29,15 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 5. 标题应概括本节内容，标题与正文之间留一空行，正文列表按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29)编排。
 
-6. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:247)的规则写在文档的「说明」中。
+6. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:249)的规则写在文档的「说明」中。
+
+### 1.2.1 排序与编号
+
+1. 在《问题整理结果》中，按功能逻辑的执行顺序排列各道问题。
+
+2. 每道问题内部的追问也按功能逻辑的执行顺序排列。
+
+3. 排序完成后，在《问题整理结果》中按最终顺序更新问题和追问的编号。
 
 ## 1.3 答案
 
@@ -69,7 +77,9 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 2. 第一次提到项目术语时，说明它在当前场景中的具体含义。关键做法需要理由才能理解时，就地说明该做法解决的问题。
 
-3. 示例必须说明哪个条件影响了什么判断或结果。计划、建议、估算、实际实现和已验证效果要使用准确措辞区分。
+3. 使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:167)编写。
+
+4. 计划、建议、估算、实际实现和已验证效果要使用准确措辞区分。
 ## 1.4 整理结果
 
 1. 每个问题及其全部追问完成整理后，只保留一份最新的「整理结果」，并将其放在全部追问之后。

@@ -100,7 +100,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 有追问时，按[总述与追问](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:44)检查每个追问是否答清由它承接的内容。
 
-   - 单独读每个追问的答案，按[独立作答](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)检查重复的背景是否为理解该追问所必需，删去多余的部分。
+   - 单独读每个追问的答案，按[独立作答](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:80)检查重复的背景是否为理解该追问所必需，删去多余的部分。
 
    - 对照主问题与各追问的题干和问题内容，检查主问题是否答全，交给追问的示例和步骤是否由对应追问展开。[按题目类型编写答案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:58)
 
@@ -130,13 +130,13 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 4. **多场景作答** 同一道题在不同场景下有不同做法时，检查答案是否先说明各自的适用条件，再分别讲清具体做法。[多场景](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:66)
 
-5. **独立作答** 按[独立作答](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:80)逐题检查主问题和各追问。只读该题答案时，读者应能理解结论所需的前提、做法和理由。
+5. **独立作答** 按[独立作答](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:78)逐题检查主问题和各追问。只读该题答案时，读者应能理解结论所需的前提、做法和理由。
 
    主问题和追问讲到同一事项时，核对两处说法在相同条件下是否一致。追问采用不同的前提时，核对答案是否说明这个前提怎样影响结论。
 
 6. **精简答案** 逐段试读。精简答案时，保留原意和听者理解答案所需的信息。
 
-7. **核心实现** 核心问题内容涉及实现时，保留讲清它所需的关键代码、配置、注释或设置理由。[实现细节](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:76)
+7. **核心实现** 核心问题内容涉及实现时，保留讲清它所需的关键代码、配置、注释或设置理由。[实现细节](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:74)
 
 8. **重复解释** 前后段解释重复时，合并共同部分，保留各自的条件和限制。
 
@@ -344,7 +344,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 ### 1.1.6 核对整理结果
 
-本轮完成本题及其全部追问的整理后，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:91)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。
+本轮完成本题及其全部追问的整理后，按[整理结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:89)核对整理记录。对 `问题整理结果.md`，逐题核对本次处理的问题及其全部追问，确认只保留一份位于全部追问之后的「整理结果」，并检查是否写明实际整理时间、修改内容或保留原文的核对依据，以及仍影响本题的待确认事项。本轮只执行复核时，可以没有本轮整理记录。
 
 ## 1.2 执行 AI 自检
 

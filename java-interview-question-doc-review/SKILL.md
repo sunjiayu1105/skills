@@ -116,7 +116,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 发现重复时，先对照两题已确认的考查内容。某篇答案越界的，在该篇修正；两题的范围本身重叠，或移动示例会改变已确认范围的，列出各题需要调整的内容，先请用户确认。
 
-   - 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各项问题内容，并覆盖已确认的场景和深度。
+   - 从第一次听到本项目的面试官角度，检查候选人能否直接回答题目，按自然顺序讲清各项问题内容，并覆盖已确认的场景和深度。站在高级 Java 开发岗位面试官的角度，检查答案能否体现候选人的技术理解、分析过程、独立判断和方案取舍能力。
 
    - 写复核结果前，只看题干和答案，从头读一遍。
 
@@ -138,7 +138,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    主问题和追问讲到同一事项时，核对两处说法在相同条件下是否一致。追问采用不同的前提时，核对答案是否说明这个前提怎样影响结论。
 
-6. **精简答案** 逐段试读。精简答案时，保留原意和听者理解答案所需的信息。
+6. **精简答案** 逐段试读。精简答案时，保留原意和听者理解答案所需的信息。对照[回答深度](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:366)检查。发现答案只给出结论、罗列技术名词或描述最终做法，却缺少必要的分析过程时，补充缺失内容后重新复核。
 
 7. **代码与配置**
 
@@ -172,15 +172,15 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 14. **选择理由**
 
-    - 对照题干和考查内容，本题需要解释方案选择时，检查答案是否讲清选择依据。
+    - 对照[方案选择依据](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:368)检查具体场景、原方案的问题、成因和影响，以及所选方案如何解决问题。[主要备选方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:370)之间的差异影响选择时，核对各自的适用条件和选择理由。
 
-    - 听者需要业务背景才能理解选择依据时，检查答案是否先交代相关前提，再讲清原有做法可能遇到什么问题，以及所选方案怎样解决这个问题。
+    - 听者需要业务背景才能理解选择依据时，检查答案是否先交代相关前提，再讲清原有做法可能遇到什么问题，以及所选方案怎样解决这个问题。对照[从业务背景推导技术方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:376)逐步核对条件、原因和推理是否齐全。
 
     - 本题回答中提到的选择由追问展开时，打开引出该追问的原句旁的链接，核对目标文档是否回答了“为什么这样选”。[方案选择](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:78)
 
 15. **机制边界** 对机制，检查它保护哪些操作、保护在何处结束。
 
-16. **机制分工** 同一回答涉及多个机制时，逐个核对答案是否讲清该机制具体做什么、解决哪个问题，以及哪些问题仍需由其他机制解决。[机制分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)
+16. **机制分工** 同一回答涉及多个机制时，逐个核对答案是否讲清该机制具体做什么、解决哪个问题，以及哪些问题仍需由其他机制解决。[机制分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)对照[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:372)检查每项措施的实现机制及相互配合方式。
 
 17. **故障后果** 对故障，从异常发生后留下的实际状态出发，检查后续流程会怎样判断、采取什么动作，是否足以推出所述后果。
 

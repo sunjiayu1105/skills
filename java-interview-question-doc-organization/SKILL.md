@@ -53,7 +53,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 5. 本题引出追问时，在引出它的句子后链接同一答题文档中的对应追问章节，链接文字写明具体追问。
 
-6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:257)编排。
+6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:261)编排。
 
 ### 1.3.2 按题型组织内容
 
@@ -75,11 +75,8 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 1. 答案应包含理解答案所需的前提、做法和理由，使读者只看答案就能理解答案。
 
-2. 第一次提到项目术语时，说明它在当前场景中的具体含义。关键做法需要理由才能理解时，就地说明该做法解决的问题。
+2. 计划、建议、估算、实际实现和已验证效果要使用准确措辞区分。
 
-3. 使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:165)编写。
-
-4. 计划、建议、估算、实际实现和已验证效果要使用准确措辞区分。
 ## 1.4 整理结果
 
 1. 每个问题及其全部追问完成整理后，只保留一份最新的「整理结果」，并将其放在全部追问之后。

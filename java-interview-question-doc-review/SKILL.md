@@ -110,9 +110,9 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 对照本题已确认的考查内容，按[由追问承接的示例和具体操作步骤](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:60)核对示例是否在对应题目中展开。
 
-   - 主问题或追问使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:246)检查读者能否根据示例中给出的信息理解本段要解释的内容。
+   - 主问题或追问使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:256)检查读者能否根据示例中给出的信息理解本段要解释的内容。
 
-   - 示例用于说明某个条件的影响时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:258)检查读者能否从示例中看出具体条件，以及它怎样影响判断或结果。
+   - 示例用于说明某个条件的影响时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:268)检查读者能否从示例中看出具体条件，以及它怎样影响判断或结果。
 
    - 发现重复时，先对照两题已确认的考查内容。某篇答案越界的，在该篇修正；两题的范围本身重叠，或移动示例会改变已确认范围的，列出各题需要调整的内容，先请用户确认。
 
@@ -138,11 +138,11 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    主问题和追问讲到同一事项时，核对两处说法在相同条件下是否一致。追问采用不同的前提时，核对答案是否说明这个前提怎样影响结论。
 
-6. **精简答案** 逐段试读。精简答案时，保留原意和听者理解答案所需的信息。对照[回答深度](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:366)检查。发现答案只给出结论、罗列技术名词或描述最终做法，却缺少必要的分析过程时，补充缺失内容后重新复核。
+6. **精简答案** 逐段试读。精简答案时，保留原意和听者理解答案所需的信息。对照[回答深度](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:376)检查。发现答案只给出结论、罗列技术名词或描述最终做法，却缺少必要的分析过程时，补充缺失内容后重新复核。
 
 7. **代码与配置**
 
-   - 涉及具体实现时，按[代码与配置](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:260)检查对应正文段落后是否给出了必要的代码或配置。
+   - 涉及具体实现时，按[代码与配置](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:270)检查对应正文段落后是否给出了必要的代码或配置。
 
    - 使用代码时，检查注释是否说明关键步骤的作用。
 
@@ -168,21 +168,21 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     **示例** 首次启动批次时，只有状态更新命中一行的实例，才在同一事务里保存扫描范围并创建任务。该实例确认事务提交成功后，再派发任务。
 
-13. **阶段交接** 本题涉及多个阶段时，检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:154)
+13. **阶段交接** 本题涉及多个阶段时，检查前一步留下的消息、任务或状态由谁在何时使用，以及这次交接解决什么问题。[流程说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:164)
 
 14. **选择理由**
 
-    - 对照[方案选择依据](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:368)检查具体场景、原方案的问题、成因和影响，以及所选方案如何解决问题。[主要备选方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:370)之间的差异影响选择时，核对各自的适用条件和选择理由。
+    - 对照[方案选择依据](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:378)检查具体场景、原方案的问题、成因和影响，以及所选方案如何解决问题。[主要备选方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:380)之间的差异影响选择时，核对各自的适用条件和选择理由。
 
-    - 听者需要业务背景才能理解选择依据时，检查答案是否先交代相关前提，再讲清原有做法可能遇到什么问题，以及所选方案怎样解决这个问题。对照[从业务背景推导技术方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:376)逐步核对条件、原因和推理是否齐全。
+    - 听者需要业务背景才能理解选择依据时，检查答案是否先交代相关前提，再讲清原有做法可能遇到什么问题，以及所选方案怎样解决这个问题。对照[从业务背景推导技术方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:386)逐步核对条件、原因和推理是否齐全。
 
     - 本题回答中提到的选择由追问展开时，打开引出该追问的原句旁的链接，核对目标文档是否回答了“为什么这样选”。[方案选择](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:78)
 
-    - 说明所选方案或做法时，检查答案是否讲清采用该方案带来的主要收益和代价。[方案影响](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:212)
+    - 说明所选方案或做法时，检查答案是否讲清采用该方案带来的主要收益和代价。[方案影响](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:222)
 
 15. **机制边界** 对机制，检查它保护哪些操作、保护在何处结束。
 
-16. **机制分工** 同一回答涉及多个机制时，逐个核对答案是否讲清该机制具体做什么、解决哪个问题，以及哪些问题仍需由其他机制解决。[机制分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)对照[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:372)检查每项措施的实现机制及相互配合方式。
+16. **机制分工** 同一回答涉及多个机制时，逐个核对答案是否讲清该机制具体做什么、解决哪个问题，以及哪些问题仍需由其他机制解决。[机制分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)对照[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:382)检查每项措施的实现机制及相互配合方式。
 
 17. **故障后果** 对故障，从异常发生后留下的实际状态出发，检查后续流程会怎样判断、采取什么动作，是否足以推出所述后果。
 
@@ -214,15 +214,15 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 2. **来源待确认** 引用无法查阅或不能判断是否支持结论时，在对应语句旁标明「来源待确认」，说明影响哪项结论。
 
-3. **来源待确认** 引用处标有「来源待确认」时，核对《内容汇总》是否写明需要核验的具体内容，并检查答题文档是否链接到对应事项。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)
+3. **来源待确认** 引用处标有「来源待确认」时，核对《内容汇总》是否写明需要核验的具体内容，并检查答题文档是否链接到对应事项。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)
 
 4. **验证材料不足**
 
-   - 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:302)检查正文和《内容汇总》的对应事项，删除仅因方案尚未实现而添加的验证说明。
+   - 复核方案类问题时，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:312)检查正文和《内容汇总》的对应事项，删除仅因方案尚未实现而添加的验证说明。
 
    - 题目要求判断实际实现或运行结果时，核对结论是否有代码、配置或运行记录支持。
 
-   - 证据不足时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)说明缺少的依据和受影响的结论。
+   - 证据不足时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)说明缺少的依据和受影响的结论。
 
    - 复核记录只写实际执行的检查及其结果。
 
@@ -238,11 +238,11 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 逐句核对来源链接是否紧跟在它支持的句子后。
 
-   - 同一段引用多份资料时，逐个打开链接，核对原文是否支持对应句子。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)
+   - 同一段引用多份资料时，逐个打开链接，核对原文是否支持对应句子。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)
 
 7. **就地标注**
 
-   - 按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)逐一检查五种标签是否使用「」和普通字重，标签后是否留一个半角空格。
+   - 按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)逐一检查五种标签是否使用「」和普通字重，标签后是否留一个半角空格。
 
    - 核对标签是否位于对应内容的开头。
 
@@ -250,7 +250,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 8. **状态标识** 待确认、待验证和有异议的内容，要与《内容汇总》对应事项及链接一致。
 
-9. **待核实事项的影响** 待确认或待验证事项影响正文结论时，检查对应段落是否写清受影响的判断，并链接到《内容汇总》中具体的待确认或待验证事项。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:286)
+9. **待核实事项的影响** 待确认或待验证事项影响正文结论时，检查对应段落是否写清受影响的判断，并链接到《内容汇总》中具体的待确认或待验证事项。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356) · [项目事实与验证情况](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:296)
 
 10. **分歧及影响**
 
@@ -266,7 +266,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     - 需要补充信息、确认事实或由用户决定的，标为「待确认」。
 
-    - 本题要求判断实际实现或运行结果，且现有证据不足时，检查对应结论是否标为「待验证」，并链接到汇总中写明待核实行为或结果的条目。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346) · [事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)
+    - 本题要求判断实际实现或运行结果，且现有证据不足时，检查对应结论是否标为「待验证」，并链接到汇总中写明待核实行为或结果的条目。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356) · [事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)
 
 14. **事项更新**
 
@@ -278,9 +278,9 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     - 只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:16)
 
-15. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:268)核对参数用途、适用条件、单位和取值依据。
+15. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:278)核对参数用途、适用条件、单位和取值依据。
 
-16. **参数设置** 题目问怎样设置时，逐个场景检查初值怎么定、何时调整。[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:268)
+16. **参数设置** 题目问怎样设置时，逐个场景检查初值怎么定、何时调整。[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:278)
 
 17. **取值待确认**
 
@@ -298,13 +298,13 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     - 核对正文是否给出计算结果。
 
-    - 按文中的数值和单位复算。[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:268)
+    - 按文中的数值和单位复算。[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:278)
 
 21. **取值合理性** 题目要求判断取值是否合理时，用项目数据算出可确定的工作量或任务数，结合运行条件解释结果。材料不足时，指出缺少哪项数据、影响哪个判断。
 
 ### 1.1.5 核对文档结构、编号和关联引用
 
-1. **链接文字** 逐一核对链接，检查可点击的文字是否先写目标内容的类型，再写具体主题，并与实际指向的文档或章节一致。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340)检查全文各处并列的文档链接或章节链接。
+1. **链接文字** 逐一核对链接，检查可点击的文字是否先写目标内容的类型，再写具体主题，并与实际指向的文档或章节一致。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:350)检查全文各处并列的文档链接或章节链接。
 
 2. **章节编排**
 
@@ -312,23 +312,23 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 检查标题编号。按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:120) 核对正文列表与嵌套列表的格式和编号。
 
-3. **一级标题** 检查一级标题的编号是否从 `1` 开始，并按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:330)核对同级编号是否连续。
+3. **一级标题** 检查一级标题的编号是否从 `1` 开始，并按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340)核对同级编号是否连续。
 
 4. **标题层级与格式**
 
    - 检查子标题是否归在对应的上级标题下。
 
-   - 按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:330) 检查二级及以下标题的层级和同级编号。
+   - 按[标题与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340) 检查二级及以下标题的层级和同级编号。
 
    - 检查各级标题能否概括对应内容。
 
-   - 检查标题与正文之间是否留一空行。[标题与正文之间留一空行](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:334)
+   - 检查标题与正文之间是否留一空行。[标题与正文之间留一空行](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:344)
 
 5. **技术栈说明**
 
    - 核对篇首「说明」中的技术栈版本。
 
-   - 核对正文中对应内容的来源链接。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)
+   - 核对正文中对应内容的来源链接。[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)
 
 6. **问题条目**
 
@@ -338,11 +338,11 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 打开答案中引出追问的原句旁的链接，检查链接是否指向当前答题文档中回答该追问的章节。
 
-   - 检查链接文字是否写明具体追问。同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340)检查该处下方的追问链接。
+   - 检查链接文字是否写明具体追问。同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:350)检查该处下方的追问链接。
 
 8. **本地链接跳转**
 
-   - 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:318)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。
+   - 按[本地行号链接](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:328)核对文字、路径和目标起始行，并在 Codex 阅读器中逐一点击。
 
    - 未实际点击时，在复核结果中注明跳转效果待验证。
 

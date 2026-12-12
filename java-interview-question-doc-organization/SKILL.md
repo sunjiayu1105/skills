@@ -53,7 +53,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 ### 1.3.1 总述与追问
 
-1. 每道问题先根据题干写一段答案，开头直接给出本题结论并讲清整体结论。
+1. 每道问题先根据题干给出答案，开头直接给出本题结论并讲清整体结论。答案按照内容的逻辑层次自然分段。
 
 2. 需要进一步展开的方案、步骤、条件或理由，作为该问题下的追问。
 
@@ -63,7 +63,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 5. 本题引出追问时，在引出它的句子后链接同一答题文档中的对应追问章节，链接文字写明具体追问。
 
-6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340)编排。
+6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:350)编排。
 
 ### 1.3.2 按题型组织内容
 
@@ -75,17 +75,17 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 4. 多场景问题先说明各自的适用条件，再分别作答。
 
-5. 说明影响选择的项目条件，按[方案选择依据](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:368)解释选择理由。
+5. 说明影响选择的项目条件，按[方案选择依据](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:378)解释选择理由。
 
 6. 机制或恢复问题说明机制如何起作用、依赖的条件，或根据什么状态判断恢复位置以及后续动作。
 
-7. 多个机制共同起作用时，按[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:372)说明各自负责的步骤和仍需其他机制处理的边界。
+7. 多个机制共同起作用时，按[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:382)说明各自负责的步骤和仍需其他机制处理的边界。
 
 8. 题目明确询问如何验证时，写清验证方法和判定标准。
 
 ### 1.3.3 独立作答
 
-1. 答案应包含理解答案所需的前提、做法和理由，使读者只看答案就能理解答案。按[回答深度](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:366)保留必要的分析过程。
+1. 答案应包含理解答案所需的前提、做法和理由，使读者只看答案就能理解答案。按[回答深度](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:376)保留必要的分析过程。
 
 ## 1.4 整理结果
 
@@ -120,6 +120,16 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 #### 2.1.1.3 有序列表
 
 编写或整理专题文档时，所有列表统一使用 Markdown 有序列表。已有的无序列表改为有序列表，保留原有条目顺序和嵌套层级。每组列表从 `1.` 开始连续编号。
+
+#### 2.1.1.4 面试口述与自然分段
+
+1. 面试答案应使用自然、易于理解的口语化表达，使候选人能够按照正文顺序连续讲述。
+
+2. 根据内容的逻辑层次自然分段，每段集中说明一个主要观点。内容较短、逻辑紧密时，可以放在同一段中。
+
+3. 相邻段落之间应自然衔接，使听者能够理解前后内容的关系。
+
+4. 将准备口述的内容连起来试读。需要回看前文或依靠标题才能理解讲述内容时，调整表达或讲述顺序。
 
 ### 2.1.2 长句拆分
 
@@ -201,7 +211,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
    **示例** 不能把“历史记录进入新表”和“后续业务变更同步到新表”都归因于业务双写。历史记录由历史迁移搬入，双写负责同步启用后的增量变更。
 
-4. 使用“因此”“所以”等词引出结论时，前文应已说明支持该结论的必要理由，不能只交代背景或判断条件就直接推出结论。理由尚未展开时，可以先直接提出核心结论，再解释理由，但不要使用表示前文已完成论证的连接词。涉及方案推导时，按[从业务背景推导技术方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:376)检查。
+4. 使用“因此”“所以”等词引出结论时，前文应已说明支持该结论的必要理由，不能只交代背景或判断条件就直接推出结论。理由尚未展开时，可以先直接提出核心结论，再解释理由，但不要使用表示前文已完成论证的连接词。涉及方案推导时，按[从业务背景推导技术方案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:386)检查。
 
 ### 2.1.8 选择依据
 
@@ -313,7 +323,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 3. 只有实际执行了相应检查或测试，且结果支持对应结论时，才能将该结论标为“已验证”。
 
-4. 文档中仍有项目事实需要确认，或仍有结论需要通过检查、测试来验证时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:346)中的规则分别标明。
+4. 文档中仍有项目事实需要确认，或仍有结论需要通过检查、测试来验证时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:356)中的规则分别标明。
 
 ## 2.4 本地行号链接
 
@@ -345,13 +355,13 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 ## 2.7 面试答题文档中的来源和状态
 
-1. 引用资料时，先写做法或结论，再在支持它的句子后附链接。链接文字先写目标内容类型，再写具体主题。多个文档链接或章节链接按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:340)的规则排版。
+1. 引用资料时，先写做法或结论，再在支持它的句子后附链接。链接文字先写目标内容类型，再写具体主题。多个文档链接或章节链接按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:350)的规则排版。
 
 2. 用户确认采用参考资料中的做法时，保留原文链接。用户自行确定的做法标「我自行确认」。只调整参考方案中的部分步骤时，说明具体调整，其他步骤保留各自出处。
 
 3. 缺少事实信息或仍需用户决定时，在对应内容开头标「待确认」，并链接到《内容汇总》的对应事项。已有参考方案但项目是否采用仍待决定时，同时保留参考链接。
 
-4. 需要判断实际实现或运行结果且证据不足时，在对应结论开头标「待验证」，并链接到《内容汇总》的对应事项。尚未实现的方案按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:302)的规则编写成立条件和预期结果。
+4. 需要判断实际实现或运行结果且证据不足时，在对应结论开头标「待验证」，并链接到《内容汇总》的对应事项。尚未实现的方案按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:312)的规则编写成立条件和预期结果。
 
 5. 对要求、做法或结论有不同判断时，在对应内容开头标「有异议」，并链接到《内容汇总》的「异议与分析」对应事项。
 

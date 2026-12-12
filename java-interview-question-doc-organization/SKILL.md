@@ -63,7 +63,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 5. 本题引出追问时，在引出它的句子后链接同一答题文档中的对应追问章节，链接文字写明具体追问。
 
-6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:253)编排。
+6. 同一处引出多个追问时，按[多个链接分行展示](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:251)编排。
 
 ### 1.3.2 按题型组织内容
 
@@ -80,6 +80,8 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 6. 机制或恢复问题说明机制如何起作用、依赖的条件，或根据什么状态判断恢复位置以及后续动作。
 
 7. 多个机制共同起作用时，分别说明每个机制负责的步骤、解决的问题和仍需其他机制处理的边界。
+
+8. 题目明确询问如何验证时，写清验证方法和判定标准。
 
 ### 1.3.3 独立作答
 

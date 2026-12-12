@@ -8,7 +8,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 ## 1.1 复核全文并修正问题
 
-1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:23)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:59)、[检查主问题及各追问的答案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:79)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:209)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:303)、[核对整理结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:355)，覆盖本轮确定的范围及受影响的关联内容。
+1. **复核顺序** 每轮依次[确定复核范围](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:23)、[检查正文是否易于理解](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:59)、[检查主问题及各追问的答案](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:79)、[核实技术结论、参数和来源](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:211)、[核对文档结构、编号和关联引用](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:305)、[核对整理结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:357)，覆盖本轮确定的范围及受影响的关联内容。
 
 2. **修正问题** 发现有依据且在授权范围内的问题，逐项修正。
 
@@ -18,7 +18,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 需要修正时，按对应条款修改并复查。日常复核发现编写要求缺少对应的复核步骤、步骤覆盖不全或两处规定冲突时，按[核对复核规则](/C:/Users/Administrator/.codex/skills/java-interview-skill-change-review/SKILL.md:25)报告具体差异并逐项确认。
 
-4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:359)。
+4. **本轮收尾** 完成本轮复核和修正后，[执行 AI 自检](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:361)。
 
 ### 1.1.1 确定复核范围
 
@@ -178,6 +178,8 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     - 本题回答中提到的选择由追问展开时，打开引出该追问的原句旁的链接，核对目标文档是否回答了“为什么这样选”。[方案选择](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:78)
 
+    - 说明所选方案或做法时，检查答案是否讲清采用该方案带来的主要收益和代价。[方案影响](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:212)
+
 15. **机制边界** 对机制，检查它保护哪些操作、保护在何处结束。
 
 16. **机制分工** 同一回答涉及多个机制时，逐个核对答案是否讲清该机制具体做什么、解决哪个问题，以及哪些问题仍需由其他机制解决。[机制分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:82)对照[技术措施的分工](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:372)检查每项措施的实现机制及相互配合方式。
@@ -330,7 +332,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
 6. **问题条目**
 
-   - 对《问题变动清单》中已确认的新增或修改题目，核对《问题整理结果》中的标题与确认后的题干是否一致，核对时忽略章节编号。标题抄写有误时，按确认后的题干修正。题干本身需要调整时，按[调整已确认的题干](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:205)处理。
+   - 对《问题变动清单》中已确认的新增或修改题目，核对《问题整理结果》中的标题与确认后的题干是否一致，核对时忽略章节编号。标题抄写有误时，按确认后的题干修正。题干本身需要调整时，按[调整已确认的题干](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:207)处理。
 
 7. **追问文档链接**
 
@@ -378,7 +380,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
    - 如果还有事项需要确认或验证，检查正文是否写清哪些结论仍待确认或验证，再检查链接指向的汇总条目是否写清具体事项及其影响。
 
-   - 本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:383)。
+   - 本轮复核和 AI 自检都找不到需要修改的地方时，就可以结束复核，并[记录复核结果](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:385)。
 
 ## 1.4 记录复核结果
 

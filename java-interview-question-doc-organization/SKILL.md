@@ -11,11 +11,13 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 2. 根据当前题干，从本专题已核实的《内容汇总》中找出相关材料、成立条件和依据，确定本题需要回答的内容。
 
-3. 按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。
+3. 本题与其他问题有关联时，对照各道题的题干和已确认的问题内容，确定每道题需要回答的内容。
 
-4. 编写或修订正文时，遵循[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)。
+4. 按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。
 
-5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-material-common-rules/SKILL.md:6)执行。
+5. 编写或修订正文时，遵循[文档编写要求](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:7)。
+
+6. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-material-common-rules/SKILL.md:6)执行。
 
 ## 1.2 文档章节和排版
 
@@ -29,7 +31,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 5. 标题应概括本节内容，标题与正文之间留一空行，正文列表按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29)编排。
 
-6. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:249)的规则写在文档的「说明」中。
+6. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:247)的规则写在文档的「说明」中。
 
 ### 1.2.1 排序与编号
 
@@ -77,7 +79,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 2. 第一次提到项目术语时，说明它在当前场景中的具体含义。关键做法需要理由才能理解时，就地说明该做法解决的问题。
 
-3. 使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:167)编写。
+3. 使用示例时，按[示例使用](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:165)编写。
 
 4. 计划、建议、估算、实际实现和已验证效果要使用准确措辞区分。
 ## 1.4 整理结果

@@ -66,7 +66,7 @@ description: 从 Java 面试专题材料中提取候选问题，拟定问题并�
 
    题干相同的题目略过。
 
-   在《问题变动清单》末尾列出「排序与编号」。其他变动全部执行完后，按[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:34)执行。
+   在《问题变动清单》末尾列出「排序与编号」。其他变动全部执行完后，按[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:36)执行。
 
 6. 后续修改以《问题变动清单》中记录的变动为依据。
 

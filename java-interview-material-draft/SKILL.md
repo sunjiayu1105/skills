@@ -5,7 +5,7 @@ description: 根据项目约束和技术依据，判断专题《内容汇总》�
 
 # 1 核实《内容汇总》
 
-专题中的功能处于方案阶段，尚未实现或测试。核实材料时，只判断方案在给定条件下是否可行。涉及运行效果的说法，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:211)写成设计目标和成立条件。
+专题中的功能处于方案阶段，尚未实现或测试。核实材料时，只判断方案在给定条件下是否可行。涉及运行效果的说法，按[方案类问题](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:209)写成设计目标和成立条件。
 
 ## 1.1 明确方案要解决什么问题
 

@@ -13,7 +13,7 @@ description: 按专题核实材料、挖掘和拟定问题。用户确认《问�
 
 3. 每个专题只维护一份 `问题整理结果.md`，所有问题的整理结果都写入该文档。按《问题变动清单》处理文档中的新增、移出或修改内容。新增和修改的内容，执行[单篇问题文档整理](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:6)。整理完成后，对本轮新增和修改的问题及其追问执行[单篇面试文档复核步骤](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-review/SKILL.md:7)。
 
-4. 完成《问题变动清单》中的其他变动后，对《问题整理结果》执行[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:34)。
+4. 完成《问题变动清单》中的其他变动后，对《问题整理结果》执行[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:36)。
 
 5. 修改问题文档时，按[内容汇总关联同步规则](/C:/Users/Administrator/.codex/skills/java-interview-material-common-rules/SKILL.md:6)执行。
 

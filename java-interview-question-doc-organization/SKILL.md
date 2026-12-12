@@ -29,9 +29,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 3. 有追问时，主问题及其所有层级的追问都使用同级标题。无论追问是否继续展开追问，所有追问题干都直接写在主问题下面，并使用统一的标题层级。每个追问标题下直接写该追问的答案。
 
-4. 标题应概括本节内容，标题与正文之间留一空行，正文列表按[有序列表](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:29)编排。
-
-5. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:247)的规则写在文档的「说明」中。
+4. 全文适用的技术栈版本按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:253)的规则写在文档的「说明」中。
 
 ### 1.2.1 排序与编号
 

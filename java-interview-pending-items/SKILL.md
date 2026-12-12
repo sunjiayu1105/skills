@@ -20,6 +20,6 @@ description: 记录 Java 面试材料中的待确认与待验证事项。
 - 部分解决时，保留仍需处理的具体问题。
 ## 1.3 答题文档中的待确认和待验证标注
 
-1. 在答题文档中标注「待确认」或「待验证」时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:271)执行。
+1. 在答题文档中标注「待确认」或「待验证」时，按[面试答题文档中的来源和状态](/C:/Users/Administrator/.codex/skills/java-interview-writing-rules/SKILL.md:259)执行。
 
 2. 尚未实现的方案仅因未实现而不添加「待验证」事项。题目明确要求判断实际实现或运行结果，且缺少代码、环境、配置或运行记录时，才记录具体缺少的材料及其影响。

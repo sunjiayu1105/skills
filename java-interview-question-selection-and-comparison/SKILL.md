@@ -44,6 +44,8 @@ description: 从 Java 面试专题材料中提取候选问题，拟定问题并�
 
 # 3 拟定问题并记录本轮变动
 
+拟题涉及异常处理或防御性检查时，先按[确定异常场景的回答范围](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:24)核对该场景是否应写入问题内容。
+
 1. 根据本轮问题，按照功能执行顺序拟定问题。
 
    需要结合起来才能答清的问题可以归入同一道问题。已有题目能够承接时，复用对应题目。
@@ -66,7 +68,7 @@ description: 从 Java 面试专题材料中提取候选问题，拟定问题并�
 
    题干相同的题目略过。
 
-   在《问题变动清单》末尾列出「排序与编号」。其他变动全部执行完后，按[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:34)执行。
+   在《问题变动清单》末尾列出「排序与编号」。其他变动全部执行完后，按[排序与编号](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:44)执行。
 
 6. 后续修改以《问题变动清单》中记录的变动为依据。
 

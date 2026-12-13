@@ -13,7 +13,7 @@ description: 整理单篇 Java 面试问题文档中的题干、答案、追问�
 
 3. 本题与其他问题有关联时，对照各道题的题干和已确认的问题内容，确定每道题需要回答的内容。
 
-4. 按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。已有内容符合题干、问题内容和材料依据时，保留原文。
+4. 按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)和[异议与分析](/C:/Users/Administrator/.codex/skills/java-interview-dispute-analysis/SKILL.md:6)核对涉及本题的事项。《内容汇总》中的每个待确认或待验证事项应按[事项记录](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:8)使用独立标题维护。已有内容符合题干、问题内容和材料依据时，保留原文。
 
 5. 涉及技术方案选择时，在整理面试答案及追问之前，先根据项目材料，独立判断方案选择的必要性、合理性及实施时机的合理性。
 

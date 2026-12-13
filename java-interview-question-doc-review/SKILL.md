@@ -318,7 +318,7 @@ description: 复核单篇 Java 面试问题文档、汇总或清单中的答案�
 
     - 各处表述一致后，从《内容汇总》的待办章节移除已解决的条目。
 
-    - 只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:16)
+    - 只解决了一部分时，保留仍待确认或验证的具体事项。[事项更新](/C:/Users/Administrator/.codex/skills/java-interview-pending-items/SKILL.md:22)
 
 15. **参数说明** 按[数值参数说明](/C:/Users/Administrator/.codex/skills/java-interview-question-doc-organization/SKILL.md:278)核对参数用途、适用条件、单位和取值依据。
 
